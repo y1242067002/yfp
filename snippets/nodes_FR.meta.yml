@@ -2003,6 +2003,35 @@ proxies:
   uuid: 85432578-96fd-4613-a255-e235a81cc94b
   ws-opts:
     path: /
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 34|FR_1|1.7MB/s
+  port: 24667
+  protocol: udp
+  server: 62.210.124.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11 Mbps
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  disable-sni: true
+  down: '50'
+  name: 34|🇫🇷FR_2|1.4MB/s
+  obfs: ''
+  port: 24667
+  protocol: ''
+  server: 62.210.70.191
+  skip-cert-verify: true
+  sni: 62.210.70.191
+  type: hysteria
+  udp: true
+  up: '10'
 - cipher: aes-256-cfb
   name: 35|[SS] 🇫🇷 _FR_法国
   password: asdKkaskJKfnsa
