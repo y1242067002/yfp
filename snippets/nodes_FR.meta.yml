@@ -452,35 +452,40 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 22|FR国(mibei77.com 米贝节点分享)
+- client-fingerprint: chrome
+  name: 22|FR国(mibei77.com 米贝节点分享)
   network: ws
-  password: zhs000666
-  port: 443
-  server: 146.59.105.122
-  servername: 666-4sd.pages.dev
+  port: 2083
+  server: www.shopify.com
+  servername: v2-eh2.pages.dev
   skip-cert-verify: false
-  sni: 666-4sd.pages.dev
+  sni: v2-eh2.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v2-eh2.pages.dev
+    path: /fp=chrome
+- client-fingerprint: chrome
+  name: 22|🇷FR_146|1.1MB/s|M003-260806 [0...
+  network: ws
+  password: GanNiNiangJiBai-Gun
+  port: 443
+  server: 190.93.246.83
+  servername: ganniniang-hahaha.pages.dev
+  skip-cert-verify: false
+  sni: ganniniang-hahaha.pages.dev
+  sub_tag: M003-260806
   tls: true
   type: trojan
   udp: true
   ws-opts:
     headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
-- client-fingerprint: chrome
-  name: 22|FR法国(mibei77.com 米贝节点分享) (2)
-  port: 12190
-  reality-opts:
-    public-key: 33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM
-    short-id: 8101b9ba16eb77c7
-  server: fr1oo.sublinkplas.ir
-  servername: delivery.mp.microsoft.com
-  skip-cert-verify: false
-  sni: delivery.mp.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ce6e3651-b819-493f-81e7-d7f3dd278e64
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/66.0.3359.117 Safari/537.36
+    path: /
 - cipher: aes-256-gcm
   name: 22|🇷FR_36|3.9MB/s|M003-260806 [01...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -584,22 +589,6 @@ proxies:
         like Gecko) Chrome/60.0.3112.90 Safari/537.36
     path: /
   xudp: true
-- client-fingerprint: chrome
-  name: 22|🇷FR_146|1.1MB/s|M003-260806 [0...
-  network: ws
-  password: GanNiNiangJiBai-Gun
-  port: 443
-  server: 190.93.246.83
-  skip-cert-verify: false
-  sni: ganniniang-hahaha.pages.dev
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.117 Safari/537.36
-    path: /
 - name: 22|🇷FR_31|1.0MB/s|R002-260618 [0b...
   port: 8090
   server: 217.181.201.254
@@ -1968,6 +1957,19 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- name: 29|🇫🇷_法国
+  network: ws
+  port: 8443
+  server: 13.140.156.31
+  servername: v9-eim.pages.dev
+  skip-cert-verify: true
+  sni: v9-eim.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    path: /
 - name: 29|🇫🇷_法国 (4)
   network: ws
   port: 80

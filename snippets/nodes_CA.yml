@@ -116,42 +116,6 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- alpn:
-  - ''
-  alterId: '64'
-  cipher: auto
-  name: 22|🇺🇸US_606|349KB/s|M003-260806 [...
-  network: ws
-  packet-encoding: xudp
-  port: 30004
-  server: 38.11.69.48
-  servername: www.83761815.xyz
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: www.83761815.xyz
-    path: /path/1698843555400
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 22|CA加拿大(mibei77.com 米贝节点分享) (13)
-  network: ws
-  port: 80
-  server: 172.67.187.145
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
 - client-fingerprint: chrome
   name: 22|CA_53|1.3MB/s|M003-260806 [0b2...
   network: tcp

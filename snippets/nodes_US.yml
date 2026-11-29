@@ -49,7 +49,7 @@ proxies:
     path: /assignment
 - alterId: 0
   cipher: auto
-  name: 19,22|🇸 US美國_3
+  name: 19,22|🇺🇸 US美國_3
   network: ws
   port: 36803
   server: cindy52.ceoiii.com
@@ -240,7 +240,7 @@ proxies:
   udp: true
 - alterId: '0'
   cipher: auto
-  name: '19,22|🇸US_51|875KB/s|C002-260622 [36... #1'
+  name: 19,22|🇺🇸US_51|875KB/s|C002-260622 [3...
   network: raw
   packet-encoding: xudp
   port: 18000
@@ -663,21 +663,6 @@ proxies:
   sub_tag: S004-260618
   type: ss
   udp: true
-- name: '22|US美国(mibei77.com 米贝节点分享) (18) #1'
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 141.98.41.28
-  servername: 666-4sd.pages.dev
-  skip-cert-verify: false
-  sni: 666-4sd.pages.dev
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
 - client-fingerprint: chrome
   name: 22|🇺🇸US_683|692KB/s|A001-260618 [...
   network: tcp
@@ -714,7 +699,7 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: '22|US美国(mibei77.com 米贝节点分享) (27)_... #1'
+- name: 22|US美国(mibei77.com 米贝节点分享) (27)_...
   password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
   port: 20123
   server: sclass-01.catcat321.com
@@ -1476,6 +1461,27 @@ proxies:
   sub_tag: M003-260806
   type: trojan
   udp: true
+- alpn:
+  - ''
+  alterId: '64'
+  cipher: auto
+  name: 22|🇺🇸US_606|349KB/s|M003-260806 [...
+  network: ws
+  packet-encoding: xudp
+  port: 30004
+  server: 38.11.69.48
+  servername: www.83761815.xyz
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    headers:
+      Host: www.83761815.xyz
+    path: /path/1698843555400
+  xudp: true
 - alterId: '0'
   cipher: auto
   name: 22|🇸US_337|1.1MB/s|K001-260618 [4...

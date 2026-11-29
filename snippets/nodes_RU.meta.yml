@@ -29,7 +29,7 @@ proxies:
 - client-fingerprint: random
   grpc-opts:
     grpc-service-name: ru-api
-  name: 19,22|🇺RU俄罗斯丨yoyapai.com (2)
+  name: 19,22|🇺RU俄罗斯丨yoyapai.com (2)_2
   network: grpc
   port: 443
   reality-opts:
@@ -89,7 +89,7 @@ proxies:
   udp: true
   uuid: 00000000-0000-0001-0000-000000000000
 - client-fingerprint: firefox
-  name: '19,22|RU俄罗斯(mibei77.com 米贝节点分享) (5)_... #1'
+  name: 19,22|RU俄罗斯(mibei77.com 米贝节点分享) (5)_...
   network: ws
   port: 8454
   server: 213.183.45.23
@@ -103,7 +103,7 @@ proxies:
   ws-opts:
     path: /ws
 - client-fingerprint: firefox
-  name: 19,22|DE德国(mibei77.com 米贝节点分享) (9)_2
+  name: 19,22|DE德国(mibei77.com 米贝节点分享) (9)
   network: ws
   port: 8444
   server: 213.183.45.23
@@ -221,49 +221,6 @@ proxies:
   type: vless
   udp: true
   uuid: 851ed0d8-a37b-452d-8ef2-5b6c2d28a060
-- client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: 7d5abcd7d8a1
-  name: 22|巴西(mibei77.com 米贝节点分享) (2)
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
-    short-id: 6d289ff0f47c0aac
-  server: 961ec0g.nl13.h1clayd.click
-  servername: 961ec0g.nl13.h1clayd.click
-  skip-cert-verify: false
-  sni: 961ec0g.nl13.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: 22,29|🇫🇷_法国
-  network: ws
-  port: 8443
-  server: 13.140.156.31
-  servername: v9-eim.pages.dev
-  skip-cert-verify: true
-  sni: v9-eim.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  ws-opts:
-    path: /
-- name: 22,29|电报群：t.me/vvkj11
-  network: ws
-  port: 443
-  server: 31.76.127.59
-  servername: v9-eim.pages.dev
-  skip-cert-verify: true
-  sni: v9-eim.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  ws-opts:
-    path: /
 - client-fingerprint: firefox
   name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (10)...
   network: ws
@@ -280,7 +237,7 @@ proxies:
     path: /ws
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 22|DE德国(mibei77.com 米贝节点分享) (8)_2
+  name: 22|DE德国(mibei77.com 米贝节点分享) (8)
   port: 8443
   server: 165.231.157.126
   servername: api-6b04608f.adhil.uk
@@ -291,7 +248,7 @@ proxies:
   udp: true
   uuid: 0173d52e-8e1b-4681-831e-11529677b72f
 - client-fingerprint: firefox
-  name: 22|DE德国(mibei77.com 米贝节点分享) (10)_...
+  name: 22|DE德国(mibei77.com 米贝节点分享) (10)
   network: ws
   port: 8463
   server: 213.183.41.31
@@ -304,6 +261,24 @@ proxies:
   uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
   ws-opts:
     path: /ws
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: 22,29|🇷🇺_俄罗斯 (2)
+  network: ws
+  port: 443
+  server: bookend.filnex.baby
+  servername: ferncrest.gerqix.online
+  skip-cert-verify: true
+  sni: ferncrest.gerqix.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: bookend.filnex.baby
+    path: /api/de1/stream
 - name: 22|🇺RU_2|1.3MB/s|R002-260618 [48e...
   port: 1446
   server: 46.29.166.134
@@ -350,24 +325,6 @@ proxies:
   type: http
   udp: true
   username: ''
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 29|🇷🇺_俄罗斯 (2)
-  network: ws
-  port: 443
-  server: bookend.filnex.baby
-  servername: ferncrest.gerqix.online
-  skip-cert-verify: true
-  sni: ferncrest.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: bookend.filnex.baby
-    path: /api/de1/stream
 - alpn:
   - http/1.1
   client-fingerprint: firefox

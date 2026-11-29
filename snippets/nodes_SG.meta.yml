@@ -47,7 +47,7 @@ proxies:
     path: /tyxyws
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22|SG新加坡(mibei77.com 米贝节点分享) (2)_...
+  name: '19,22|SG新加坡(mibei77.com 米贝节点分享) (2) #1'
   port: 443
   reality-opts:
     public-key: mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg
@@ -136,7 +136,9 @@ proxies:
   port: 8080
   server: support.zoom.us
   servername: support.zoom.us
+  skip-cert-verify: false
   sub_tag: A004-260618
+  tls: false
   type: vless
   udp: true
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
@@ -149,7 +151,7 @@ proxies:
   xudp: true
 - client-fingerprint: edge
   flow: xtls-rprx-vision
-  name: 22|SG(mibei77.com 米贝节点分享)_3
+  name: 22|SG(mibei77.com 米贝节点分享)_2
   port: 43113
   reality-opts:
     public-key: EK3prcfF8VKm3CoTXWQguRj67LxGbkPIpKmEUKsMKGs
@@ -162,6 +164,26 @@ proxies:
   type: vless
   udp: true
   uuid: 5807f1c4-b50e-4ec0-8d01-274045da0da5
+- encryption: none
+  name: 22|🇸🇬SG_64|305KB/s|M003-260806 [4...
+  network: ws
+  packet-encoding: xudp
+  port: 80
+  server: support.zoom.us
+  servername: support.zoom.us
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vless
+  udp: true
+  uuid: 9ce32242-557a-4d18-864d-c9c385b3dfa4
+  ws-opts:
+    headers:
+      Host: matrix.learnpodedu.com
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto C Build/NRD90M.059) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /
+  xudp: true
 - name: 22|🇬SG_79|531KB/s|A004-260618 [00...
   network: ws
   packet-encoding: xudp
@@ -298,24 +320,6 @@ proxies:
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- encryption: none
-  name: 22|🇸🇬SG_64|305KB/s|M003-260806 [4...
-  network: ws
-  packet-encoding: xudp
-  port: 80
-  server: support.zoom.us
-  servername: support.zoom.us
-  sub_tag: M003-260806
-  type: vless
-  udp: true
-  uuid: 9ce32242-557a-4d18-864d-c9c385b3dfa4
-  ws-opts:
-    headers:
-      Host: matrix.learnpodedu.com
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto C Build/NRD90M.059) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
   xudp: true
 - alterId: '0'
   cipher: auto
@@ -723,30 +727,6 @@ proxies:
         like Gecko) Chrome/65.0.3325.181 Safari/537.36
     path: /
   xudp: true
-- name: 28|SG-@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 18.143.147.38
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: 28|🇸🇬214601 | ️Telegram = t.me/v2...
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 18.143.176.12
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: 28|🇸🇬SG-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.179.237.144
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 29|🇸🇬_新加坡 (3)
   network: ws

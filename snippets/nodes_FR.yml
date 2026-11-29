@@ -119,21 +119,24 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 22|FR国(mibei77.com 米贝节点分享)
+- client-fingerprint: chrome
+  name: 22|🇷FR_146|1.1MB/s|M003-260806 [0...
   network: ws
-  password: zhs000666
+  password: GanNiNiangJiBai-Gun
   port: 443
-  server: 146.59.105.122
-  servername: 666-4sd.pages.dev
+  server: 190.93.246.83
+  servername: ganniniang-hahaha.pages.dev
   skip-cert-verify: false
-  sni: 666-4sd.pages.dev
+  sni: ganniniang-hahaha.pages.dev
+  sub_tag: M003-260806
   tls: true
   type: trojan
   udp: true
   ws-opts:
     headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/66.0.3359.117 Safari/537.36
+    path: /
 - cipher: aes-256-gcm
   name: 22|🇷FR_36|3.9MB/s|M003-260806 [01...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -155,22 +158,6 @@ proxies:
   ws-opts:
     headers:
       Host: longwanghen.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: 22|🇷FR_146|1.1MB/s|M003-260806 [0...
-  network: ws
-  password: GanNiNiangJiBai-Gun
-  port: 443
-  server: 190.93.246.83
-  skip-cert-verify: false
-  sni: ganniniang-hahaha.pages.dev
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.117 Safari/537.36
     path: /
 - alterId: 0
   cipher: auto
