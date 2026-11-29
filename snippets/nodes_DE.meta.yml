@@ -113,10 +113,10 @@ proxies:
     headers:
       Host: jp3.yohototo.top
     path: /tyxyws
-- client-fingerprint: firefox
+- client-fingerprint: ios
   grpc-opts:
     grpc-service-name: 204adda7e3da
-  name: 19,22,29|🇩🇪_德国 (43)
+  name: 19,22,29|🇩🇪_德国 (7)
   network: grpc
   port: 443
   reality-opts:
@@ -430,7 +430,7 @@ proxies:
     path: /
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 22,29|🇳🇱_荷兰 (28)
+  name: 22,29|🇳🇱_荷兰 (4)
   port: 443
   reality-opts:
     public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
@@ -1278,44 +1278,55 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 28|ᴇ  = @xxᴇᴛ
-  password: 2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o
-  port: 443
-  server: pixelcast.wwwinternetvideo.click
-  skip-cert-verify: true
-  sni: pixelcast.wwwinternetvideo.click
-  tls: false
-  type: hysteria2
-- name: '28|ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ #1'
-  password: umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx
-  port: 443
-  server: de.1.22.washing.help
-  skip-cert-verify: true
-  sni: germany1.h2corp.local
-  tls: false
-  type: hysteria2
-- name: '28|ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ #3'
-  password: zhangyang
-  port: 6443
-  server: 130.61.50.75
-  skip-cert-verify: true
-  sni: 130.61.50.75
-  tls: false
-  type: hysteria2
-- name: 29|🇩🇪_德国 (11)
+- alterId: 0
+  cipher: auto
+  name: 29|🇩🇪_德国 (9)
   network: ws
-  port: 80
-  server: ov-germany1.09vpn.com
-  servername: OV-Germany1.09vpn.com
+  port: 443
+  server: 13.140.28.46
+  servername: renderer-stream-2-62.mirra.now
   skip-cert-verify: true
-  sni: OV-Germany1.09vpn.com
-  tls: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 29|🇩🇪_德国 (12)
+  network: ws
+  port: 443
+  server: 85.215.41.19
+  servername: renderer-stream-2-62.mirra.now
+  skip-cert-verify: true
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- client-fingerprint: chrome
+  name: 29|🇩🇪_德国 (13)
+  network: ws
+  port: 443
+  server: 68.183.72.92
+  servername: v1-24z.pages.dev
+  skip-cert-verify: true
+  sni: v1-24z.pages.dev
+  tls: true
   type: vless
   udp: true
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   ws-opts:
-    path: /vless/
-- name: 29|🇩🇪_德国 (13)
+    path: /
+- name: 29|🇩🇪_德国 (19)
   network: ws
   port: 80
   server: 57.129.41.216
@@ -1328,55 +1339,183 @@ proxies:
   uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
   ws-opts:
     path: /vless/
-- client-fingerprint: chrome
-  name: 29|🇩🇪_德国 (32)
+- name: 29|🇩🇪_德国 (52)
   network: ws
-  port: 42138
-  server: dl.zanjanphone.ir
-  servername: login.zanjanphone.ir
+  port: 80
+  server: ov-germany1.09vpn.com
+  servername: OV-Germany1.09vpn.com
   skip-cert-verify: true
-  sni: login.zanjanphone.ir
-  tls: true
+  sni: OV-Germany1.09vpn.com
+  tls: false
   type: vless
   udp: true
-  uuid: 4fdf9cd1-b7cf-4989-9d3a-63e4efb2b4b3
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
   ws-opts:
-    headers:
-      Host: login.zanjanphone.ir
-    path: /
-- client-fingerprint: chrome
-  name: 29|🇩🇪_德国 (39)
-  network: ws
-  port: 993
-  server: hw8.iranichergh.com
-  servername: hw8.iranichergh.com.
-  skip-cert-verify: true
-  sni: hw8.iranichergh.com.
-  tls: true
-  type: vless
-  udp: true
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-  ws-opts:
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 29|🇩🇪_德国 (38)
-  network: ws
-  port: 993
-  server: hw8.iranichergh.com
-  servername: hw8.iranichergh.com.
-  skip-cert-verify: true
-  sni: hw8.iranichergh.com.
-  tls: true
-  type: vless
-  udp: true
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-  ws-opts:
-    path: /
+    path: /vless/
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (61)
+  port: 443
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: 92aee92130b46fe2
+  server: 6bf329t.nl22.h1clayd.shop
+  servername: 6bf329t.nl22.h1clayd.shop
+  skip-cert-verify: true
+  sni: 6bf329t.nl22.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (4)
+  port: 443
+  reality-opts:
+    public-key: 3uiDKbB2f5vxitCqJw0bMlav7WZ5K-GOhnipoBXYDjk
+    short-id: 2df68da56b149ec7
+  server: 13.143.128.147
+  servername: cedarvault.agency
+  skip-cert-verify: true
+  sni: cedarvault.agency
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3bb9bbf8-3972-4b85-8b8a-7cfa8ac6acb9
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
   name: 29|🇩🇪_德国 (8)
+  port: 8443
+  reality-opts:
+    public-key: R4druLIO_Vb9TrkYUUWsof5S4e5kwaAjh9qQob2kLlI
+  server: 177.1.187.227
+  servername: ofd.ru
+  skip-cert-verify: true
+  sni: ofd.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (10)
+  port: 443
+  reality-opts:
+    public-key: w0J3H-DEyHEK-Nj7bst_5sQqzcPl700ybHpqq5mFz0U
+    short-id: 12a3b7681806bc97
+  server: 144.31.215.48
+  servername: eu-central-de2.hanvpn.biz
+  skip-cert-verify: true
+  sni: eu-central-de2.hanvpn.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9d0f208-d582-41d5-bb7b-742671402810
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (11)
+  port: 2083
+  reality-opts:
+    public-key: H0nCazQFHVhSObfqSUhGLhK7KRwKzTMggIBPjnMMqhk
+    short-id: af04ff8094115e93
+  server: 178.105.61.61
+  servername: 178.105.61.61
+  skip-cert-verify: true
+  sni: 178.105.61.61
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb077bf2-70b7-457b-af42-27cdc3e0e544
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (14)
+  port: 8080
+  reality-opts:
+    public-key: aiFPeLurQNAOYZhwdXsYwxCxBgw6qg8rt0UvdrdNPTY
+    short-id: ed516450fce897dd
+  server: zibanabz.jonsonvip.ir
+  servername: ssh.webdade.com
+  skip-cert-verify: true
+  sni: ssh.webdade.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 378a0205-c4a4-4c03-b015-5c4cbff77f6c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (15)
+  port: 3939
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: d9a2600fdecd7be2
+  server: zibanabz.jonsonvip.ir
+  servername: ai.android
+  skip-cert-verify: true
+  sni: ai.android
+  tls: true
+  type: vless
+  udp: true
+  uuid: 378a0205-c4a4-4c03-b015-5c4cbff77f6c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (32)
+  port: 443
+  reality-opts:
+    public-key: PmoNrv5LLpq-_paCNpZi7SzpebOHfCo0eKhGryi-hyw
+    short-id: ad689b917ae65620
+  server: 200.96.108.89
+  servername: static.lantri.buzz
+  skip-cert-verify: true
+  sni: static.lantri.buzz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9c69546a-e435-4037-bc63-f9e5829a8be3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (37)
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 9.247.23.209
+  servername: mother-earth.fyi
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (41)
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 163.245.42.56
+  servername: mother-earth.fyi
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (42)
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 163.245.42.87
+  servername: mother-earth.fyi
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (43)
   port: 443
   reality-opts:
     public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
@@ -1388,24 +1527,33 @@ proxies:
   type: vless
   udp: true
   uuid: a346c521-7a7f-452b-9356-a4893feb5982
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (9)
+- name: 29|🇩🇪_德国 (44)
   port: 443
-  reality-opts:
-    public-key: RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8
-    short-id: d16188300cd57a53
-  server: 31.56.18.99
-  servername: play.cloudconsole.ru
+  server: 89.167.80.209
+  servername: edge-test-01.arrowinout.com
   skip-cert-verify: true
-  sni: play.cloudconsole.ru
+  sni: edge-test-01.arrowinout.com
   tls: true
   type: vless
   udp: true
-  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (10)
+  name: 29|🇩🇪_德国 (45)
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 163.245.42.48
+  servername: mother-earth.fyi
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (48)
   port: 443
   reality-opts:
     public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
@@ -1420,22 +1568,7 @@ proxies:
   uuid: a346c521-7a7f-452b-9356-a4893feb5982
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (12)
-  port: 443
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  server: 153.56.229.218
-  servername: 71b840t.de7.h1clayd.click
-  skip-cert-verify: true
-  sni: 71b840t.de7.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (14)
+  name: 29|🇩🇪_德国 (49)
   port: 443
   reality-opts:
     public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
@@ -1448,9 +1581,19 @@ proxies:
   type: vless
   udp: true
   uuid: a346c521-7a7f-452b-9356-a4893feb5982
+- alterId: 0
+  cipher: auto
+  name: 29|🇩🇪_德国 (50)
+  port: 443
+  server: de.zhou-yufan.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: f38e591d-d13a-4c30-9763-6be3ad65f3ec
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (16)
+  name: 29|🇩🇪_德国 (55)
   port: 443
   reality-opts:
     public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
@@ -1465,7 +1608,22 @@ proxies:
   uuid: a346c521-7a7f-452b-9356-a4893feb5982
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (19)
+  name: 29|🇩🇪_德国 (56)
+  port: 443
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  server: 153.56.229.218
+  servername: 71b840t.de7.h1clayd.click
+  skip-cert-verify: true
+  sni: 71b840t.de7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (57)
   port: 443
   reality-opts:
     public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
@@ -1480,7 +1638,22 @@ proxies:
   uuid: a346c521-7a7f-452b-9356-a4893feb5982
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (25)
+  name: 29|🇩🇪_德国 (60)
+  port: 443
+  reality-opts:
+    public-key: RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8
+    short-id: d16188300cd57a53
+  server: 31.56.18.99
+  servername: play.cloudconsole.ru
+  skip-cert-verify: true
+  sni: play.cloudconsole.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (62)
   port: 443
   reality-opts:
     public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
@@ -1495,7 +1668,7 @@ proxies:
   uuid: 26843758-24de-4f76-b5d0-624038e353c4
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (26)
+  name: 29|🇩🇪_德国 (63)
   port: 443
   reality-opts:
     public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
@@ -1508,9 +1681,33 @@ proxies:
   type: vless
   udp: true
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (64)
+  port: 6789
+  reality-opts:
+    public-key: 45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw
+  server: 5.175.138.181
+  servername: orvexe.app
+  skip-cert-verify: true
+  sni: orvexe.app
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4748fc40-2026-4d6a-a64d-5dba4f7f6ef8
+- alterId: 0
+  cipher: auto
+  name: 29|🇩🇪_德国 (65)
+  port: 443
+  server: 45.131.153.149
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: f38e591d-d13a-4c30-9763-6be3ad65f3ec
 - client-fingerprint: qq
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (29)
+  name: 29|🇩🇪_德国 (66)
   port: 443
   reality-opts:
     public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
@@ -1525,56 +1722,7 @@ proxies:
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
 - alterId: 0
   cipher: auto
-  name: 29|🇩🇪_德国 (30)
-  port: 443
-  server: 45.131.153.149
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: f38e591d-d13a-4c30-9763-6be3ad65f3ec
-- alterId: 0
-  cipher: auto
-  name: 29|🇩🇪_德国 (31)
-  port: 443
-  server: de.zhou-yufan.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: f38e591d-d13a-4c30-9763-6be3ad65f3ec
-- client-fingerprint: firefox
-  name: 29|🇩🇪_德国 (33)
-  port: 443
-  reality-opts:
-    public-key: IRvdF1XS_Tb7Kw9U3huKIbPPxOfRVEsGFPUllw1kCho
-    short-id: 7b
-  server: de.losserver.live
-  servername: de.losserver.live
-  skip-cert-verify: true
-  sni: de.losserver.live
-  tls: true
-  type: vless
-  udp: true
-  uuid: bab5032a-b457-45df-b4a3-d956e31c402c
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (36)
-  port: 8443
-  reality-opts:
-    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
-    short-id: 3cbc3d737fb9c4af
-  server: 92.118.206.218
-  servername: dur.sky-vault.top
-  skip-cert-verify: true
-  sni: dur.sky-vault.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-- alterId: 0
-  cipher: auto
-  name: 29|🇩🇪_德国 (23)
+  name: 29|🇩🇪_德国 (59)
   network: ws
   port: 80
   server: 91.107.169.224
@@ -1588,7 +1736,7 @@ proxies:
 - client-fingerprint: edge
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-  name: 29|🇩🇪_德国 (37)
+  name: 29|🇩🇪_德国 (3)
   network: grpc
   port: 443
   reality-opts:

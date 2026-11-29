@@ -98,13 +98,14 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 19,22|🇷KR_41|579KB/s|A004-260618 [75...
+  name: 19,22,29|🇰🇷_韩国
   network: ws
   packet-encoding: xudp
   port: 80
   server: 132.145.80.230
   servername: 132.145.80.230
-  skip-cert-verify: false
+  skip-cert-verify: true
+  sni: 132.145.80.230
   sub_tag: A004-260618
   tls: false
   type: vmess
@@ -337,9 +338,32 @@ proxies:
         like Gecko) Chrome/57.0.2987.133 Safari/537.36
     path: /flow=
   xudp: true
+- name: 28|KR-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 3.38.117.53
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇰🇷_韩国 (2)
+  port: 443
+  reality-opts:
+    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
+    short-id: 9cab9354c40d5f68
+  server: 43.155.208.90
+  servername: w.fugui.us
+  skip-cert-verify: true
+  sni: w.fugui.us
+  tls: true
+  type: vless
+  udp: true
+  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
 - alterId: 0
   cipher: auto
-  name: 29|🇰🇷_韩国 (2)
+  name: 29|🇰🇷_韩国 (3)
   port: 80
   server: 217.142.138.61
   skip-cert-verify: true
@@ -349,7 +373,7 @@ proxies:
   uuid: ac1b933d-afff-4487-93ef-f57130a55dff
 - alterId: 0
   cipher: auto
-  name: 29|🇰🇷_韩国 (3)
+  name: 29|🇰🇷_韩国 (4)
   port: 443
   server: 140.238.2.250
   skip-cert-verify: true
@@ -357,21 +381,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇰🇷_韩国 (4)
-  port: 443
-  reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
-  server: w.fugui.us
-  servername: w.fugui.us
-  skip-cert-verify: true
-  sni: w.fugui.us
-  tls: true
-  type: vless
-  udp: true
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
 - name: 35|🇷KR_1|4.1MB/s
   port: 1080
   server: 59.11.209.162

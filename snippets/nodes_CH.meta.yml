@@ -282,6 +282,35 @@ proxies:
   sub_tag: M003-260806
   type: trojan
   udp: true
+- client-fingerprint: chrome
+  name: 29|🇨🇭_瑞士 (2)
+  network: ws
+  port: 443
+  server: 185.18.250.2
+  servername: worker3.biwir20896.workers.dev
+  skip-cert-verify: true
+  sni: worker3.biwir20896.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 167d7768-2f0a-4f9d-86e0-81514362c189
+  ws-opts:
+    path: /LF5LdoZelHLG07nl
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇨🇭_瑞士
+  port: 8443
+  reality-opts:
+    public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
+    short-id: 7da3ba09a037e956
+  server: 45.131.184.173
+  servername: de8.devtalks.pro
+  skip-cert-verify: true
+  sni: de8.devtalks.pro
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5f2ed397-c31b-47c0-bc99-6301526de308
 - cipher: aes-256-cfb
   name: 36|[SS] 🇨🇭 _CH_瑞士
   password: asdKkaskJKfnsa

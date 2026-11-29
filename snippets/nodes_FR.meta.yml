@@ -1039,7 +1039,7 @@ proxies:
     path: /
   xudp: true
 - cipher: chacha20-ietf-poly1305
-  name: 22,29|🇫🇷_法国 (2)
+  name: 22,29|🇫🇷_法国 (7)
   password: ySGkGhr2sKHV
   port: 443
   server: leviko-fr1459.shopingggg.ir
@@ -1595,7 +1595,7 @@ proxies:
     path: /comics/ads/thread
   xudp: true
 - cipher: chacha20-ietf-poly1305
-  name: 22,29|🇫🇷_法国 (4)
+  name: 22,29|🇫🇷_法国 (6)
   password: ySGkGhr2sKHV
   port: 443
   server: 23.162.152.245
@@ -1968,7 +1968,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 29|🇫🇷_法国
+- name: 29|🇫🇷_法国 (4)
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -1979,7 +1979,7 @@ proxies:
   uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
   ws-opts:
     path: /vless/
-- name: 29|🇫🇷_法国 (3)
+- name: 29|🇫🇷_法国 (5)
   network: ws
   port: 80
   server: 152.228.162.19
@@ -1990,19 +1990,34 @@ proxies:
   uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
   ws-opts:
     path: /vless/
-- name: 29|🇫🇷_法国 (5)
-  network: ws
-  port: 2052
-  server: 185.16.110.62
-  servername: cd90.u8o.lol
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (2)
+  port: 8880
+  reality-opts:
+    public-key: JJ4PdzAFgeGhAC86np9VY1XzuyfDveJO4l3Ioic7plg
+    short-id: 28d73c90
+  server: 104.253.134.201
+  servername: www.speedtest.net
   skip-cert-verify: true
-  sni: cd90.u8o.lol
-  tls: false
+  sni: www.speedtest.net
+  tls: true
   type: vless
   udp: true
-  uuid: 85432578-96fd-4613-a255-e235a81cc94b
-  ws-opts:
-    path: /
+  uuid: d97fa448-3c3c-4da5-b9e5-8f62f35f68a0
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (3)
+  port: 8443
+  reality-opts:
+    public-key: Wp_rSGbjOkMN2cBdSfDoBEPJKow7uWCvHqeghwDDcww
+    short-id: 7aa845d5
+  server: 104.253.134.201
+  servername: www.datadoghq.com
+  skip-cert-verify: true
+  sni: www.datadoghq.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d97fa448-3c3c-4da5-b9e5-8f62f35f68a0
 - alpn:
   - h3
   auth-str: dongtaiwang.com

@@ -31,7 +31,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 22,29|🇬🇧_英国 (3)
+  name: 22,29|🇬🇧_英国 (10)
   password: shadowsocks
   port: 443
   server: 158.173.24.73
@@ -72,7 +72,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 22,29|🇬🇧_英国 (10)
+  name: 22,29|🇬🇧_英国 (18)
   password: shadowsocks
   port: 443
   server: 141.98.101.181
@@ -160,9 +160,63 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 29|🇬🇧_英国 (2)
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 151.101.56.7
+  servername: ssl.fastly.com
+  skip-cert-verify: true
+  sni: ssl.fastly.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 29|🇬🇧_英国 (4)
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 151.101.56.6
+  servername: ssl.fastly.com
+  skip-cert-verify: true
+  sni: ssl.fastly.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn---ss--s---mitivpn-1.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSus---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 29|🇬🇧_英国 (5)
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 151.101.56.7
+  servername: ssl.fastly.com
+  skip-cert-verify: true
+  sni: ssl.fastly.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn---ss--s---mitivpn-2.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
 - alterId: 0
   cipher: auto
-  name: 29|🇬🇧_英国 (6)
+  name: 29|🇬🇧_英国 (9)
   network: ws
   port: 80
   server: 57.129.132.223
@@ -174,16 +228,16 @@ proxies:
   ws-opts:
     path: /vmess/
 - cipher: aes-128-gcm
-  name: 29|🇬🇧_英国 (7)
+  name: 29|🇬🇧_英国 (15)
   password: shadowsocks
   port: 443
-  server: 141.98.101.178
+  server: 141.98.101.182
   skip-cert-verify: true
   tls: false
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 29|🇬🇧_英国 (8)
+  name: 29|🇬🇧_英国 (16)
   password: shadowsocks
   port: 443
   server: 141.98.101.179
@@ -192,10 +246,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 29|🇬🇧_英国 (9)
+  name: 29|🇬🇧_英国 (17)
   password: shadowsocks
   port: 443
-  server: 141.98.101.182
+  server: 141.98.101.178
   skip-cert-verify: true
   tls: false
   type: ss

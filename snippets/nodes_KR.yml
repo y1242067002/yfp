@@ -30,13 +30,14 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 19,22|🇷KR_41|579KB/s|A004-260618 [75...
+  name: 19,22,29|🇰🇷_韩国
   network: ws
   packet-encoding: xudp
   port: 80
   server: 132.145.80.230
   servername: 132.145.80.230
-  skip-cert-verify: false
+  skip-cert-verify: true
+  sni: 132.145.80.230
   sub_tag: A004-260618
   tls: false
   type: vmess
@@ -168,7 +169,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇰🇷_韩国 (2)
+  name: 29|🇰🇷_韩国 (3)
   port: 80
   server: 217.142.138.61
   skip-cert-verify: true
@@ -178,7 +179,7 @@ proxies:
   uuid: ac1b933d-afff-4487-93ef-f57130a55dff
 - alterId: 0
   cipher: auto
-  name: 29|🇰🇷_韩国 (3)
+  name: 29|🇰🇷_韩国 (4)
   port: 443
   server: 140.238.2.250
   skip-cert-verify: true
