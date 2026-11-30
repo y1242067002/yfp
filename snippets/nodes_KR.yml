@@ -30,14 +30,13 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 19,22,29|🇰🇷_韩国
+  name: 19,22|🇷KR_41|579KB/s|A004-260618 [75...
   network: ws
   packet-encoding: xudp
   port: 80
   server: 132.145.80.230
   servername: 132.145.80.230
-  skip-cert-verify: true
-  sni: 132.145.80.230
+  skip-cert-verify: false
   sub_tag: A004-260618
   tls: false
   type: vmess
@@ -169,17 +168,20 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇰🇷_韩国 (3)
+  name: 29|🇰🇷_韩国 (5)
+  network: ws
   port: 80
-  server: 217.142.138.61
+  server: 132.145.80.230
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    path: /cctv13.m3u8
 - alterId: 0
   cipher: auto
-  name: 29|🇰🇷_韩国 (4)
+  name: 29|🇰🇷_韩国 (6)
   port: 443
   server: 140.238.2.250
   skip-cert-verify: true
@@ -187,3 +189,13 @@ proxies:
   type: vmess
   udp: true
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
+- alterId: 0
+  cipher: auto
+  name: 29|🇰🇷_韩国 (8)
+  port: 80
+  server: 217.142.138.61
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
