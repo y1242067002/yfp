@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 19,22|KR国丨yoyapai.com_3
+  name: 19,22|KR国丨yoyapai.com_2
   network: ws
   port: 25524
   server: 116.93.199.28
@@ -15,7 +15,7 @@ proxies:
     headers:
       Host: ylnhh.cc.cd
     path: /Telegram🇨🇳@WangCai2
-- name: 19,22|🇷KR韩丨yoyapai.com_3
+- name: 19,22|🇷KR韩丨yoyapai.com_2
   network: ws
   port: 8880
   server: 104.17.144.29
@@ -30,7 +30,7 @@ proxies:
     path: /pyip=ProxyIP.KR.CMLiussss.net
 - alterId: 0
   cipher: auto
-  name: 19,22|🇷KR韩国_3
+  name: 19,22|🇷KR韩国_2
   network: ws
   port: 16616
   server: dp8yk.xiaoyan.io
@@ -62,7 +62,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 19,22|🇰🇷KR_21|640KB/s|A004-260618 [3...
+  name: 19,22|🇷KR_4|223KB/s|A004-260618 [354...
   network: none
   packet-encoding: xudp
   port: 443
@@ -75,7 +75,7 @@ proxies:
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
   xudp: true
 - client-fingerprint: chrome
-  name: '19,22|🇷KR_15|106KB/s|A001-260618 [39... #1'
+  name: 19|🇷KR_15|106KB/s|A001-260618 [39...
   network: tcp
   packet-encoding: xudp
   port: 443
@@ -87,7 +87,7 @@ proxies:
   udp: true
   uuid: 9a600801-e889-4705-9adb-bf9aeb366fc7
   xudp: true
-- name: '19,22|🇷KR_12|399KB/s|R002-260618 [42... #1'
+- name: 19|🇷KR_12|399KB/s|R002-260618 [42...
   port: 443
   server: 152.69.230.221
   skip-cert-verify: true
@@ -98,13 +98,14 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 19,22|🇷KR_41|579KB/s|A004-260618 [75...
+  name: 19,22,29|韩国
   network: ws
   packet-encoding: xudp
   port: 80
   server: 132.145.80.230
   servername: 132.145.80.230
-  skip-cert-verify: false
+  skip-cert-verify: true
+  sni: 132.145.80.230
   sub_tag: A004-260618
   tls: false
   type: vmess
@@ -144,7 +145,7 @@ proxies:
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
   xudp: true
 - cipher: aes-256-gcm
-  name: 22|KR国(mibei77.com 米贝节点分享)
+  name: 22|KR韩国(mibei77.com 米贝节点分享)
   password: qpowi_vip_tunnel_2026_secure
   port: 8388
   server: 211.233.33.228
@@ -167,7 +168,7 @@ proxies:
   type: vless
   udp: true
   uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-- name: 22|🇰🇷KR_43|393KB/s|R002-260618 [0...
+- name: 22|KR_43|393KB/s|R002-260618 [012...
   password: VDJjbE0wUWxNMFE2Og
   port: 1090
   server: 121.169.46.116
@@ -321,7 +322,7 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 22|🇷KR_49|553KB/s|M002-260618 [e2...
+  name: 22|🇷KR_5|277KB/s|M002-260618 [e22...
   network: raw
   packet-encoding: xudp
   port: 8888
@@ -362,20 +363,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: 29|🇰🇷_韩国 (5)
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: 29|🇰🇷_韩国 (6)
+  name: 29|韩国 (2)
   port: 443
   server: 140.238.2.250
   skip-cert-verify: true
@@ -385,7 +373,7 @@ proxies:
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇰🇷_韩国 (7)
+  name: 29|韩国 (3)
   port: 443
   reality-opts:
     public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
@@ -398,33 +386,3 @@ proxies:
   type: vless
   udp: true
   uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-- alterId: 0
-  cipher: auto
-  name: 29|🇰🇷_韩国 (8)
-  port: 80
-  server: 217.142.138.61
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
-- client-fingerprint: chrome
-  flow: ''
-  name: 34|韩国|@ripaojiedian
-  network: ws
-  port: 8443
-  server: 140.245.78.119
-  servername: senflarelink-node-4ov84o.pages.dev
-  tls: true
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-    path: '%2F'
-- name: 35|KR_1|1.4MB/s
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5
-  udp: true

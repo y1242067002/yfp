@@ -31,7 +31,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 22,29|🇬🇧_英国 (10)
+  name: 22,29|英国 (2)
   password: shadowsocks
   port: 443
   server: 158.173.24.73
@@ -64,7 +64,7 @@ proxies:
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: 22|🇧GB_28|7.8MB/s|A004-260618 [65...
+  name: 22|🇧GB_4|394KB/s|A004-260618 [65c...
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 98.98.207.163
@@ -72,11 +72,13 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 22|🇧GB_18|865KB/s|A004-260618 [70...
+  name: 22,29|英国 (5)
   password: shadowsocks
   port: 443
   server: 141.98.101.181
+  skip-cert-verify: true
   sub_tag: A004-260618
+  tls: false
   type: ss
   udp: true
 - cipher: rc4-md5
@@ -104,7 +106,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇧GB_5|3.5MB/s|M003-260806 [a5d...
+  name: 22|🇬GB_3|209KB/s|M003-260806 [a5d...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.114.120.221
@@ -112,7 +114,7 @@ proxies:
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: 22|🇧GB_27|3.5MB/s|A004-260618 [b5...
+  name: 22|🇧GB_2|348KB/s|A004-260618 [b56...
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 146.70.46.199
@@ -160,7 +162,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇬🇧_英国 (13)
+  name: 29|英国 (7)
   network: ws
   port: 80
   server: 57.129.132.223
@@ -170,7 +172,34 @@ proxies:
   udp: true
   uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
   ws-opts:
-    path: /vmess/
+    path: /vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- cipher: aes-128-gcm
+  name: 29|英国 (3)
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.178
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 29|英国 (4)
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.179
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 29|英国 (6)
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.182
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇬🇧 英国 V2CROSS.COM

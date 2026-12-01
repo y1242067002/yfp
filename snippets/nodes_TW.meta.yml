@@ -1,11 +1,10 @@
 proxies:
-- client-fingerprint: chrome
-  name: 19,22,33|🇹🇼 台湾|@ripaojiedian
+- name: 19,22|🇹🇼TW台湾丨yoyapai.com_2
   password: 2902c46c8493
   port: 443
   server: rtifgjdr.df6h451rh.xin
   servername: docs.microsoft.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: docs.microsoft.com
   tls: true
   type: anytls
@@ -22,7 +21,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 19,22|🇹TW丨yoyapai.com_3
+  name: 19,22|🇹TW丨yoyapai.com_2
   port: 443
   reality-opts:
     public-key: qvekI7tKB1NDnZA6JcS_24aV4n8mlCbI3SFvkRr22wg
@@ -37,7 +36,7 @@ proxies:
   uuid: 31a40f42-4ad6-4a32-a760-71102b459584
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22|TW台湾(mibei77.com 米贝节点分享) (7)
+  name: 19,22|TW台湾(mibei77.com 米贝节点分享) (7)_2
   port: 19482
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
@@ -52,7 +51,7 @@ proxies:
   uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '19,22|TW台湾(mibei77.com 米贝节点分享) (6) #1'
+  name: 19|TW台湾(mibei77.com 米贝节点分享) (6)
   port: 51283
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
@@ -67,14 +66,14 @@ proxies:
   uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22|TW台湾(mibei77.com 米贝节点分享) (8)
+  name: 19,22,29|台湾 (9)
   port: 47396
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
     short-id: fa514b83
   server: free.fugui.lol
   servername: swdist.apple.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: swdist.apple.com
   tls: true
   type: vless
@@ -136,10 +135,105 @@ proxies:
     headers:
       Host: senflarelink-node-wj1gsa.pages.dev
     path: /flow=fp=chrome
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 22|TW台湾(mibei77.com 米贝节点分享) (9)_2
+  port: 47396
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  skip-cert-verify: false
+  sni: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 22,29|台湾
+  port: 62015
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  skip-cert-verify: true
+  sni: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 22|TW台湾(mibei77.com 米贝节点分享) (11)
+  port: 62015
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  skip-cert-verify: false
+  sni: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 22,29|台湾 (10)
+  port: 54075
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  skip-cert-verify: true
+  sni: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+- name: 29|台湾 (8)
+  network: ws
+  port: 59317
+  server: 156.245.236.104
+  skip-cert-verify: true
+  tls: false
+  type: vless
+  udp: true
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  ws-opts:
+    path: /adac6223
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|台湾 (2)
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+  server: 107.149.176.137
+  servername: www.17173.com
+  skip-cert-verify: true
+  sni: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
 - name: 33|🇹🇼 台湾3|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: 33|🇹🇼 台湾|@ripaojiedian
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   type: anytls

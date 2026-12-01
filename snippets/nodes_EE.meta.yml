@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22|🇪EE爱沙尼亚丨yoyapai.com (2)_3
+  name: 19,22|🇪EE爱沙尼亚丨yoyapai.com (2)_2
   port: 443
   reality-opts:
     public-key: uqLRHVERHP974FJk39ltiV8pkcGAWYKJfOJ1nMALahU
@@ -18,7 +18,7 @@ proxies:
   - http/1.1
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '19,22|🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.c... #3'
+  name: '19,22|🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.c... #2'
   port: 443
   server: 138.124.100.128
   servername: ee4.fast-connect-service.site
@@ -38,7 +38,7 @@ proxies:
   type: http
   udp: true
   username: ''
-- name: 19,22|EE_1|1.1MB/s|K001-260618 [ea6f...
+- name: 19,22|🇪EE_1|254KB/s|K001-260618 [ea6...
   password: None
   port: 9443
   server: 192.159.101.174
@@ -88,3 +88,20 @@ proxies:
   type: http
   udp: true
   username: ''
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  grpc-opts: {}
+  name: 29|爱沙尼亚
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  server: 15b171g.nl7.h1clayd.click
+  servername: 15b171g.nl7.h1clayd.click
+  skip-cert-verify: true
+  sni: 15b171g.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839

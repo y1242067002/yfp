@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19,22,29|🇩🇪_德国 (3) (2)
+  name: 19,22,29|德国 (5)
   port: 443
   reality-opts:
     public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
@@ -15,7 +15,7 @@ proxies:
   udp: true
   uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
 - client-fingerprint: chrome
-  name: 19,22|GB國丨yoyapai.com_3
+  name: 19,22|GB國丨yoyapai.com_2
   network: ws
   port: 8443
   server: ad-010.pixel9xdmq.info
@@ -31,7 +31,7 @@ proxies:
       Host: ad-010.pixel9xdmq.info
     path: /
 - client-fingerprint: chrome
-  name: '19,22|GB英国(mibei77.com 米贝节点分享) (3) #1'
+  name: 19|GB英国(mibei77.com 米贝节点分享) (3)
   network: ws
   port: 8443
   server: 178.104.77.229
@@ -186,7 +186,7 @@ proxies:
         (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
     path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
   xudp: true
-- name: 22|🇧GB_19|702KB/s [1c273bf3b45f]
+- name: 22|🇧GB_5|228KB/s [1c273bf3b45f]
   password: ''
   port: 9443
   server: 37.221.113.162
@@ -204,7 +204,7 @@ proxies:
   type: http
   udp: true
 - cipher: aes-128-gcm
-  name: 22,29|🇬🇧_英国 (10)
+  name: 22,29|英国 (2)
   password: shadowsocks
   port: 443
   server: 158.173.24.73
@@ -294,7 +294,7 @@ proxies:
     x-padding-bytes: 100-1000
   xudp: true
 - client-fingerprint: chrome
-  name: 22|🇧GB_25|1.8MB/s|C002-260622 [aa...
+  name: 22|🇧GB_6|590KB/s|C002-260622 [aa5...
   network: ws
   packet-encoding: xudp
   port: 443
@@ -350,7 +350,7 @@ proxies:
   type: http
   udp: true
 - cipher: rc4-md5
-  name: 22|🇧GB_28|7.8MB/s|A004-260618 [65...
+  name: 22|🇧GB_4|394KB/s|A004-260618 [65c...
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 98.98.207.163
@@ -358,11 +358,13 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 22|🇧GB_18|865KB/s|A004-260618 [70...
+  name: 22,29|英国 (5)
   password: shadowsocks
   port: 443
   server: 141.98.101.181
+  skip-cert-verify: true
   sub_tag: A004-260618
+  tls: false
   type: ss
   udp: true
 - cipher: rc4-md5
@@ -440,7 +442,7 @@ proxies:
     path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
   xudp: true
 - cipher: aes-256-gcm
-  name: 22|🇧GB_5|3.5MB/s|M003-260806 [a5d...
+  name: 22|🇬GB_3|209KB/s|M003-260806 [a5d...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.114.120.221
@@ -448,7 +450,7 @@ proxies:
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: 22|🇧GB_27|3.5MB/s|A004-260618 [b5...
+  name: 22|🇧GB_2|348KB/s|A004-260618 [b56...
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 146.70.46.199
@@ -560,22 +562,78 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 29|🇬🇧_英国 (12)
+- client-fingerprint: chrome
+  encryption: none
+  name: 22|🇧GB_7|682KB/s|M003-260806 [3d6...
   network: ws
-  port: 80
-  server: 57.129.132.223
-  servername: '---@external_net---@external_net---@external_net---@external_net---@external_net'
-  skip-cert-verify: true
-  sni: '---@external_net---@external_net---@external_net---@external_net---@external_net'
-  tls: false
+  packet-encoding: xudp
+  port: 52014
+  server: 57.129.130.10
+  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  sub_tag: M003-260806
+  tls: true
   type: vless
   udp: true
-  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
+  uuid: bca740c6-6704-48ba-99da-7d7a31768d73
   ws-opts:
-    path: /vless/
+    headers:
+      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 22|🇬🇧GB_8|313KB/s|F003-260618 [af...
+  network: ws
+  packet-encoding: xudp
+  port: 52014
+  server: 57.129.130.34
+  servername: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
+  sub_tag: F003-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: d44da6cd-10d2-4189-a167-49e9f35c7143
+  ws-opts:
+    headers:
+      Host: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.63 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- name: 22|🇬🇧GB_1|663KB/s|P002-260618 [b4...
+  password: None
+  port: 9443
+  server: 37.120.233.34
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 22|🇧GB_9|914KB/s|M003-260806 [dbd...
+  network: ws
+  packet-encoding: xudp
+  port: 52014
+  server: 57.129.130.34
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: f93c8233-67ad-42d1-bcab-6e16fd9d4ae9
+  ws-opts:
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/41.0.2228.0 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇬🇧_英国 (13)
+  name: 29|英国 (7)
   network: ws
   port: 80
   server: 57.129.132.223
@@ -585,7 +643,62 @@ proxies:
   udp: true
   uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
   ws-opts:
-    path: /vmess/
+    path: /vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- name: 29|英国 (10)
+  network: ws
+  port: 80
+  server: 57.129.132.223
+  servername: '---@V2ray_confiig'
+  skip-cert-verify: true
+  sni: '---@V2ray_confiig'
+  tls: false
+  type: vless
+  udp: true
+  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
+  ws-opts:
+    path: /vless/
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|英国
+  port: 443
+  reality-opts:
+    public-key: uNL3_EHXan1xpM4dOZDPN46p0hKl33r1KFKXeLkNUzQ
+    short-id: 33d8d13bbf075eda
+  server: 31.76.39.214
+  servername: ldepta.shhgang.top
+  skip-cert-verify: true
+  sni: ldepta.shhgang.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06e4106d-7ba1-4a09-8693-c9468da434ca
+- cipher: aes-128-gcm
+  name: 29|英国 (3)
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.178
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 29|英国 (4)
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.179
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 29|英国 (6)
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.182
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇬🇧 英国 V2CROSS.COM
