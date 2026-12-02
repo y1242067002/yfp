@@ -43,7 +43,7 @@ proxies:
     headers:
       Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
     path: /
-- name: 19,22|🇷KR_22|321KB/s|A004-260618 [2d...
+- name: 19|🇷KR_3|134KB/s|A004-260618 [2d4...
   network: ws
   packet-encoding: xudp
   port: 25555
@@ -98,7 +98,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 19,22,29|韩国
+  name: 19,29|韩国
   network: ws
   packet-encoding: xudp
   port: 80
@@ -118,7 +118,7 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 19,22|🇰🇷KR_29|613KB/s|R002-260618 [9...
+  name: 19|🇷KR_10|220KB/s|R002-260618 [97...
   network: tcp
   packet-encoding: xudp
   port: 800
@@ -132,189 +132,13 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 19,22|🇷KR_24|773KB/s|C002-260622 [eb...
+  name: 19,22|🇷KR_1|210KB/s|M002-260618 [8cf...
   network: tcp
   packet-encoding: xudp
   port: 443
   server: 140.238.2.250
-  skip-cert-verify: false
-  sub_tag: C002-260622
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|KR韩国(mibei77.com 米贝节点分享)
-  password: qpowi_vip_tunnel_2026_secure
-  port: 8388
-  server: 211.233.33.228
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22|KR国(mibei77.com 米贝节点分享)_2
-  port: 443
-  reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
-  server: w.fugui.us
-  servername: w.fugui.us
-  skip-cert-verify: false
-  sni: w.fugui.us
-  tls: true
-  type: vless
-  udp: true
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-- name: 22|KR_43|393KB/s|R002-260618 [012...
-  password: VDJjbE0wUWxNMFE2Og
-  port: 1090
-  server: 121.169.46.116
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: VDJjbE0wUWxNMFE2Og
-- alpn:
-  - http/1.1
-  name: 22|🇷KR_50|183KB/s|M003-260806 [21...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 188.114.98.0
-  servername: krc.80782636.xyz
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  ws-opts:
-    headers:
-      Host: krc.80782636.xyz
-      User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; SM-G7102 Build/KOT49H) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /kw7x2mq9
-  xudp: true
-- name: 22|🇰🇷KR_42|289KB/s|R002-260618 [3...
-  password: Og%3D%3D
-  port: 1090
-  server: 121.169.46.116
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: Og%3D%3D
-- client-fingerprint: chrome
-  encryption: none
-  name: 22|🇰🇷KR_52|403KB/s|M003-260806 [3...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 104.26.13.54
-  servername: krc.80782636.xyz
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  ws-opts:
-    headers:
-      Host: krc.80782636.xyz
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1606 Build/MMB29M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
-    path: /kw7x2mq9
-  xudp: true
-- name: 22|🇷KR_39|176KB/s|R002-260618 [52...
-  port: 1090
-  server: 121.169.46.116
-  sub_tag: R002-260618
-  tls: false
-  type: socks5
-  udp: true
-  username: Og%3D%3D
-- alterId: 0
-  cipher: auto
-  name: 22|🇷KR_38|669KB/s|M002-260618 [62...
-  network: ws
-  packet-encoding: xudp
-  port: 80
-  server: 132.145.80.230
-  servername: kr02.a0a.xyz
   skip-cert-verify: false
   sub_tag: M002-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: kr02.a0a.xyz
-    path: /cctv13.m3u8
-  xudp: true
-- client-fingerprint: chrome
-  name: 22|🇷KR_15|169KB/s|A004-260618 [90...
-  network: tcp
-  password: p5jTPcffLgi4gaNOJd2KUTb9YEPBBD5B
-  port: 56127
-  server: 154.90.62.70
-  skip-cert-verify: true
-  sni: 154.90.62.70
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 22|🇰🇷KR_53|377KB/s|M003-260806 [9...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 162.159.160.73
-  servername: krc.80782636.xyz
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  ws-opts:
-    headers:
-      Host: krc.80782636.xyz
-      User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
-        Chrome/12.0.742.100 Safari/534.30
-    path: /kw7x2mq9
-  xudp: true
-- cipher: aes-256-cfb
-  name: 22|🇰🇷KR_1|524KB/s|A004-260618 [a2...
-  password: qwerREWQ@@
-  port: 4652
-  server: 218.237.185.234
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 22|🇷KR_40|533KB/s|M003-260806 [c2...
-  network: tcp
-  packet-encoding: xudp
-  port: 8888
-  server: 146.56.112.110
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: false
-  type: vmess
-  udp: true
-  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 22|🇷KR_19|679KB/s|C002-260622 [ca...
-  network: raw
-  packet-encoding: xudp
-  port: 443
-  server: 140.238.2.250
-  skip-cert-verify: false
-  sub_tag: C002-260622
   tls: false
   type: vmess
   udp: true
@@ -334,33 +158,36 @@ proxies:
   udp: true
   uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
   xudp: true
-- client-fingerprint: chrome
-  name: 22|🇷KR_47|591KB/s|A001-260618 [fc...
-  network: ws
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 22|🇷KR_3|303KB/s|M003-260806 [c2b...
+  network: tcp
   packet-encoding: xudp
-  port: 8443
-  server: 131.186.22.95
-  servername: senflarelink-node-il65vh.pages.dev
-  sub_tag: A001-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-il65vh.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /flow=
-  xudp: true
-- name: 28|KR-@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 3.35.19.113
-  skip-cert-verify: true
-  sni: www.bing.com
+  port: 8888
+  server: 146.56.112.110
+  skip-cert-verify: false
+  sub_tag: M003-260806
   tls: false
-  type: hysteria2
+  type: vmess
+  udp: true
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 22|🇰🇷KR_2|253KB/s|C002-260622 [ca...
+  network: raw
+  packet-encoding: xudp
+  port: 443
+  server: 140.238.2.250
+  skip-cert-verify: false
+  sub_tag: C002-260622
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 29|韩国 (2)
