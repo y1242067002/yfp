@@ -121,7 +121,7 @@ proxies:
       User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/67.0.3396.87 Safari/537.36
     path: /trsVu9Ualb1DOfGjpw
-- name: 19,35|🇩🇪DE_2|1.7MB/s
+- name: 19,35|🇩🇪DE_2|2.2MB/s
   password: 'null'
   port: 443
   server: 172.64.68.89
@@ -416,7 +416,7 @@ proxies:
   type: http
   udp: true
   username: ''
-- name: 19|🇷FR_8|148KB/s|P002-260618 [b3d...
+- name: 19,35|🇷FR_3|4.3MB/s
   password: 'null'
   port: 443
   server: 82.66.235.221
@@ -479,12 +479,12 @@ proxies:
   type: vless
   udp: true
   uuid: d97fa448-3c3c-4da5-b9e5-8f62f35f68a0
-- name: 22,29|法国
+- name: 22|FR国(mibei77.com 米贝节点分享)_3
   network: ws
   port: 8443
   server: 13.140.156.31
   servername: v9-eim.pages.dev
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: v9-eim.pages.dev
   tls: true
   type: vless
@@ -802,11 +802,11 @@ proxies:
     path: /
   xudp: true
 - cipher: chacha20-ietf-poly1305
-  name: 22,29|法国 (6)
+  name: 22,29|🇫🇷_法国 (2)
   password: ySGkGhr2sKHV
   port: 443
   server: 23.162.152.245
-  skip-cert-verify: true
+  skip-cert-verify: false
   sub_tag: S004-260618
   tls: false
   type: ss
@@ -1615,54 +1615,35 @@ proxies:
     max-early-data: 2560
     path: /I0IHonn0TGa2xaOO
   xudp: true
-- alterId: 0
-  cipher: auto
-  name: 29,35|HK_1|2.6MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 16622
-  server: m.cnmjin.net
-  servername: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-  skip-cert-verify: false
-  sni: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-  tls: false
-  type: vmess
-  udp: true
-  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
-  ws-opts:
-    headers:
-      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-    path: /
-  xudp: true
-- name: 29|法国 (7)
+- name: 29|🇫🇷_法国 (3)
   network: ws
   port: 80
   server: 152.228.162.19
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: false
   type: vless
   udp: true
   uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
   ws-opts:
     path: /vless/
-- name: 29|法国 (8)
+- name: 29|🇫🇷_法国 (4)
   network: ws
   port: 80
   server: ov-france1.09vpn.com
   servername: ov-france1.09vpn.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: ov-france1.09vpn.com
   tls: false
   type: vless
   udp: true
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
   ws-opts:
     path: /vless/
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 35|FR_1|2.0MB/s
+  name: 35|FR_1|2.3MB/s
   password: dongtaiwang.com
   port: 24667
   server: 62.210.124.132
@@ -1675,22 +1656,9 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 35|🇫🇷FR_2|2.3MB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.124.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11 Mbps
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: '55'
-  name: 35|🇫🇷FR_3|1.2MB/s
+  name: 35|🇫🇷FR_2|1.1MB/s
   obfs: ''
   port: 36699
   protocol: ''
@@ -1700,31 +1668,6 @@ proxies:
   type: hysteria
   udp: true
   up: '11'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  disable-sni: true
-  down: '50'
-  name: 35|🇷FR_4|3.2MB/s
-  obfs: ''
-  port: 24667
-  protocol: ''
-  server: 62.210.70.191
-  skip-cert-verify: true
-  sni: 62.210.70.191
-  type: hysteria
-  udp: true
-  up: '10'
-- name: 35|🇷FR_5|1.1MB/s
-  password: 'null'
-  port: 8090
-  server: 83.206.1.225
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - cipher: aes-256-cfb
   name: 36|[SS] 🇫🇷 _FR_法国
   password: asdKkaskJKfnsa

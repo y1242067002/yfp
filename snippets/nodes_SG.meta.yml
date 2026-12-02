@@ -421,12 +421,12 @@ proxies:
   udp: true
   uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
 - client-fingerprint: chrome
-  name: 22,29|新加坡
+  name: 22,29|🇸🇬_新加坡
   network: ws
   port: 443
   server: 188.166.231.184
   servername: v1n4.11676767.xyz
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: v1n4.11676767.xyz
   tls: true
   type: vless
@@ -620,26 +620,12 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 35|SG_1|2.5MB/s
+  name: 35|🇬SG_1|2.7MB/s
   network: tcp
-  packet-encoding: xudp
-  port: 37998
-  reality-opts:
-    public-key: j7lihAdLvNKWg67WMGQsRSM8WFbaUK5dAi7D2R7iXHM
-    short-id: d5a01375
-  server: vl-x2.qz10086.top
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d235ad20-8f30-441e-871e-ee2695e4c430
-  xudp: true
-- name: 35|SG_2|1.3MB/s
-  password: ''
-  port: 9090
-  server: 167.172.76.176
+  password: Z5lvhmLqSc
+  port: 48994
+  server: 173.234.15.84
   skip-cert-verify: true
-  type: http
+  sni: m.microsoft.com
+  type: trojan
   udp: true
-  username: ''

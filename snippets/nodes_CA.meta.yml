@@ -248,16 +248,16 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 22,29|加拿大 (2)
+  name: 22,29|🇨🇦_加拿大 (2)
   password: shadowsocks
   port: 443
   server: 149.22.95.183
-  skip-cert-verify: true
+  skip-cert-verify: false
   sub_tag: A004-260618
   tls: false
   type: ss
   udp: true
-- name: 22|🇦CA_16|219KB/s|R002-260618 [46...
+- name: 22,35|CA_1|1.7MB/s
   port: 443
   server: 206.223.183.13
   skip-cert-verify: true
@@ -274,11 +274,11 @@ proxies:
   type: http
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 22,29|加拿大 (3)
+  name: 22,29|🇨🇦_加拿大 (2) (2)
   password: PmCqK98WqhSC
   port: 443
   server: 134.195.198.163
-  skip-cert-verify: true
+  skip-cert-verify: false
   sub_tag: M003-260806
   tls: false
   type: ss
@@ -354,12 +354,12 @@ proxies:
       Host: v1n4.11676767.xyz
     path: /pdf/out.html
 - client-fingerprint: chrome
-  name: 22,29|加拿大
+  name: 22,29|🇨🇦_加拿大
   network: ws
   port: 2083
   server: 147.182.158.54
   servername: v1n4.11676767.xyz
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: v1n4.11676767.xyz
   tls: true
   type: vless

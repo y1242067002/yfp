@@ -59,12 +59,12 @@ proxies:
     headers:
       Host: notls.lukongtou.eu.org
     path: Telegram-WangCai2🇨🇳
-- name: 19,22,29|日本 (2)
+- name: '19,22|JP日本(mibei77.com 米贝节点分享) (3) #1'
   network: ws
   port: 11424
   server: 38.47.96.220
   servername: notls.lukongtou.eu.org
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: notls.lukongtou.eu.org
   tls: true
   type: vless
@@ -970,11 +970,11 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - cipher: aes-128-gcm
-  name: 22,29|日本 (5)
+  name: 22,29|🇯🇵_日本 (5)
   password: shadowsocks
   port: 443
   server: 149.22.87.240
-  skip-cert-verify: true
+  skip-cert-verify: false
   sub_tag: A001-260618
   tls: false
   type: ss
@@ -1100,11 +1100,11 @@ proxies:
       Host: notls.lukongtou.eu.org
     path: Telegram-WangCai2
 - cipher: aes-128-gcm
-  name: 22,29|日本 (3)
+  name: 22,29|🇯🇵_日本 (3)
   password: shadowsocks
   port: 443
   server: 149.22.87.241
-  skip-cert-verify: true
+  skip-cert-verify: false
   sub_tag: A001-260618
   tls: false
   type: ss
@@ -1148,14 +1148,28 @@ proxies:
         (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
     path: /@Marisa_kristi
   xudp: true
+- client-fingerprint: chrome
+  name: 29|日期：12-02
+  network: ws
+  port: 443
+  server: 68.183.72.92
+  servername: v1-24z.pages.dev
+  skip-cert-verify: false
+  sni: v1-24z.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    path: /
 - alterId: 0
   cipher: auto
-  name: 29|日本 (6)
+  name: 29|🇯🇵_日本 (2)
   network: ws
   port: 80
   server: 168.138.43.75
   servername: 168.138.43.75
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: 168.138.43.75
   tls: false
   type: vmess
@@ -1167,37 +1181,25 @@ proxies:
     path: /cctv13.m3u8
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|日本 (7)
+  name: 29|🇯🇵_日本
   port: 443
   reality-opts:
     public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
     short-id: bd6f67b6b2152b45
   server: 31.76.91.98
   servername: fuji.etherhub.cc
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: fuji.etherhub.cc
   tls: true
   type: vless
   udp: true
   uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|日本 (8)
-  port: 443
-  server: 23.27.11.86
-  servername: jp.burmy.xyz
-  skip-cert-verify: true
-  sni: jp.burmy.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e8a346c2-e14c-4f82-876f-367dc19ee541
 - cipher: aes-128-gcm
-  name: 29|日本 (4)
+  name: 29|🇯🇵_日本 (4)
   password: shadowsocks
   port: 443
   server: 149.22.87.204
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: false
   type: ss
   udp: true
@@ -1349,13 +1351,26 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 35|JP_1|3.3MB/s
-  password: ''
+- name: 35|JP_1|3.5MB/s
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  udp: true
+  username: tB4vN7qP
+- name: 35|🇵JP_2|1.2MB/s
   port: 443
   server: fan.571589.xyz
-  skip-cert-verify: true
   sni: fan.571589.xyz
   tls: true
   type: http
   udp: true
-  username: ''
+- name: 35|🇯🇵JP_3|3.3MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  skip-cert-verify: true
+  type: socks5
+  udp: true
+  username: paZFN3JA

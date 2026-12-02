@@ -784,11 +784,11 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 22,29|日本 (5)
+  name: 22,29|🇯🇵_日本 (5)
   password: shadowsocks
   port: 443
   server: 149.22.87.240
-  skip-cert-verify: true
+  skip-cert-verify: false
   sub_tag: A001-260618
   tls: false
   type: ss
@@ -829,23 +829,23 @@ proxies:
     path: /cctv13.m3u8
   xudp: true
 - cipher: aes-128-gcm
-  name: 22,29|日本 (3)
+  name: 22,29|🇯🇵_日本 (3)
   password: shadowsocks
   port: 443
   server: 149.22.87.241
-  skip-cert-verify: true
+  skip-cert-verify: false
   sub_tag: A001-260618
   tls: false
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 29|日本 (6)
+  name: 29|🇯🇵_日本 (2)
   network: ws
   port: 80
   server: 168.138.43.75
   servername: 168.138.43.75
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: 168.138.43.75
   tls: false
   type: vmess
@@ -856,11 +856,11 @@ proxies:
       Host: 168.138.43.75
     path: /cctv13.m3u8
 - cipher: aes-128-gcm
-  name: 29|日本 (4)
+  name: 29|🇯🇵_日本 (4)
   password: shadowsocks
   port: 443
   server: 149.22.87.204
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: false
   type: ss
   udp: true
