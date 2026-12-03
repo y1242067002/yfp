@@ -1,6 +1,6 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 19,22|🇺_RU丨yoyapai.com_2
+  name: 19|🇺_RU丨yoyapai.com
   password: 895b4b796a357570
   port: 10910
   server: 176.32.35.51
@@ -9,7 +9,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,22|🇷🇺_RU俄羅斯丨yoyapai.com (2)_2
+  name: 19|🇷🇺_RU俄羅斯丨yoyapai.com (2)
   password: 895b4b796a357570
   port: 10916
   server: 176.32.35.51
@@ -18,7 +18,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,22|🇷🇺_RU俄羅斯丨yoyapai.com (3)_2
+  name: 19|🇷🇺_RU俄羅斯丨yoyapai.com (3)
   password: bdb313adf74c2ede
   port: 20188
   server: 195.133.5.207
@@ -26,10 +26,25 @@ proxies:
   tls: false
   type: ss
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 19|🇺RU俄斯丨yoyapai.com
+  port: 2027
+  reality-opts:
+    public-key: ISa-DZOI4LRRb9DHMFYm5oFqBXDjYzz0hVWUfWvzLmo
+    short-id: dc8109baf0f607ea
+  server: 78.159.247.253
+  servername: storage.yandex.net
+  skip-cert-verify: false
+  sni: storage.yandex.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 851ed0d8-a37b-452d-8ef2-5b6c2d28a060
 - client-fingerprint: random
   grpc-opts:
     grpc-service-name: ru-api
-  name: 19,22|🇺RU俄罗斯丨yoyapai.com (2)_2
+  name: 19|🇺RU俄罗斯丨yoyapai.com (2)
   network: grpc
   port: 443
   reality-opts:
@@ -43,7 +58,7 @@ proxies:
   udp: true
   uuid: c6e3c24c-ce20-4ad5-8c8c-68cb05890ea8
 - cipher: aes-256-gcm
-  name: 19,22|🇷🇺 RU俄羅斯丨yoyapai.com_2
+  name: 19|🇺 RU俄羅斯丨yoyapai.com
   password: 7e1dd4c55bf85da5
   port: 30129
   server: 212.192.13.91
@@ -51,8 +66,8 @@ proxies:
   tls: false
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 19,22,29|🇷🇺_俄罗斯 (3)
+- client-fingerprint: qq
+  name: 19,29|🇷🇺_俄罗斯 (12)
   port: 443
   server: 136.148.83.70
   servername: aszbk-ru-78dc.my-fade.cloud
@@ -62,9 +77,9 @@ proxies:
   type: vless
   udp: true
   uuid: 00000000-0000-0001-0000-000000000000
-- client-fingerprint: safari
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22,29|🇷🇺_俄罗斯 (14)
+  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (16)
   port: 443
   reality-opts:
     public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
@@ -78,7 +93,7 @@ proxies:
   udp: true
   uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
 - client-fingerprint: qq
-  name: 19,22|GB英国(mibei77.com 米贝节点分享) (2)_3
+  name: 19|GB英国(mibei77.com 米贝节点分享) (2)
   port: 443
   server: 136.148.83.71
   servername: wccfu-ru-79dc.my-fade.cloud
@@ -88,243 +103,10 @@ proxies:
   type: vless
   udp: true
   uuid: 00000000-0000-0001-0000-000000000000
-- client-fingerprint: firefox
-  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (5)
-  network: ws
-  port: 8454
-  server: 213.183.45.23
-  servername: store.plumstatic.com
-  skip-cert-verify: false
-  sni: store.plumstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  ws-opts:
-    path: /ws
-- client-fingerprint: firefox
-  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (8)
-  network: ws
-  port: 8444
-  server: 213.183.45.23
-  servername: media.plumstatic.com
-  skip-cert-verify: false
-  sni: media.plumstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  ws-opts:
-    path: /ws
-- client-fingerprint: qq
-  flow: xtls-rprx-vision
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
   name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (9)
-  port: 443
-  reality-opts:
-    public-key: u9GnN8KGzfV0xQj6R8Ydp1nvY4exEWlTIcIbA27N0Wo
-    short-id: bad10ef561d2e2a1
-  server: 103.88.241.220
-  servername: ruhongmicro2.gangplatform.com
-  skip-cert-verify: false
-  sni: ruhongmicro2.gangplatform.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9df9ee1a-0671-4c6c-93c7-65598fb946f7
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (10)
-  port: 443
-  reality-opts:
-    public-key: 2GYWewnpSKVqp2AXm1hEZ-av8iApLPa62V7rxpxt1SE
-    short-id: b9bb317e9c9e2627
-  server: 45.150.37.169
-  servername: rumicro641.richhoodfoc.com
-  skip-cert-verify: false
-  sni: rumicro641.richhoodfoc.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9df9ee1a-0671-4c6c-93c7-65598fb946f7
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (11)
-  port: 443
-  reality-opts:
-    public-key: fPvZxeP0GErdI22fbEAqbMaz-QMumNIDzBNgKZmRsWY
-    short-id: a7b12f3265f97f4a
-  server: 84.54.44.117
-  servername: rumicro642.richhoodfoc.com
-  skip-cert-verify: false
-  sni: rumicro642.richhoodfoc.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9df9ee1a-0671-4c6c-93c7-65598fb946f7
-- name: 19,22,29|🇮🇳_印度 (2) (2)
-  network: ws
-  port: 443
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
-  skip-cert-verify: false
-  sni: xray-ikmqcro3-rapid-river-6.cloady.io
-  tls: true
-  type: vless
-  udp: true
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-  ws-opts:
-    path: /c54a815e676d9acc
-- client-fingerprint: chrome
-  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (13)
-  network: ws
-  port: 8443
-  server: 179.255.137.204
-  servername: senflarelink-node-xfcyh2.pages.dev
-  skip-cert-verify: false
-  sni: senflarelink-node-xfcyh2.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-xfcyh2.pages.dev
-    path: /
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 19|RU_1|412KB/s|B007-260618 [9cb1...
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  server: 201.24.116.192
-  servername: vps3.nemnogogo.com
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (6)_...
-  network: ws
-  port: 443
-  server: bookend.filnex.baby
-  servername: ferncrest.gerqix.online
-  skip-cert-verify: false
-  sni: ferncrest.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: bookend.filnex.baby
-    path: /api/de1/stream
-- client-fingerprint: chrome
-  name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (13) #1'
-  port: 5269
-  reality-opts:
-    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
-    short-id: 4b198dc3bfffb7af
-  server: 82.202.182.32
-  servername: max.ru
-  skip-cert-verify: false
-  sni: max.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (7)_...
-  network: ws
-  port: 443
-  server: mintleaf.moltex.click
-  servername: mintleaf.moltex.click
-  skip-cert-verify: false
-  sni: mintleaf.moltex.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    path: /api/de4/stream
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (10) #1'
-  port: 18442
-  reality-opts:
-    public-key: qcQLgmXcaZnmi6G19qfREf1_vj-f05z8CVW0q8-4vyQ
-    short-id: fdf358c631f381c3
-  server: 37.18.14.25
-  servername: sbmicro731.alexdjane.am
-  skip-cert-verify: false
-  sni: sbmicro731.alexdjane.am
-  tls: true
-  type: vless
-  udp: true
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-- client-fingerprint: chrome
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (15)
-  network: ws
-  port: 8443
-  server: xinnusvpn.duckdns.org
-  servername: xinnusvpn.duckdns.org
-  skip-cert-verify: false
-  sni: xinnusvpn.duckdns.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  ws-opts:
-    headers:
-      Host: xinnusvpn.duckdns.org
-    path: /wsnl
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 22|RU俄罗(mibei77.com 米贝节点分享) (10)_...
-  network: ws
-  port: 443
-  server: woodgrain.filnex.baby
-  servername: larchbank.elvano.website
-  skip-cert-verify: false
-  sni: larchbank.elvano.website
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: woodgrain.filnex.baby
-    path: /api/de2/stream
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (11)...
-  network: ws
-  port: 443
-  server: sienna.merlano.monster
-  servername: sienna.merlano.monster
-  skip-cert-verify: false
-  sni: sienna.merlano.monster
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: sienna.merlano.monster
-    path: /api/de4/stream
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (10)...
   network: grpc
   port: 443
   server: vps3.nemnogogo.com
@@ -340,7 +122,7 @@ proxies:
   client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: mobile.api.Event
-  name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (9)_... #1'
+  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (8)
   network: grpc
   port: 443
   server: 201.51.12.98
@@ -353,7 +135,7 @@ proxies:
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
 - grpc-opts:
     grpc-service-name: mobile.api.Event
-  name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (11)... #1'
+  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (10)
   network: grpc
   port: 443
   server: vps3.nemnogogo.com
@@ -365,7 +147,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: mobile.api.Event
-  name: 22|南非(mibei77.com 米贝节点分享) (4)
+  name: 19|非(mibei77.com 米贝节点分享) (2)
   network: grpc
   port: 443
   server: 201.51.12.98
@@ -376,115 +158,11 @@ proxies:
   type: vless
   udp: true
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- client-fingerprint: chrome
-  name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (13)... #1'
-  network: ws
-  port: 443
-  server: 185.153.198.86
-  servername: vlso5.1d.mom
-  skip-cert-verify: false
-  sni: vlso5.1d.mom
-  tls: true
-  type: vless
-  udp: true
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  ws-opts:
-    headers:
-      Host: vlso5.1d.mom
-    path: /socks5=888:888@hkip.1d.mom:1080
-- client-fingerprint: random
-  grpc-opts:
-    grpc-service-name: grpc-ru
-  name: 22|RU_1|269KB/s|M003-260806 [4a8e...
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  server: 147.45.175.81
-  servername: xssite.webredirect.org
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  xudp: true
-- name: 22|🇷🇺RU_4|327KB/s|R002-260618 [5a...
-  port: 443
-  server: 178.219.43.226
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: safari
-  encryption: none
-  grpc-opts:
-    grpc-service-name: grpc-ru
-  name: 22|🇺RU_2|1.0MB/s|M003-260806 [8e9...
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  server: xsru1.ddnsfree.com
-  servername: xsru1.ddnsfree.com
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 22|RU_3|839KB/s|M003-260806 [d0ac...
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  server: 200.169.179.233
-  servername: vps3.nemnogogo.com
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  xudp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22|🇺RU俄斯丨yoyapai.com_2
-  port: 2027
-  reality-opts:
-    public-key: ISa-DZOI4LRRb9DHMFYm5oFqBXDjYzz0hVWUfWvzLmo
-    short-id: dc8109baf0f607ea
-  server: 78.159.247.253
-  servername: storage.yandex.net
-  skip-cert-verify: false
-  sni: storage.yandex.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 851ed0d8-a37b-452d-8ef2-5b6c2d28a060
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (18)...
-  network: ws
-  port: 443
-  server: 72.56.238.135
-  servername: ferncrest.gerqix.online
-  skip-cert-verify: false
-  sni: ferncrest.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: bookend.filnex.baby
-    path: /api/de1/stream
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (17)... #1'
+  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (15)
   port: 443
   server: 136.148.83.70
   servername: aszbk-ru-78dc.my-fade.cloud
@@ -494,180 +172,8 @@ proxies:
   type: vless
   udp: true
   uuid: 00000000-0000-0001-0000-000000000000
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: glush.de6.v1
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (23)...
-  network: grpc
-  port: 443
-  server: sandstone.gerqix.online
-  servername: sandstone.gerqix.online
-  skip-cert-verify: false
-  sni: sandstone.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (24)...
-  network: ws
-  port: 443
-  server: harbor.gerqix.online
-  servername: moorhen.gerqix.online
-  skip-cert-verify: false
-  sni: moorhen.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: harbor.gerqix.online
-    path: /api/de1/stream
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (26)
-  network: ws
-  port: 443
-  server: mintleaf.moltex.click
-  servername: mintleaf.moltex.click
-  skip-cert-verify: false
-  sni: mintleaf.moltex.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: mintleaf.moltex.click
-    path: /api/de4/stream
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (27)
-  network: ws
-  port: 443
-  server: 72.56.1.44
-  servername: larchbank.elvano.website
-  skip-cert-verify: false
-  sni: larchbank.elvano.website
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: woodgrain.filnex.baby
-    path: /api/de2/stream
-- name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (28)
-  network: ws
-  port: 443
-  server: sienna.merlano.monster
-  servername: sienna.merlano.monster
-  skip-cert-verify: false
-  sni: sienna.merlano.monster
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: sienna.merlano.monster
-    path: /api/de4/stream
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: glush.de5.v1
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (29)
-  network: grpc
-  port: 443
-  server: cobblestone.merlano.monster
-  servername: cobblestone.merlano.monster
-  skip-cert-verify: false
-  sni: cobblestone.merlano.monster
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (30)
-  network: ws
-  port: 443
-  server: woodgrain.filnex.baby
-  servername: larchbank.elvano.website
-  skip-cert-verify: false
-  sni: larchbank.elvano.website
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: woodgrain.filnex.baby
-    path: /api/de2/stream
-- grpc-opts:
-    grpc-service-name: glush.de6.v1
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (31)
-  network: grpc
-  port: 443
-  server: sandstone.gerqix.online
-  servername: sandstone.gerqix.online
-  skip-cert-verify: false
-  sni: sandstone.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- grpc-opts:
-    grpc-service-name: glush.de5.v1
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (32)
-  network: grpc
-  port: 443
-  server: cobblestone.merlano.monster
-  servername: cobblestone.merlano.monster
-  skip-cert-verify: false
-  sni: cobblestone.merlano.monster
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (33)
-  network: ws
-  port: 443
-  server: harbor.gerqix.online
-  servername: moorhen.gerqix.online
-  skip-cert-verify: false
-  sni: moorhen.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: harbor.gerqix.online
-    path: /api/de1/stream
-- name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (34)
-  network: ws
-  port: 443
-  server: bookend.filnex.baby
-  servername: ferncrest.gerqix.online
-  skip-cert-verify: false
-  sni: ferncrest.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: bookend.filnex.baby
-    path: /api/de1/stream
 - client-fingerprint: chrome
-  name: 22,29|🇺🇸_美国 (3) (2)
+  name: 19,29|🇺🇸_美国 (9)
   network: ws
   port: 443
   server: 38.47.116.125
@@ -683,7 +189,7 @@ proxies:
 - client-fingerprint: edge
   grpc-opts:
     grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-  name: 22|南非(mibei77.com 米贝节点分享) (3)
+  name: '19|(mibei77.com 米贝节点分享) #4'
   network: grpc
   port: 443
   server: 194.156.117.6
@@ -694,69 +200,9 @@ proxies:
   type: vless
   udp: true
   uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-- client-fingerprint: firefox
-  encryption: none
-  name: 22|🇷RU_1|485KB/s|B006-260618 [b80...
-  network: xhttp
-  packet-encoding: xudp
-  port: 443
-  server: 45.88.176.223
-  servername: m.yourvibe.my
-  sub_tag: B006-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: d73e3cdc-a80b-4e73-a11b-cc467d7a84f8
-  xhttp-opts:
-    mode: auto
-    path: /media/e1c76c
-  xudp: true
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯
-  port: 443
-  reality-opts:
-    public-key: eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y
-    short-id: d04a832fdfb2bc11
-  server: app-ss-95.deep-aispb-analytics.com
-  servername: assets-ss-95.deep-aispb-analytics.com
-  skip-cert-verify: false
-  sni: assets-ss-95.deep-aispb-analytics.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b8bc7065-dc18-4a1a-a376-e7385012cce9
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯 (4)
-  port: 443
-  reality-opts:
-    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
-  server: 82.202.183.11
-  servername: smart-api02.burevestnik.io
-  skip-cert-verify: false
-  sni: smart-api02.burevestnik.io
-  tls: true
-  type: vless
-  udp: true
-  uuid: 59c583be-e58b-4ca7-8fd3-23312c3ddf21
 - client-fingerprint: qq
   flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯 (4) (2)
-  port: 8443
-  server: one.alpheratzz.org
-  servername: usr-6b09ce88-api-v3.alcors.net
-  skip-cert-verify: false
-  sni: usr-6b09ce88-api-v3.alcors.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯 (6)
+  name: 19,29|🇰🇿_哈萨克斯坦 (2)
   port: 8443
   server: one.alpheratzz.org
   servername: usr-6b09ce88-api-v3.alcors.net
@@ -768,7 +214,7 @@ proxies:
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯 (7)
+  name: 19,29|🇷🇺_俄罗斯 (5)
   port: 8443
   server: 165.231.157.171
   servername: usr-6b09ce88-api-v3.alcors.net
@@ -780,7 +226,7 @@ proxies:
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯 (9)
+  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (26)
   port: 8443
   server: 165.231.157.178
   servername: usr-6b09ce88-api-v3.alcors.net
@@ -791,56 +237,24 @@ proxies:
   udp: true
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
 - client-fingerprint: chrome
-  grpc-opts: {}
-  name: 29|🇷🇺_俄罗斯 (2)
-  network: grpc
-  port: 443
-  server: xssite.webredirect.org
-  servername: xssite.webredirect.org
-  skip-cert-verify: false
-  sni: xssite.webredirect.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 76abc13840ec
-  name: 29|🇷🇺_俄罗斯 (15)
-  network: grpc
+  flow: xtls-rprx-vision
+  name: 19,29|🇩🇪_德国 (66)
   port: 443
   reality-opts:
-    public-key: 2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo
-    short-id: 2fb4dfb30416d611
-  server: f5c43cg.nl2.h1clayd.click
-  servername: f5c43cg.nl2.h1clayd.click
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  server: 185.134.203.106
+  servername: 1.3.3.7
   skip-cert-verify: false
-  sni: f5c43cg.nl2.h1clayd.click
+  sni: 1.3.3.7
   tls: true
   type: vless
   udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 21ddcb1385c3
-  name: 29|🇷🇺_俄罗斯 (2) (2)
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: sy992XzG2BRR1GGvcgbERGR3bbX62zTv7Ldb7A40iGI
-    short-id: b78f34c34de7200a
-  server: 1d5c51g.nl2.h1clayd.click
-  servername: 1d5c51g.nl2.h1clayd.click
-  skip-cert-verify: false
-  sni: 1d5c51g.nl2.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: google.storage.v2.Storage
-  name: 29|🇷🇺_俄罗斯 (3) (2)
+  name: 19|RU俄罗斯(mibei77.com 米贝节点分享) (24)
   network: grpc
   port: 443
   reality-opts:
@@ -854,3 +268,213 @@ proxies:
   type: vless
   udp: true
   uuid: 081fa8c0-724c-4b0a-aa76-6380ec91b387
+- alpn:
+  - h2
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 19,29|🇰🇿_哈萨克斯坦
+  port: 8443
+  server: one.alpheratzz.org
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  sni: usr-6b09ce88-api-v3.alcors.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- name: 29|🇷🇺_俄罗斯 (3)
+  network: ws
+  port: 443
+  server: 91.215.43.114
+  servername: session.stream-stars.org
+  skip-cert-verify: false
+  sni: session.stream-stars.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  ws-opts:
+    headers:
+      Host: session.stream-stars.org
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
+- name: 29|🇷🇺_俄罗斯 (7)
+  network: ws
+  port: 443
+  server: 45.9.15.206
+  servername: ru05.abvpn.ru
+  skip-cert-verify: false
+  sni: ru05.abvpn.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: a289a3d3-5833-4b28-8809-ae72898a98d0
+  ws-opts:
+    path: /websocket
+- client-fingerprint: chrome
+  name: 29|🇷🇺_俄罗斯 (8)
+  network: ws
+  port: 443
+  server: ru05.abvpn.ru
+  servername: ru05.abvpn.ru
+  skip-cert-verify: false
+  sni: ru05.abvpn.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: a289a3d3-5833-4b28-8809-ae72898a98d0
+  ws-opts:
+    path: /websocket
+- client-fingerprint: edge
+  name: 29|🇷🇺_俄罗斯 (13)
+  network: ws
+  port: 443
+  server: 5.35.89.180
+  servername: 5-35-89-180.sslip.io
+  skip-cert-verify: false
+  sni: 5-35-89-180.sslip.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: fb721937-6284-000c-9cbd-c3ba2cb66b4a
+  ws-opts:
+    path: /transport/ws
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 29|🇷🇺_俄罗斯
+  port: 443
+  reality-opts:
+    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+    short-id: 165001f96060b6bd
+  server: 168.113.141.103
+  servername: charts.larchstatic.com
+  skip-cert-verify: false
+  sni: charts.larchstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6f86ea2-e932-1b5b-aa54-e5203d42c173
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇷🇺_俄罗斯 (2)
+  port: 443
+  reality-opts:
+    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+    short-id: 165001f96060b6bd
+  server: 168.113.143.80
+  servername: charts.larchstatic.com
+  skip-cert-verify: false
+  sni: charts.larchstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇷🇺_俄罗斯 (4)
+  port: 443
+  reality-opts:
+    public-key: ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8
+  server: 72.56.38.83
+  servername: absolute-disaster.org
+  skip-cert-verify: false
+  sni: absolute-disaster.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+- flow: xtls-rprx-vision
+  name: 29|🇷🇺_俄罗斯 (6)
+  port: 8503
+  server: 188.130.233.143
+  servername: kucopa.karzino-connected.com
+  skip-cert-verify: false
+  sni: kucopa.karzino-connected.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 94b2ac26-15c6-4d2b-8529-a8d3e89f50db
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇷🇺_俄罗斯 (10)
+  port: 443
+  reality-opts:
+    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
+    short-id: 29455a3a790acbd0
+  server: 145.249.109.248
+  servername: mcsp.67resserv67.info
+  skip-cert-verify: false
+  sni: mcsp.67resserv67.info
+  tls: true
+  type: vless
+  udp: true
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+- client-fingerprint: chrome
+  name: 29|🇷🇺_俄罗斯 (11)
+  port: 443
+  server: 136.148.83.69
+  servername: szqbx-ru-77dc.my-fade.cloud
+  skip-cert-verify: false
+  sni: szqbx-ru-77dc.my-fade.cloud
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇷🇺_俄罗斯 (14)
+  port: 443
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  server: 45.133.149.217
+  servername: 8d3887t.nl27.h1clayd.shop
+  skip-cert-verify: false
+  sni: 8d3887t.nl27.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 29|🇷🇺_俄罗斯 (15)
+  port: 443
+  reality-opts:
+    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
+  server: 82.202.183.11
+  servername: smart-api02.burevestnik.io
+  skip-cert-verify: false
+  sni: smart-api02.burevestnik.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: 59c583be-e58b-4ca7-8fd3-23312c3ddf21
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  grpc-opts: {}
+  name: 29|🇷🇺_俄罗斯 (9)
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ
+    short-id: 203d76e52ac3e4d8
+  server: 136.234.9.17
+  servername: ac08d6g.nl12.h1clayd.click
+  skip-cert-verify: false
+  sni: ac08d6g.nl12.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: chrome
+  grpc-opts: {}
+  name: 29|🇷🇺_俄罗斯 (16)
+  network: grpc
+  port: 443
+  server: xssite.webredirect.org
+  servername: xssite.webredirect.org
+  skip-cert-verify: false
+  sni: xssite.webredirect.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef

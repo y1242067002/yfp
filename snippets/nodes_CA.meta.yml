@@ -1,24 +1,34 @@
 proxies:
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 19,22|🇦CA加拿大丨yoyapai.com (4)_2
+- name: 19|🇨🇦加拿大丨yoyapai.com (2)
   network: ws
-  port: 443
-  server: 104.17.147.208
-  servername: b.rack.sxsc.dpdns.org
+  port: 2052
+  server: 104.21.88.174
   skip-cert-verify: false
-  sni: b.rack.sxsc.dpdns.org
-  tls: true
+  tls: false
   type: vless
   udp: true
-  uuid: 258ca28a-d982-4a40-b620-7c1c81108060
+  uuid: 81e09a82-fe8d-4393-aefb-747322b20795
   ws-opts:
     headers:
-      Host: b.rack.sxsc.dpdns.org
-    path: /?ed=2048
+      Host: nexo.xelviro.ir
+    path: /wss
+    v2ray-http-upgrade: true
+- name: 19|🇨🇦加拿大丨yoyapai.com (3)
+  network: ws
+  port: 8880
+  server: 104.17.121.110
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: c0a7e427-1034-485a-b5c7-4449bd04b28d
+  ws-opts:
+    headers:
+      Host: svn-panel-team.lorqino.ir
+    path: /mmd
+    v2ray-http-upgrade: true
 - client-fingerprint: chrome
-  name: 19,22|CA加拿大丨yoyapai.com_2
+  name: 19|CA加拿大丨yoyapai.com
   network: ws
   port: 8443
   server: ad-013.pixel9xdmq.info
@@ -34,7 +44,7 @@ proxies:
       Host: ad-013.pixel9xdmq.info
     path: /
 - client-fingerprint: chrome
-  name: 19,22|🇦CA加拿大丨yoyapai.com_2
+  name: 19|🇦CA加拿大丨yoyapai.com
   network: ws
   password: humanity
   port: 443
@@ -48,7 +58,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 19,22|🇨🇦CA加拿大丨yoyapai.com (2)_2
+  name: 19|🇨🇦CA加拿大丨yoyapai.com (2)
   network: ws
   password: humanity
   port: 443
@@ -63,7 +73,7 @@ proxies:
     path: /assignment
 - alterId: 0
   cipher: auto
-  name: 19,22|🇦CA加拿大_2
+  name: 19|🇦CA加拿大
   network: ws
   port: 443
   server: hk2.998998.best
@@ -78,7 +88,7 @@ proxies:
     headers:
       Host: server15.9966338.xyz
     path: /asivewritten
-- name: 19,22|西班牙(mibei77.com 米贝节点分享) (5)
+- name: 19|🇦CA加拿大丨yoyapai.com (3)
   network: ws
   port: 8080
   server: 104.21.70.21
@@ -93,7 +103,25 @@ proxies:
     headers:
       Host: xstack.mahanfixe.workers.dev
     path: /xiron
-- name: 19,22|CA(mibei77.com 米贝节点分享)_3
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 19|🇦CA加拿大丨yoyapai.com (4)
+  network: ws
+  port: 443
+  server: 104.17.147.208
+  servername: b.rack.sxsc.dpdns.org
+  skip-cert-verify: false
+  sni: b.rack.sxsc.dpdns.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 258ca28a-d982-4a40-b620-7c1c81108060
+  ws-opts:
+    headers:
+      Host: b.rack.sxsc.dpdns.org
+    path: /?ed=2048
+- name: 19|CA(mibei77.com 米贝节点分享)
   network: ws
   port: 443
   server: 172.64.149.88
@@ -108,7 +136,7 @@ proxies:
     headers:
       Host: top-e4s.pages.dev
     path: /
-- name: '19,22|CA加拿大(mibei77.com 米贝节点分享) (2)_... #1'
+- name: 19|CA加拿大(mibei77.com 米贝节点分享) (2)
   network: ws
   port: 443
   server: 172.64.152.19
@@ -123,222 +151,8 @@ proxies:
     headers:
       Host: jp3.yohototo.top
     path: /tyxyws
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  name: 19|CA加拿大(mibei77.com 米贝节点分享) (4)
-  network: ws
-  port: 443
-  server: 172.67.67.89
-  servername: 1.proxy2.us.ci.
-  skip-cert-verify: false
-  sni: 1.proxy2.us.ci.
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  ws-opts:
-    headers:
-      Host: 1.proxy2.us.ci.
-    path: /?ed=2560
-- name: 19|CA加拿大(mibei77.com 米贝节点分享) (5)
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
-  servername: jiangjc.pages.dev
-  skip-cert-verify: false
-  sni: jiangjc.pages.dev
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /
 - client-fingerprint: chrome
-  name: 19|CA加拿大(mibei77.com 米贝节点分享) (6)
-  network: ws
-  port: 2087
-  server: 104.17.136.102
-  servername: rezanoori4295.pages.dev
-  skip-cert-verify: false
-  sni: rezanoori4295.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: rezanoori4295.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: 19,22|🇩🇪DE_11|116KB/s|S004-260618 [1...
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  server: kuruish.org
-  servername: kuruish.org
-  sub_tag: S004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 19,22|🇦CA_7|280KB/s|M002-260618 [96a...
-  network: tcp
-  packet-encoding: xudp
-  port: 18000
-  server: 134.195.196.211
-  servername: '@proxyvpn11'
-  skip-cert-verify: false
-  sub_tag: M002-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- cipher: aes-128-gcm
-  name: 19|🇦CA_9|476KB/s|M003-260806 [35b...
-  password: 5affba6d88b31944b43fb2744a6f855c
-  port: 15575
-  server: 165.22.224.218
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇨CA_7|286KB/s|B007-260618 [512...
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.79.49.116
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: 19,22|❓Other_12|246KB/s|C002-260622 ...
-  network: tcp
-  packet-encoding: xudp
-  port: 18000
-  server: 23.162.200.198
-  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
-  skip-cert-verify: false
-  sub_tag: C002-260622
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- cipher: aes-256-gcm
-  name: 19|🇦CA_4|219KB/s|A004-260618 [8fa...
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.141.125
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇨🇦CA_11|232KB/s|A004-260618 [2...
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 22,29|🇨🇦_加拿大 (2)
-  password: shadowsocks
-  port: 443
-  server: 149.22.95.183
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: ss
-  udp: true
-- name: 22,35|CA_1|1.7MB/s
-  port: 443
-  server: 206.223.183.13
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 22|🇨🇦CA_14|148KB/s|R002-260618 [6...
-  port: 9443
-  server: 198.44.157.19
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 22,29|🇨🇦_加拿大 (2) (2)
-  password: PmCqK98WqhSC
-  port: 443
-  server: 134.195.198.163
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇨🇦CA_6|511KB/s|B007-260618 [6b...
-  password: itzvpn@321
-  port: 8388
-  server: 184.107.106.77
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- name: 22|🇨CA_15|878KB/s|K001-260618 [d9...
-  password: None
-  port: 443
-  server: 206.223.161.47
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 22|🇦CA_2|355KB/s|R002-260618 [e0b...
-  port: 443
-  server: 206.223.183.16
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: '22|丨yoyapai.com_2 #1'
-  network: ws
-  port: 8880
-  server: 104.17.121.110
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: f3d6c244-772a-428f-b8fe-e2d632cd76e4
-  ws-opts:
-    headers:
-      Host: svn-panel-team.lorqino.ir
-    path: /mmd
-    v2ray-http-upgrade: true
-- name: 22|🇨🇦加拿大丨yoyapai.com (3)_2
-  network: ws
-  port: 8880
-  server: 104.17.121.110
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: c0a7e427-1034-485a-b5c7-4449bd04b28d
-  ws-opts:
-    headers:
-      Host: svn-panel-team.lorqino.ir
-    path: /mmd
-    v2ray-http-upgrade: true
-- client-fingerprint: chrome
-  name: '22|CA加拿大(mibei77.com 米贝节点分享) (3) #1'
+  name: 19|CA加拿大(mibei77.com 米贝节点分享) (3)
   network: ws
   port: 443
   server: 172.67.67.89
@@ -354,7 +168,7 @@ proxies:
       Host: v1n4.11676767.xyz
     path: /pdf/out.html
 - client-fingerprint: chrome
-  name: 22,29|🇨🇦_加拿大
+  name: 19,29|免费VPN：tt.vg/FJOE2Mm
   network: ws
   port: 2083
   server: 147.182.158.54
@@ -369,20 +183,36 @@ proxies:
     headers:
       Host: v1n4.11676767.xyz
     path: /pdf/out.html
-- name: 22|🇨🇦CA_3|74KB/s|R002-260618 [636...
-  port: 9443
-  server: 149.88.98.81
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
+- alterId: '0'
+  cipher: auto
+  name: 19|CA_1|76KB/s|C002-260622 [b2887...
+  network: tcp
+  packet-encoding: xudp
+  port: 18000
+  server: 134.195.196.211
+  skip-cert-verify: false
+  sub_tag: C002-260622
+  tls: false
+  type: vmess
   udp: true
-- cipher: aes-256-gcm
-  name: 22|🇦CA_4|240KB/s|B007-260618 [901...
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  sub_tag: B007-260618
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- cipher: aes-128-gcm
+  name: 29|🇨🇦_加拿大 (2)
+  password: shadowsocks
+  port: 443
+  server: 149.22.95.183
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇨🇦_加拿大 (3)
+  password: PmCqK98WqhSC
+  port: 443
+  server: 134.195.198.163
+  skip-cert-verify: false
+  tls: false
   type: ss
   udp: true
 - alterId: 0

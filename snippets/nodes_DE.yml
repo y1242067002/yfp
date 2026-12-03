@@ -1,7 +1,16 @@
 proxies:
+- cipher: aes-256-gcm
+  name: 19,29|🇮🇹_意大利 (7)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 19,22|🇩🇪DE德国 (2)_2
+  name: 19|🇩🇪DE德国 (2)
   port: 52080
   server: 23.165.200.150
   skip-cert-verify: false
@@ -9,61 +18,14 @@ proxies:
   type: vmess
   udp: true
   uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
-- cipher: aes-256-gcm
-  name: 19,22|🇩🇪DE_9|237KB/s [2fcb59fe7abc]
-  password: XKFKl2rULjIp74
-  port: 8008
-  server: 185.226.172.8
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 19|🇪DE_3|125KB/s|B007-260618 [339...
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  port: 8388
-  server: 57.129.113.16
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19,22|🇩🇪DE_4|68KB/s|M003-260806 [683...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 57.129.76.233
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19,22|🇩🇪DE_2|580KB/s|C001-260618 [ac...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.204.18
-  sub_tag: C001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇩🇪DE_2|434KB/s|M003-260806 [b3...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 57.129.83.85
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 22|🇩🇪DE_1|302KB/s|A004-260618 [09...
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 146.70.20.147
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 22|🇩🇪DE_15|502KB/s|B007-260618 [5...
+  name: 19|DE_1|266KB/s|B007-260618 [1134...
   network: tcp
   packet-encoding: xudp
   port: 1270
-  server: 193.108.117.61
+  server: 185.177.229.95
   servername: xmfhlpy.com
   sub_tag: B007-260618
   tls: true
@@ -71,31 +33,60 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 22|🇩🇪DE_33|239KB/s|M003-260806 [2...
-  network: tcp
-  packet-encoding: xudp
-  port: 4443
-  server: 178.105.180.142
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: false
-  type: vmess
-  udp: true
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|🇪DE_17|128KB/s|M003-260806 [f5...
-  password: itzvpn@321
-  port: 8388
-  server: 178.162.254.38
-  sub_tag: M003-260806
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇩🇪_德国 (22)
+  name: 29|🇩🇪_德国 (17)
+  network: ws
+  port: 16622
+  server: m.cnmjin.net
+  servername: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+  skip-cert-verify: false
+  sni: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  ws-opts:
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 29|🇩🇪_德国 (19)
+  network: ws
+  port: 443
+  server: 13.140.28.46
+  servername: renderer-stream-2-62.mirra.now
+  skip-cert-verify: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 29|🇩🇪_德国 (20)
+  network: ws
+  port: 443
+  server: avgobeat.org
+  servername: avgobeat.org
+  skip-cert-verify: false
+  sni: avgobeat.org
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: 29|🇩🇪_德国 (21)
   network: ws
   port: 80
   server: 91.107.169.224
@@ -107,7 +98,16 @@ proxies:
   ws-opts:
     v2ray-http-upgrade: true
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇩🇪_德国 (51)
+  name: 29|🇩🇪_德国 (64)
+  password: SWBJ2eOCrLJkAAA
+  port: 443
+  server: 136.176.66.193
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇩🇪_德国 (69)
   password: SWBJ2eOCrLJkAAA
   port: 443
   server: leviko-de9126.shopingggg.ir
