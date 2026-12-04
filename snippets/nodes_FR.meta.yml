@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 19|FR丨yoyapai.com
+  name: '19,22|FR丨yoyapai.com #1'
   network: ws
   port: 443
   server: yx.cloudflare.182682.xyz
@@ -16,7 +16,7 @@ proxies:
       Host: t1s1.rittbo.kdns.fr
     path: /
 - client-fingerprint: chrome
-  name: 19|FR法國丨yoyapai.com (2)
+  name: '19,22|FR法國丨yoyapai.com (2) #1'
   network: ws
   port: 443
   server: 162.159.49.145
@@ -32,7 +32,7 @@ proxies:
       Host: ld.223350.xyz
     path: /
 - client-fingerprint: chrome
-  name: 19|FR法國丨yoyapai.com (3)
+  name: '19,22|FR法國丨yoyapai.com (3) #1'
   network: ws
   port: 443
   server: 162.159.43.131
@@ -48,7 +48,7 @@ proxies:
       Host: ld.223350.xyz
     path: /
 - client-fingerprint: chrome
-  name: 19|FR法丨yoyapai.com
+  name: '19,22|FR法丨yoyapai.com #1'
   network: ws
   password: humanity
   port: 443
@@ -62,7 +62,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 19|🇫🇷FR法丨yoyapai.com
+  name: '19,22|🇫🇷FR法丨yoyapai.com #1'
   network: ws
   password: humanity
   port: 443
@@ -76,7 +76,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 19|🇫🇷FR法國丨yoyapai.com (2)
+  name: 19,22|🇫🇷FR法丨yoyapai.com (2)
   network: ws
   password: humanity
   port: 443
@@ -90,7 +90,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 19|FR法國丨yoyapai.com (4)
+  name: '19,22|FR法國丨yoyapai.com (4) #1'
   network: ws
   port: 443
   server: cf.130519.xyz
@@ -105,7 +105,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
     path: /
-- name: 19|FR国(mibei77.com 米贝节点分享)
+- name: 19,22|FR国(mibei77.com 米贝节点分享)_2
   network: ws
   port: 8443
   server: 13.140.156.31
@@ -120,7 +120,7 @@ proxies:
     path: /
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19|FR法国(mibei77.com 米贝节点分享) (2)
+  name: '19,22|FR法国(mibei77.com 米贝节点分享) (2) #1'
   port: 443
   reality-opts:
     public-key: _KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0
@@ -134,7 +134,7 @@ proxies:
   udp: true
   uuid: 63d90679-8c8d-4e13-9687-c544127b7db3
 - client-fingerprint: firefox
-  name: 19,29|🇳🇱_荷兰 (32)
+  name: '19,22|F法国(mibei77.com 米贝节点分享) #1'
   port: 443
   reality-opts:
     public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
@@ -149,7 +149,7 @@ proxies:
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19,29|🇩🇪_德国 (71)
+  name: 19,22,29|🇩🇪_德国 (56)
   port: 443
   reality-opts:
     public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
@@ -164,7 +164,7 @@ proxies:
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19,29|🇳🇱_荷兰 (19)
+  name: 19,22|F国(mibei77.com 米贝节点分享)_2
   port: 443
   reality-opts:
     public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
@@ -456,7 +456,7 @@ proxies:
         (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
     path: /images/classify/dh
   xudp: true
-- name: 29|🇫🇷_法国 (4)
+- name: 29|🇫🇷_法国
   network: ws
   port: 80
   server: 152.228.162.19
@@ -467,62 +467,211 @@ proxies:
   uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
   ws-opts:
     path: /vless/
-- name: 29|🇫🇷_法国 (5)
+- name: 29|🇫🇷_法国 (2)
   network: ws
   port: 80
   server: ov-france1.09vpn.com
+  servername: ov-france1.09vpn.com
   skip-cert-verify: false
+  sni: ov-france1.09vpn.com
   tls: false
   type: vless
   udp: true
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
   ws-opts:
     path: /vless/
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇫🇷_法国 (2)
-  port: 443
-  reality-opts:
-    public-key: k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA
-    short-id: 144fe914a10b2e
-  server: 83.136.209.155
-  servername: weather.com
-  skip-cert-verify: false
-  sni: weather.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: 29|🇫🇷_法国 (6)
-  port: 443
-  reality-opts:
-    public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
-    short-id: a44ff7d2e80213c2
-  server: 145.223.68.58
-  servername: www.cloudflare.com
+  network: ws
+  port: 8443
+  server: 31.56.228.210
+  servername: senflarelink-node-wj1gsa.pages.dev
   skip-cert-verify: false
-  sni: www.cloudflare.com
+  sni: senflarelink-node-wj1gsa.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+    path: /flow=fp=chrome
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇫🇷_法国 (8)
-  port: 443
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-  server: 161.97.160.224
-  servername: passport.yandex.ru
+  name: 29|🇫🇷_法国 (7)
+  network: ws
+  port: 8443
+  server: 57.128.183.82
+  servername: senflarelink-node-wj1gsa.pages.dev
   skip-cert-verify: false
-  sni: passport.yandex.ru
+  sni: senflarelink-node-wj1gsa.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+    path: /flow=fp=chrome
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (8)
+  network: ws
+  port: 8443
+  server: 193.42.62.240
+  servername: senflarelink-node-wj1gsa.pages.dev
+  skip-cert-verify: false
+  sni: senflarelink-node-wj1gsa.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+    path: /flow=fp=chrome
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (9)
+  network: ws
+  port: 8443
+  server: 51.75.27.43
+  servername: senflarelink-node-wj1gsa.pages.dev
+  skip-cert-verify: false
+  sni: senflarelink-node-wj1gsa.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+    path: /flow=fp=chrome
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (10)
+  network: ws
+  port: 443
+  server: 95.182.96.146
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (11)
+  network: ws
+  port: 443
+  server: 92.118.168.112
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (12)
+  network: ws
+  port: 443
+  server: 90.127.143.135
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (13)
+  network: ws
+  port: 443
+  server: 193.42.62.63
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (14)
+  network: ws
+  port: 443
+  server: 132.243.204.84
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (15)
+  network: ws
+  port: 443
+  server: 51.38.44.17
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (16)
+  network: ws
+  port: 443
+  server: 217.60.252.49
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (17)
+  network: ws
+  port: 443
+  server: 31.59.103.137
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
 - cipher: chacha20-ietf-poly1305
   name: 29|🇫🇷_法国 (3)
   password: ySGkGhr2sKHV

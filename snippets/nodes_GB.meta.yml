@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19|DE德国(mibei77.com 米贝节点分享) (5)
+  name: 19,22|DE德国(mibei77.com 米贝节点分享) (5)_2
   port: 443
   reality-opts:
     public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
@@ -15,7 +15,7 @@ proxies:
   udp: true
   uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
 - client-fingerprint: chrome
-  name: 19|GB英丨yoyapai.com
+  name: 19,22|GB國丨yoyapai.com
   network: ws
   port: 8443
   server: ad-010.pixel9xdmq.info
@@ -30,9 +30,9 @@ proxies:
     headers:
       Host: ad-010.pixel9xdmq.info
     path: /
-- client-fingerprint: firefox
+- client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: 19,29|🇬🇧_英国
+  name: 19,22,29|🇬🇧_英国 (10)
   port: 20116
   reality-opts:
     public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
@@ -73,82 +73,36 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 29|🇬🇧_英国 (2)
-  network: ws
-  password: MiTiVPN
-  port: 443
-  server: 151.101.56.7
-  servername: ssl.fastly.com
-  skip-cert-verify: false
-  sni: ssl.fastly.com
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
-    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
-- alterId: 0
-  cipher: auto
-  name: 29|🇬🇧_英国 (6)
+- name: 29|🇬🇧_英国 (2)
   network: ws
   port: 80
   server: 57.129.132.223
+  servername: '---@external_net---@external_net---@external_net---@external_net---@external_net'
   skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  ws-opts:
-    path: /vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- name: 29|🇬🇧_英国 (9)
-  network: ws
-  port: 80
-  server: 57.129.132.223
-  servername: '---@V2ray_confiig'
-  skip-cert-verify: false
-  sni: '---@V2ray_confiig'
+  sni: '---@external_net---@external_net---@external_net---@external_net---@external_net'
   tls: false
   type: vless
   udp: true
   uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
   ws-opts:
     path: /vless/
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇬🇧_英国 (8)
-  port: 443
-  reality-opts:
-    public-key: VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo
-    short-id: 4a1fc9b79d8314d4
-  server: 217.154.38.127
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eaeb11df-db7e-48e1-8083-2f8550cca695
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 29|🇬🇧_英国 (14)
+  name: 29|🇬🇧_英国 (12)
   port: 443
   reality-opts:
-    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
-    short-id: 3989d4c92a195470
-  server: 132.243.163.247
-  servername: 3146e2t.es10.h1clayd.shop
+    public-key: RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk
+    short-id: 25349b36802f
+  server: 195.72.166.251
+  servername: www.lloydsbankinggroup.com
   skip-cert-verify: false
-  sni: 3146e2t.es10.h1clayd.shop
+  sni: www.lloydsbankinggroup.com
   tls: true
   type: vless
   udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇬🇧_英国 (3)
+  name: 29|🇬🇧_英国
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 82.38.31.165
@@ -156,17 +110,8 @@ proxies:
   tls: false
   type: ss
   udp: true
-- cipher: aes-128-gcm
-  name: 29|🇬🇧_英国 (4)
-  password: shadowsocks
-  port: 443
-  server: 158.173.24.73
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇬🇧_英国 (5)
+  name: 29|🇬🇧_英国 (3)
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 82.38.31.162
@@ -175,7 +120,7 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇬🇧_英国 (7)
+  name: 29|🇬🇧_英国 (5)
   password: n87cM0Lv7Y3T
   port: 443
   server: 66.163.117.245
@@ -184,25 +129,16 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 29|🇬🇧_英国 (10)
+  name: 29|🇬🇧_英国 (6)
   password: shadowsocks
   port: 443
-  server: 141.98.101.178
+  server: 141.98.101.181
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 29|🇬🇧_英国 (11)
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.182
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 29|🇬🇧_英国 (12)
+  name: 29|🇬🇧_英国 (7)
   password: shadowsocks
   port: 443
   server: 141.98.101.179
@@ -211,10 +147,19 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 29|🇬🇧_英国 (13)
+  name: 29|🇬🇧_英国 (8)
   password: shadowsocks
   port: 443
-  server: 141.98.101.181
+  server: 141.98.101.178
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 29|🇬🇧_英国 (9)
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.182
   skip-cert-verify: false
   tls: false
   type: ss

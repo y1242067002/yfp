@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|🇪EE爱沙尼亚丨yoyapai.com (2)
+  name: '19,22|🇪EE爱沙尼亚丨yoyapai.com (2) #1'
   port: 443
   reality-opts:
     public-key: uqLRHVERHP974FJk39ltiV8pkcGAWYKJfOJ1nMALahU
@@ -18,7 +18,7 @@ proxies:
   - http/1.1
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19|🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.c...
+  name: '19,22|🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.c... #1'
   port: 443
   server: 138.124.100.128
   servername: ee4.fast-connect-service.site
@@ -28,3 +28,11 @@ proxies:
   type: vless
   udp: true
   uuid: 88888888-8888-8888-8888-888888888888
+- name: '27,28|@OutlineReleasedKey #3'
+  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
+  port: 443
+  server: 94.183.170.54
+  skip-cert-verify: true
+  sni: w2y31bt.codyone.ru
+  tls: false
+  type: hysteria2

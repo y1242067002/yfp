@@ -7,25 +7,32 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 27|🇸🇪29@exclavevpn
-  password: 6345ee32-7b62-4584-902d-07cfe588a02e
-  port: 8443
-  server: 213.165.32.210
-  skip-cert-verify: true
-  sni: se-213-165-32-210.sslip.io
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
-  name: 29|🇸🇪_瑞典
-  network: ws
-  port: 8443
-  server: 167.104.104.138
-  servername: n.tmkkarss.online
+  flow: xtls-rprx-vision
+  name: 29|🇸🇪_瑞典 (2)
+  port: 443
+  reality-opts:
+    public-key: yI6maXxTQ8zRHg39X8YMQtKW-IVfNIn0_OCUIQKmcXw
+  server: lens.papar.online
+  servername: lens.papar.online
   skip-cert-verify: false
-  sni: n.tmkkarss.online
+  sni: lens.papar.online
   tls: true
   type: vless
   udp: true
-  uuid: a5194487-9b9a-462f-a047-ac7580d80201
-  ws-opts:
-    path: /
+  uuid: 84a28628-23f2-41b4-a13e-e24dbe39da23
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇸🇪_瑞典 (4)
+  port: 443
+  reality-opts:
+    public-key: zzmJDz2BcHvzKNCXmYRxwO3m0o5e0iQ8IrYtFvG_FBc
+    short-id: 1b940ac96255e6
+  server: 31.207.7.198
+  servername: sub2.newvpnsubscribe.cfd
+  skip-cert-verify: false
+  sni: sub2.newvpnsubscribe.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1

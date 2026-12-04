@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|🇭CH丨yoyapai.com
+  name: '19,22|🇭CH丨yoyapai.com #1'
   port: 8443
   reality-opts:
     public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
@@ -17,7 +17,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: vless-grpc-reality
-  name: 19|🇨🇭瑞士丨yoyapai.com
+  name: '19,22|🇨🇭瑞士丨yoyapai.com #1'
   network: grpc
   port: 2096
   reality-opts:
@@ -32,7 +32,7 @@ proxies:
   uuid: 3fcec4e4-a674-44d2-8cae-c253cec43b9c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|🇨🇭CH瑞士丨yoyapai.com (2)
+  name: '19,22|🇨🇭CH瑞士丨yoyapai.com (2) #1'
   port: 8443
   reality-opts:
     public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
@@ -47,7 +47,7 @@ proxies:
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19,29|🇨🇭_瑞士 (2)
+  name: '19,22|CH(mibei77.com 米贝节点分享) #1'
   port: 443
   reality-opts:
     public-key: ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU
@@ -69,21 +69,52 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇨🇭_瑞士
-  port: 11443
-  reality-opts:
-    public-key: 8BpuQ-k5pNBmcf0-GqcUD_KvFC8F2nnteIYlDVll_CE
-    short-id: 57f7dc68db8bdfdf
-  server: 31.76.104.230
-  servername: 31.76.104.200
+  name: 29|🇨🇭_瑞士 (6)
+  network: ws
+  port: 443
+  server: 179.237.87.154
+  servername: xzf.wzs.cs.do
   skip-cert-verify: false
-  sni: 31.76.104.200
+  sni: xzf.wzs.cs.do
   tls: true
   type: vless
   udp: true
-  uuid: 3e1e0b5e-554d-4513-a5e9-14649033cf19
-- client-fingerprint: firefox
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇨🇭_瑞士 (2)
+  port: 443
+  reality-opts:
+    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+    short-id: 19253fae84102271
+  server: 45.90.59.15
+  servername: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+  skip-cert-verify: false
+  sni: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇨🇭_瑞士 (4)
+  port: 443
+  reality-opts:
+    public-key: EfgXW2AT1bf72cEjUQKSsmozLernywJjNf0V22ywJ00
+    short-id: c7ea1fdea549eb75
+  server: vpn-770e.ch1.wcloud.pw
+  servername: vpn-770e.ch1.wcloud.pw
+  skip-cert-verify: false
+  sni: vpn-770e.ch1.wcloud.pw
+  tls: true
+  type: vless
+  udp: true
+  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 29|🇨🇭_瑞士 (5)
   port: 443
@@ -103,15 +134,6 @@ proxies:
   password: ncIkubmoDGslAA
   port: 443
   server: 208.69.78.133
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 29|🇨🇭_瑞士 (4)
-  password: ncIkubmoDGslAA
-  port: 443
-  server: leviko-ch0671.shopingggg.ir
   skip-cert-verify: false
   tls: false
   type: ss
