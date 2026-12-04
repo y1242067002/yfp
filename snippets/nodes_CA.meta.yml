@@ -206,6 +206,22 @@ proxies:
   tls: false
   type: ss
   udp: true
+- client-fingerprint: firefox
+  name: 35|CA_1|3.4MB/s
+  network: xhttp
+  port: 443
+  server: cdn-411946.poiskfilma.org
+  servername: cdn-411946.poiskfilma.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  xhttp-opts:
+    host: cdn-411946.poiskfilma.org
+    mode: packet-up
+    path: /assets-sync-7f9dbe2a/
+    sc-max-each-post-bytes: 16384
+    sc-min-posts-interval-ms: 10
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇨🇦 _CA_加拿大

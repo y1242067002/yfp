@@ -1868,7 +1868,7 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: 29|🇺🇸_美国 (46)
+- name: 29,35|🇺🇸US_2|3.3MB/s
   password: self:x6uDCwbYrdqPUcmotDvuGXOi
   port: 8444
   server: vps.wannian.fun
@@ -2025,29 +2025,139 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- down: ''
-  fingerprint: ''
-  name: 35|US_1|3.5MB/s
-  obfs: ''
-  obfs-password: ''
-  password: 367513f0
-  port: 10696
-  server: 142.249.78.7
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 35|🇸US_1|4.7MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 4076
+  reality-opts:
+    public-key: MnJgQSRNwrlqHe1jPhOJBEhVCZvcLIajf7CegwtV0Fg
+    short-id: ''
+  server: 38.59.243.225
+  servername: aws.amazon.com
+  tls: true
+  type: vless
   udp: true
-  up: ''
-- name: 35|🇸US_2|2.8MB/s
-  password: 16955d72-1794-11f0-a035-f23c95b6f51d
-  port: 443
-  server: 87992eef-te9j40-teq7xb-dnss.fmtdc1.sghuawei.com
+  uuid: b73a8f0b-0aad-4272-bd40-bc5d0e918d38
+  xudp: true
+- name: 35|🇸US_3|2.2MB/s
+  password: ''
+  port: 9443
+  server: 38.95.111.226
   skip-cert-verify: true
-  sni: 87992eef-te9j40-teq7xb-dnss.fmtdc1.sghuawei.com
   tls: true
   type: http
   udp: true
-  username: 16955d72-1794-11f0-a035-f23c95b6f51d
+  username: ''
+  x-toolall-mihomo: true
+- name: 35|🇸US_4|3.3MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 35|🇺🇸US_5|3.2MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 35|🇸US_6|1.2MB/s
+  password: dongtaiwang.com
+  port: 11008
+  server: 38.6.222.131
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: '11'
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 35|🇺🇸US_7|1.4MB/s
+  password: dongtaiwang.com
+  port: 11008
+  server: 38.6.222.132
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: '11'
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: 35|🇺🇸US_8|2.3MB/s
+  port: 8742
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.207
+  type: wireguard
+  udp: true
+- name: 35|🇺🇸US_9|3.5MB/s
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  skip-cert-verify: true
+  type: socks5
+  udp: true
+  username: u_rb1dba2
+- name: 35|🇸US_10|3.2MB/s
+  password: ''
+  port: 9443
+  server: 198.44.137.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 35|🇺🇸US_11|2.7MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 35|🇺🇸US_12|2.3MB/s
+  password: None
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 35|🇸US_13|2.0MB/s
+  password: ''
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇺🇸 _US_美国_1
