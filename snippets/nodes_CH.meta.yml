@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '18,21|🇭CH丨yoyapai.com #1'
+  name: '19,22|🇭CH丨yoyapai.com #1'
   port: 8443
   reality-opts:
     public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
@@ -17,7 +17,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: vless-grpc-reality
-  name: '18,21|🇨🇭瑞士丨yoyapai.com #1'
+  name: '19,22|🇨🇭瑞士丨yoyapai.com #1'
   network: grpc
   port: 2096
   reality-opts:
@@ -32,7 +32,7 @@ proxies:
   uuid: 3fcec4e4-a674-44d2-8cae-c253cec43b9c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '18,21|🇨🇭CH瑞士丨yoyapai.com (2) #1'
+  name: '19,22|🇨🇭CH瑞士丨yoyapai.com (2) #1'
   port: 8443
   reality-opts:
     public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
@@ -47,7 +47,7 @@ proxies:
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '18,21|CH(mibei77.com 米贝节点分享) #1'
+  name: '19,22|CH(mibei77.com 米贝节点分享) #1'
   port: 443
   reality-opts:
     public-key: ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU
@@ -61,7 +61,7 @@ proxies:
   udp: true
   uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
 - cipher: aes-256-gcm
-  name: 18|CH_1|435KB/s|M003-260806 [cbc7...
+  name: 19|CH_1|435KB/s|M003-260806 [cbc7...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: leviko-ch9937.shopingggg.ir
@@ -69,24 +69,8 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 28|🇨🇭_瑞士 (6)
-  network: ws
-  port: 443
-  server: 179.237.87.154
-  servername: xzf.wzs.cs.do
-  skip-cert-verify: false
-  sni: xzf.wzs.cs.do
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
-  ws-opts:
-    headers:
-      Host: xzf.wzs.cs.do
-    path: /
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 28|🇨🇭_瑞士 (2)
+  name: 29|🇨🇭_瑞士
   port: 443
   reality-opts:
     public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
@@ -99,47 +83,8 @@ proxies:
   type: vless
   udp: true
   uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 28|🇨🇭_瑞士 (4)
-  port: 443
-  reality-opts:
-    public-key: EfgXW2AT1bf72cEjUQKSsmozLernywJjNf0V22ywJ00
-    short-id: c7ea1fdea549eb75
-  server: vpn-770e.ch1.wcloud.pw
-  servername: vpn-770e.ch1.wcloud.pw
-  skip-cert-verify: false
-  sni: vpn-770e.ch1.wcloud.pw
-  tls: true
-  type: vless
-  udp: true
-  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 28|🇨🇭_瑞士 (5)
-  port: 443
-  reality-opts:
-    public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
-    short-id: 72e12fcf01e0bd79
-  server: 94.26.35.79
-  servername: da5d47t.ch5.h1clayd.click
-  skip-cert-verify: false
-  sni: da5d47t.ch5.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- cipher: chacha20-ietf-poly1305
-  name: 28|🇨🇭_瑞士 (3)
-  password: ncIkubmoDGslAA
-  port: 443
-  server: 208.69.78.133
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
 - cipher: aes-256-cfb
-  name: 35|[SS] 🇨🇭 _CH_瑞士
+  name: 36|[SS] 🇨🇭 _CH_瑞士
   password: asdKkaskJKfnsa
   port: 80
   server: 84.17.53.163

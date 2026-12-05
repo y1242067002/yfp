@@ -1,5 +1,5 @@
 proxies:
-- name: '18,21|🇨🇦加拿大丨yoyapai.com (2) #1'
+- name: '19,22|🇨🇦加拿大丨yoyapai.com (2) #1'
   network: ws
   port: 2052
   server: 104.21.88.174
@@ -13,7 +13,7 @@ proxies:
       Host: nexo.xelviro.ir
     path: /wss
     v2ray-http-upgrade: true
-- name: '18,21|🇨🇦加拿大丨yoyapai.com (3) #1'
+- name: '19,22|🇨🇦加拿大丨yoyapai.com (3) #1'
   network: ws
   port: 8880
   server: 104.17.121.110
@@ -28,7 +28,7 @@ proxies:
     path: /mmd
     v2ray-http-upgrade: true
 - client-fingerprint: chrome
-  name: '18,21|CA加拿大丨yoyapai.com #1'
+  name: '19,22|CA加拿大丨yoyapai.com #1'
   network: ws
   port: 8443
   server: ad-013.pixel9xdmq.info
@@ -44,7 +44,7 @@ proxies:
       Host: ad-013.pixel9xdmq.info
     path: /
 - client-fingerprint: chrome
-  name: '18,21|🇦CA加拿大丨yoyapai.com #1'
+  name: '19,22|🇦CA加拿大丨yoyapai.com #1'
   network: ws
   password: humanity
   port: 443
@@ -58,7 +58,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: '18,21|🇨🇦CA加拿大丨yoyapai.com (2) #1'
+  name: '19,22|🇨🇦CA加拿大丨yoyapai.com (2) #1'
   network: ws
   password: humanity
   port: 443
@@ -73,7 +73,7 @@ proxies:
     path: /assignment
 - alterId: 0
   cipher: auto
-  name: '18,21|🇦CA加拿大 #1'
+  name: '19,22|🇦CA加拿大 #1'
   network: ws
   port: 443
   server: hk2.998998.best
@@ -88,7 +88,7 @@ proxies:
     headers:
       Host: server15.9966338.xyz
     path: /asivewritten
-- name: '18,21|🇦CA加拿大丨yoyapai.com (3) #1'
+- name: '19,22|🇦CA加拿大丨yoyapai.com (3) #1'
   network: ws
   port: 8080
   server: 104.21.70.21
@@ -106,7 +106,7 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: '18,21|🇦CA加拿大丨yoyapai.com (4) #1'
+  name: '19,22|🇦CA加拿大丨yoyapai.com (4) #1'
   network: ws
   port: 443
   server: 104.17.147.208
@@ -121,7 +121,7 @@ proxies:
     headers:
       Host: b.rack.sxsc.dpdns.org
     path: /?ed=2048
-- name: 18,21|CA(mibei77.com 米贝节点分享)_3
+- name: 19,22|CA(mibei77.com 米贝节点分享)_3
   network: ws
   port: 443
   server: 172.64.149.88
@@ -136,7 +136,7 @@ proxies:
     headers:
       Host: top-e4s.pages.dev
     path: /
-- name: '18,21|CA加拿大(mibei77.com 米贝节点分享) (2)_... #1'
+- name: '19,22|CA加拿大(mibei77.com 米贝节点分享) (2)_... #1'
   network: ws
   port: 443
   server: 172.64.152.19
@@ -152,7 +152,7 @@ proxies:
       Host: jp3.yohototo.top
     path: /tyxyws
 - client-fingerprint: chrome
-  name: '18,21|CA加拿大(mibei77.com 米贝节点分享) (3)_... #1'
+  name: '19,22|CA加拿大(mibei77.com 米贝节点分享) (3)_... #1'
   network: ws
   port: 443
   server: 172.67.67.89
@@ -168,7 +168,7 @@ proxies:
       Host: v1n4.11676767.xyz
     path: /pdf/out.html
 - client-fingerprint: chrome
-  name: '18,21|CA加拿大(mibei77.com 米贝节点分享) (4)_... #1'
+  name: '19,22|CA加拿大(mibei77.com 米贝节点分享) (4)_... #1'
   network: ws
   port: 2083
   server: 147.182.158.54
@@ -185,7 +185,7 @@ proxies:
     path: /pdf/out.html
 - alterId: '0'
   cipher: auto
-  name: 18|CA_1|76KB/s|C002-260622 [b2887...
+  name: 19|CA_1|76KB/s|C002-260622 [b2887...
   network: tcp
   packet-encoding: xudp
   port: 18000
@@ -197,18 +197,23 @@ proxies:
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
-- cipher: chacha20-ietf-poly1305
-  name: 28|🇨🇦_加拿大
-  password: PmCqK98WqhSC
-  port: 443
-  server: 134.195.198.163
+- client-fingerprint: firefox
+  name: 29|🇨🇦_加拿大
+  network: ws
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 2053
+  server: 104.248.107.186
+  servername: likejennie.pages.dev
   skip-cert-verify: false
-  tls: false
-  type: ss
+  sni: likejennie.pages.dev
+  tls: true
+  type: trojan
   udp: true
+  ws-opts:
+    path: /
 - alterId: 0
   cipher: auto
-  name: 35|[VMess] 🇨🇦 _CA_加拿大
+  name: 36|[VMess] 🇨🇦 _CA_加拿大
   network: ws
   port: 80
   server: 108.181.10.17

@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: '18,21|KR国丨yoyapai.com #1'
+  name: '19,22|KR国丨yoyapai.com #1'
   network: ws
   port: 25524
   server: 116.93.199.28
@@ -15,7 +15,7 @@ proxies:
     headers:
       Host: ylnhh.cc.cd
     path: /Telegram🇨🇳@WangCai2
-- name: '18,21|🇷KR韩丨yoyapai.com #1'
+- name: '19,22|🇷KR韩丨yoyapai.com #1'
   network: ws
   port: 8880
   server: 104.17.144.29
@@ -30,7 +30,7 @@ proxies:
     path: /pyip=ProxyIP.KR.CMLiussss.net
 - alterId: 0
   cipher: auto
-  name: '18,21|🇷KR韩国 #1'
+  name: '19,22|🇷KR韩国 #1'
   network: ws
   port: 16616
   server: dp8yk.xiaoyan.io
@@ -43,42 +43,39 @@ proxies:
     headers:
       Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
     path: /
-- alterId: 0
-  cipher: auto
-  name: 28|🇰🇷_韩国 (2)
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: 28|🇰🇷_韩国
-  port: 80
-  server: 217.142.138.61
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
-- alterId: 0
-  cipher: auto
-  name: 28|🇰🇷_韩国 (3)
-  port: 443
-  server: 140.238.2.250
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 32,33|韩国|@ripaojiedian
+  name: 29|🇰🇷_韩国
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  server: 107.149.126.23
+  servername: www.52pk.com
+  skip-cert-verify: false
+  sni: www.52pk.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇰🇷_韩国 (2)
+  port: 443
+  reality-opts:
+    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
+    short-id: 0a8811f9c2090394
+  server: kd1.kr.fastline0927.com
+  servername: erp.earsheen.com
+  skip-cert-verify: false
+  sni: erp.earsheen.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 33,34|韩国|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -93,7 +90,7 @@ proxies:
   udp: true
   uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
 - auth: LYJ3SvPxkqdHy1HvgeJcPfFU
-  name: 32,33|韩国2|@ripaojiedian
+  name: 33,34|韩国2|@ripaojiedian
   password: LYJ3SvPxkqdHy1HvgeJcPfFU
   port: 443
   server: kd1.kr.fastline0927.com

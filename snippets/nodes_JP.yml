@@ -1,6 +1,6 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 18|JP_1|66KB/s|B006-260618 [2719c...
+  name: 19|JP_1|66KB/s|B006-260618 [2719c...
   password: '!!str 123456'
   port: 5555
   server: 8.216.9.41
@@ -9,44 +9,26 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 28|🇯🇵_日本 (2)
+  name: 29|日期：12-05
   network: ws
-  port: 80
-  server: 168.138.43.75
-  servername: 168.138.43.75
+  port: 443
+  server: 5.188.26.85
+  servername: renderer-stream-2-62.mirra.now
   skip-cert-verify: false
-  sni: 168.138.43.75
-  tls: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
   type: vmess
   udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   ws-opts:
     headers:
-      Host: 168.138.43.75
-    path: /cctv13.m3u8
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
 - cipher: aes-128-gcm
-  name: 28|🇯🇵_日本 (5)
+  name: 29|🇯🇵_日本 (6)
   password: nz5ZH0UdJ3ETvoF48hSwtxbp
   port: 443
   server: a.xstupid.com
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 28|🇯🇵_日本 (8)
-  password: 3eOFeNssde7PYYMv
-  port: 80
-  server: 84.247.155.196
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 28|🇯🇵_日本 (9)
-  password: 3eOFeNssde7PYYMv
-  port: 443
-  server: 84.247.155.196
   skip-cert-verify: false
   tls: false
   type: ss
