@@ -1,6 +1,6 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 19|🇪SE_1|190KB/s|M003-260806 [ed4...
+  name: 18|🇪SE_1|190KB/s|M003-260806 [ed4...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
@@ -9,7 +9,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇸🇪_瑞典 (2)
+  name: 28|🇸🇪_瑞典 (2)
   port: 443
   reality-opts:
     public-key: yI6maXxTQ8zRHg39X8YMQtKW-IVfNIn0_OCUIQKmcXw
@@ -23,7 +23,7 @@ proxies:
   uuid: 84a28628-23f2-41b4-a13e-e24dbe39da23
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇸🇪_瑞典 (4)
+  name: 28|🇸🇪_瑞典 (4)
   port: 443
   reality-opts:
     public-key: zzmJDz2BcHvzKNCXmYRxwO3m0o5e0iQ8IrYtFvG_FBc
@@ -37,16 +37,19 @@ proxies:
   udp: true
   uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
 - client-fingerprint: firefox
-  name: 35|🇪SE_1|1.6MB/s
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 34|🇪SE_1|2.3MB/s
   network: tcp
-  port: 443
+  packet-encoding: xudp
+  port: 8443
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 196.196.148.227
-  servername: 6d0d3ct.se5.h1clayd.shop
-  skip-cert-verify: false
+    public-key: fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8
+    short-id: 441f606393768ae4
+  server: 31.57.211.76
+  servername: thumbs.larchstatic.com
   tls: true
   type: vless
   udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  xudp: true
