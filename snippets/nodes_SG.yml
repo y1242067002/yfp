@@ -1,4 +1,25 @@
 proxies:
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 19|🇸🇬SG_4|248KB/s|M003-260806 [a0...
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: sg-vm.5577472.xyz
+  servername: sg-vm.5577472.xyz
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  ws-opts:
+    headers:
+      Host: sg-vm.5577472.xyz
+    path: /vmess-argo
+  xudp: true
 - client-fingerprint: chrome
   name: 29|🇸🇬_新加坡 (2)
   password: Z5lvhmLqSc
@@ -32,3 +53,16 @@ proxies:
   tls: true
   type: trojan
   udp: true
+- name: 35|🇬SG_1|1.0MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 2053
+  server: 62.171.141.237
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images

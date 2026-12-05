@@ -1,16 +1,22 @@
 proxies:
-- cipher: aes-256-gcm
-  name: 19,22,29|🇮🇹_意大利 (3)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 19|🇪DE德国丨yoyapai.com (4)
+  port: 13443
+  reality-opts:
+    public-key: gc9oXe37KCCm3J1dJ03wdGsnxPBdeEkRPOvl_t-vfVM
+    short-id: a7f3c91b2e6d84c0
+  server: 217.60.68.196
+  servername: auto.cendora.ru
   skip-cert-verify: false
-  tls: false
-  type: ss
+  sni: auto.cendora.ru
+  tls: true
+  type: vless
   udp: true
+  uuid: 423b1d79-08c4-403f-9d5e-c541f791b55f
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: '19,22|🇩🇪DE德国丨yoyapai.com (8) #1'
+  name: 19|🇩🇪DE德国丨yoyapai.com (6)
   port: 443
   reality-opts:
     public-key: b-Cm9hX-3UHsS1L_lnUB6AMjuKhlN1IDdBbZ506itjI
@@ -24,7 +30,7 @@ proxies:
   udp: true
   uuid: 423b1d79-08c4-403f-9d5e-c541f791b55f
 - client-fingerprint: chrome
-  name: '19,22|🇪德丨yoyapai.com #1'
+  name: 19|🇪德丨yoyapai.com
   network: xhttp
   port: 443
   reality-opts:
@@ -40,7 +46,7 @@ proxies:
   xhttp-opts:
     mode: auto
     path: /
-- name: '19,22|🇪DE德丨yoyapai.com #1'
+- name: 19|🇪DE德丨yoyapai.com
   network: ws
   port: 80
   server: 91.206.71.8
@@ -54,7 +60,7 @@ proxies:
       Host: round-haze-8783.294.workers.dev
     path: /pyip=Telegram🇨🇳 @WangCai2
 - client-fingerprint: chrome
-  name: 19,22|🇪DE德国丨yoyapai.com (9)
+  name: 19|🇪DE德国丨yoyapai.com (8)
   network: xhttp
   port: 443
   server: dey.lnmarketplace.net
@@ -71,7 +77,7 @@ proxies:
     path: /kavir
 - alterId: 0
   cipher: auto
-  name: '19,22|🇩🇪DE德国 (2) #1'
+  name: 19|🇩🇪DE德国 (2)
   port: 52080
   server: 23.165.200.150
   skip-cert-verify: false
@@ -82,7 +88,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 19,22|🇪DE德国丨yoyapai.com (10)
+  name: 19|🇪DE德国丨yoyapai.com (10)
   port: 443
   server: base.hosamobenl.co.uk
   servername: base.hosamobenl.co.uk
@@ -92,7 +98,7 @@ proxies:
   type: vless
   udp: true
   uuid: 667016ca-f02e-4b5f-bfc3-3d8ed81e9bec
-- name: 19,22,29|🇩🇪_德国 (26)
+- name: 19,29|🇩🇪_德国 (26)
   network: ws
   port: 443
   server: 31.76.127.59
@@ -106,7 +112,7 @@ proxies:
   ws-opts:
     path: /
 - client-fingerprint: chrome
-  name: 19,22|DE德国(mibei77.com 米贝节点分享) (2)_3
+  name: 19|DE德国(mibei77.com 米贝节点分享) (2)
   network: ws
   port: 443
   server: 104.18.42.98
@@ -122,54 +128,24 @@ proxies:
       Host: jp3.yohototo.top
     path: /tyxyws
 - client-fingerprint: firefox
-  name: 19,22|DE德国(mibei77.com 米贝节点分享) (3)_3
+  flow: xtls-rprx-vision
+  name: 19|DE德国(mibei77.com 米贝节点分享) (4)
   port: 443
   reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-    short-id: e8ad90b7cad2ed75
-  server: 153.56.231.182
-  servername: 21fe89t.de35.h1clayd.shop
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  server: 185.134.203.106
+  servername: 1.3.3.7
   skip-cert-verify: false
-  sni: 21fe89t.de35.h1clayd.shop
+  sni: 1.3.3.7
   tls: true
   type: vless
   udp: true
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-- client-fingerprint: firefox
-  name: 19,22|DE德国(mibei77.com 米贝节点分享) (5)_3
-  port: 443
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-    short-id: e8ad90b7cad2ed75
-  server: 21fe89t.de35.h1clayd.shop
-  servername: 21fe89t.de35.h1clayd.shop
-  skip-cert-verify: false
-  sni: 21fe89t.de35.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: a8925b14bd1b
-  name: '19,22|DE德国(mibei77.com 米贝节点分享) (12) #1'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: IaCHYhMsOQBbiUkDFvSLUP9jCfmkSgfbh2ng_iJHSH8
-    short-id: eb65f78c05ca55ff
-  server: a6225ag.nl22.h1clayd.shop
-  servername: a6225ag.nl22.h1clayd.shop
-  skip-cert-verify: false
-  sni: a6225ag.nl22.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
 - client-fingerprint: edge
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-  name: 19,22,29|🇩🇪_德国 (29)
+  name: 19,29|🇩🇪_德国 (29)
   network: grpc
   port: 443
   reality-opts:
@@ -183,75 +159,173 @@ proxies:
   type: vless
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- alterId: 0
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 19,29|🇯🇵_日本
+  port: 443
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: 8cba9f8699227340
+  server: 107.148.2.177
+  servername: www.52pk.com
+  skip-cert-verify: false
+  sni: www.52pk.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26c8f7fc-ea34-4f94-8193-9b288491a939
+- client-fingerprint: chrome
+  name: 19|🇫🇷FR_12|320KB/s|C002-260622 [5...
+  network: ws
+  password: 19877587-ed94-4033-88cd-4ac50a5e8718
+  port: 443
+  server: 104.16.148.5
+  servername: dimskiee.biz.id
+  skip-cert-verify: false
+  sni: dimskiee.biz.id
+  sub_tag: C002-260622
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+    path: /WangCai-8
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 19,29|🇩🇪_德国 (28)
+  port: 443
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  server: 185.134.203.106
+  servername: api.vk.me
+  skip-cert-verify: false
+  sni: api.vk.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 19,29|🇸🇨_塞舌尔 (17)
+  port: 443
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+  server: 196.196.149.18
+  servername: 4935e4t.de25.h1clayd.click
+  skip-cert-verify: false
+  sni: 4935e4t.de25.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- alterId: '0'
   cipher: auto
-  client-fingerprint: chrome
-  name: 19|DE_1|266KB/s|B007-260618 [1134...
+  name: 19|🇪DE_2|1.0MB/s|K001-260618 [27d...
   network: tcp
   packet-encoding: xudp
   port: 1270
-  server: 185.177.229.95
+  server: 193.108.119.87
   servername: xmfhlpy.com
-  sub_tag: B007-260618
+  skip-cert-verify: false
+  sub_tag: K001-260618
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 19|🇪DE_3|309KB/s|B007-260618 [1ed...
-  network: ws
-  packet-encoding: xudp
-  port: 10051
-  server: 80.240.18.227
-  servername: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
-  sub_tag: B007-260618
-  tls: true
-  type: vless
+- name: 19|🇩🇪DE_3|380KB/s|R002-260618 [3c...
+  password: udp-relay=true
+  port: 11111
+  server: 103.237.102.191
+  sub_tag: R002-260618
+  type: http
   udp: true
-  uuid: 711b6476-63fc-4f01-b4e0-d44e17d79383
-  ws-opts:
-    headers:
-      Host: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.75 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- client-fingerprint: chrome
+  username: None
+- cipher: rc4-md5
+  name: 19|🇪DE_1|2.7MB/s|A004-260618 [3e8...
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 169.150.210.233
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- client-fingerprint: firefox
   encryption: none
-  name: 19|🇪DE_4|175KB/s|M003-260806 [c40...
+  name: 19|🇪DE_6|367KB/s|M003-260806 [794...
   network: ws
   packet-encoding: xudp
-  port: 8082
-  server: 185.125.103.62
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  port: 2096
+  server: 191.217.215.228
+  servername: st3b6e5.rumedia-cdn.com
   sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: 13e954cf-8948-4f02-947a-eb4fe97f290d
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
   ws-opts:
     headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 5.1; A37f Build/LMY47V) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/43.0.2357.93 Mobile Safari/537.36
-    path: /@Marisa_kristi
+      Host: st3b6e5.rumedia-cdn.com
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+    path: /cdn/v3/live
   xudp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 22|DE德国(mibei77.com 米贝节点分享) (9)_2
-  network: grpc
-  port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
-  skip-cert-verify: false
-  sni: voucherportal.cleanfoodshop.org
+- client-fingerprint: chrome
+  name: 19|🇪DE_8|255KB/s|M003-260806 [a4f...
+  network: ws
+  packet-encoding: xudp
+  port: 4443
+  server: 178.105.133.160
+  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  uuid: 298f220e-4cb6-4c13-8f20-c3b338bd923a
+  ws-opts:
+    headers:
+      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J700M Build/MMB29K) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: edge
+  encryption: none
+  name: 19|🇩🇪DE_10|171KB/s|M003-260806 [b...
+  network: tcp
+  packet-encoding: xudp
+  port: 8009
+  server: static.237.152.62.46.clients.your-server.de
+  servername: hy.cksurge.ir
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  xudp: true
+- client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.iqnXaQPt9c10ZFihvdjnPE3Aw2vRFvgf6igl0KkMJHg
+  name: 19|🇩🇪DE_14|249KB/s|M003-260806 [f...
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: api.yppp.net
+  servername: api.yppp.net
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf9cb7b9-48d8-480a-b391-17b324565b53
+  ws-opts:
+    headers:
+      Host: d1w.ircloud.space
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/64.0.3282.167 Safari/537.36
+    path: /css?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 29|🇩🇪_德国
@@ -382,19 +456,35 @@ proxies:
   udp: true
   uuid: fbe22815-0718-4eae-816f-e91c67d15b54
 - client-fingerprint: chrome
-  name: 29|🇩🇪_德国 (21)
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (14)
   port: 443
   reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  server: 71b840t.de7.h1clayd.click
-  servername: 71b840t.de7.h1clayd.click
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: 92aee92130b46fe2
+  server: 6bf329t.nl22.h1clayd.shop
+  servername: 6bf329t.nl22.h1clayd.shop
   skip-cert-verify: false
-  sni: 71b840t.de7.h1clayd.click
+  sni: 6bf329t.nl22.h1clayd.shop
   tls: true
   type: vless
   udp: true
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (13)
+  port: 443
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: 92aee92130b46fe2
+  server: 153.56.231.163
+  servername: 6bf329t.nl22.h1clayd.shop
+  skip-cert-verify: false
+  sni: 6bf329t.nl22.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - client-fingerprint: firefox
   name: 29|🇩🇪_德国 (17)
   port: 443
@@ -408,21 +498,6 @@ proxies:
   type: vless
   udp: true
   uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (28)
-  port: 443
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  server: 185.134.203.106
-  servername: api.vk.me
-  skip-cert-verify: false
-  sni: api.vk.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   grpc-opts: {}
@@ -461,4 +536,133 @@ proxies:
   skip-cert-verify: false
   sni: api.live-weather.cloud
   type: hysteria2
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 35|DE_1|3.0MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+  server: ger10.starmy.store
+  servername: ger10.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  xudp: true
+- name: 35,37|US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: 35|🇩🇪DE_3|1.4MB/s
+  network: xhttp
+  port: 443
+  server: 212.16.92.54
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6cf23cdc-8797-473d-9fc6-634a76439cf9
+  xhttp-opts:
+    host: mother-earth.fyi
+    mode: packet-up
+    path: /api/v1/uploadFile
+    x-padding-bytes: 100-1000
+    x-padding-key: _dc
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
+- client-fingerprint: firefox
+  encryption: none
+  name: 35|🇪DE_4|1.2MB/s
+  network: xhttp
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+  server: r9.pythonmakemigreat.wiki
+  servername: assets.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: 35|🇩🇪DE_5|1.1MB/s
+  network: xhttp
+  packet-encoding: xudp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+  server: r2.pythonmakemigreat.wiki
+  servername: assets.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: fl-b2.golangwikito.cfd
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: 35|🇩🇪DE_6|1.1MB/s
+  network: xhttp
+  packet-encoding: xudp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+  server: r6.pythonmakemigreat.wiki
+  servername: assets.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
+- name: 35|🇩🇪DE_7|2.6MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 37|DE_speednode_0003
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true

@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: '19,22|🇸US國丨yoyapai.com #1'
+  name: 19|🇸US國丨yoyapai.com
   network: ws
   password: humanity
   port: 443
@@ -14,7 +14,7 @@ proxies:
   ws-opts:
     path: //assignment
 - client-fingerprint: chrome
-  name: '19,22|🇺🇸US美丨yoyapai.com #1'
+  name: 19|🇺🇸US美丨yoyapai.com
   network: ws
   password: humanity
   port: 443
@@ -28,7 +28,7 @@ proxies:
   ws-opts:
     path: /assignment
 - cipher: chacha20-ietf-poly1305
-  name: '19,22|🇸 US美國丨yoyapai.com #1'
+  name: 19|🇸 US美國丨yoyapai.com
   password: hbGrpfvNrJsUmKmPbR3iY2
   port: 443
   server: tinkered-pennies-puppies.freesocks.work
@@ -36,7 +36,7 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: '19,22|美國丨yoyapai.com #1'
+- name: 19|美國丨yoyapai.com
   network: ws
   password: humanity
   port: 443
@@ -49,7 +49,7 @@ proxies:
     path: /assignment
 - alterId: 0
   cipher: auto
-  name: '19,22|🇺🇸 US美國 #1'
+  name: 19|🇺🇸 US美國
   network: ws
   port: 36803
   server: cindy52.ceoiii.com
@@ -62,7 +62,7 @@ proxies:
     headers:
       Host: ajax.microsoft.com
     path: /hls/cctv5phd.m3u8
-- name: '19,22|美國丨yoyapai.com (2) #1'
+- name: 19|美國丨yoyapai.com (2)
   network: ws
   password: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
   port: 443
@@ -77,87 +77,79 @@ proxies:
     headers:
       Host: blackshadow.dpdns.org
     path: /195.123.218.174-443
-- client-fingerprint: chrome
-  name: 19,22|US美国(mibei77.com 米贝节点分享) (22)_...
+- alterId: 0
+  cipher: auto
+  name: 19|US美国(mibei77.com 米贝节点分享) (25)
   network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
-  servername: jiangjc.pages.dev
+  port: 443
+  server: continent-urw-caribbean-respective.trycloudflare.com
+  servername: continent-urw-caribbean-respective.trycloudflare.com
   skip-cert-verify: false
-  sni: jiangjc.pages.dev
-  sub_tag: A001-260618
+  sni: continent-urw-caribbean-respective.trycloudflare.com
   tls: true
-  type: trojan
+  type: vmess
   udp: true
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
-    path: /
-- cipher: aes-256-gcm
-  name: 19|🇸US_1|107KB/s|A004-260618 [16f...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.51.18
-  sub_tag: A004-260618
-  type: ss
+    headers:
+      Host: continent-urw-caribbean-respective.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: '0'
+  cipher: auto
+  name: 19|US_1|126KB/s|S004-260618 [3035...
+  network: tcp
+  packet-encoding: xudp
+  port: 18000
+  server: 38.110.1.246
+  servername: community.fastly.steamstatic.com
+  skip-cert-verify: false
+  sub_tag: S004-260618
+  tls: false
+  type: vmess
   udp: true
-- cipher: aes-256-gcm
-  name: 19|🇺🇸US_3|115KB/s|M003-260806 [3a...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 66.163.125.120
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 19|🇸US_19|91KB/s|M003-260806 [5df...
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.21.80.180
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
   sub_tag: M003-260806
-  type: ss
+  tls: true
+  type: vmess
   udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
 - cipher: aes-256-gcm
-  name: 19|🇸US_4|150KB/s|B007-260618 [719...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 193.151.163.18
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇺🇸US_10|240KB/s|A004-260618 [8...
+  name: 19|🇺🇸US_18|116KB/s|A004-260618 [8...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.107.226.140
   sub_tag: A004-260618
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 19|🇸US_9|251KB/s|A004-260618 [dde...
-  network: tcp
-  packet-encoding: xudp
-  port: 18000
-  server: 38.91.107.49
-  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
+- cipher: aes-256-gcm
+  name: 19|🇸US_2|77KB/s|M003-260806 [c353...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.36.123
+  sub_tag: M003-260806
+  type: ss
   udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 19|🇸US_2|360KB/s|B007-260618 [e01...
-  network: tcp
-  packet-encoding: xudp
-  port: 18000
-  server: 67.220.95.3
-  servername: community.fastly.steamstatic.com
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 19,22|🇺🇸 机场推荐:dafei.de 美国 15_IPV4_2
+  name: 19|🇺🇸 :dafei.de 美国 15_IPV4
   network: ws
   port: 443
   server: 172.67.190.164
@@ -173,7 +165,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 19,22|🇺🇸_US_美国_IPV4 (3)_2
+  name: 19|🇺🇸_US_美国_IPV4 (3)
   network: ws
   port: 443
   server: 104.18.42.163
@@ -189,7 +181,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 19,22|🇺🇸 机场推荐:dafei.de 美国 89_IPV4_2
+  name: 19|🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   network: ws
   port: 443
   server: 188.114.99.137
@@ -202,38 +194,45 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: 22|US美国(mibei77.com 米贝节点分享) (33)
+- name: 35|🇸US_1|2.1MB/s
   network: ws
-  port: 80
-  server: 104.21.0.1
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: 22|US美国(mibei77.com 米贝节点分享) (39)
-  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: maintained-therefore-publications-transport.trycloudflare.com
-  servername: maintained-therefore-publications-transport.trycloudflare.com
-  skip-cert-verify: false
-  sni: maintained-therefore-publications-transport.trycloudflare.com
-  tls: true
-  type: vmess
+  server: 159.195.76.131
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
   udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: maintained-therefore-publications-transport.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 35|🇺🇸US_2|3.1MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 141.98.41.80
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 35|🇺🇸US_3|3.0MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 172.86.126.128
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇺🇸 _US_美国_1
