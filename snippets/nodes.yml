@@ -9,7 +9,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,35|🇮🇹IT_4|1.7MB/s
+  name: 19,29|🇮🇹_意大利 (3)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
@@ -18,7 +18,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,35|🇮🇹IT_3|1.8MB/s
+  name: 19,29,35|IT_1|3.2MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
@@ -27,7 +27,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,33|🇮🇹 意大利|@ripaojiedian
+  name: 19,29,35|🇮🇹IT_3|2.5MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
@@ -54,7 +54,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,33,35|IT_1|2.1MB/s
+  name: 19,29,35|🇮🇹IT_4|1.5MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
@@ -63,7 +63,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,35|🇮🇹IT_2|1.1MB/s
+  name: 19,29|🇮🇹_意大利 (4)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
@@ -72,7 +72,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,35|🇮🇹IT_6|1.1MB/s
+  name: 19,29|🇮🇹_意大利 (2)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
@@ -81,7 +81,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,35|🇮🇹IT_5|3.2MB/s
+  name: 19,29,35|🇮🇹IT_2|2.2MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
@@ -526,7 +526,7 @@ proxies:
   udp: true
 - alpn:
   - http/1.1
-  name: 19|🇫🇷FR_10|373KB/s|M003-260806 [5...
+  name: 19,35|🇳🇱NL_10|2.2MB/s
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 443
@@ -539,8 +539,8 @@ proxies:
   ws-opts:
     early-data-header-name: Sec-WebSocket-Protocol
     headers:
-      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
     max-early-data: 2560
     path: /tr/xgIpW572ghv1vWk0aW9
 - cipher: chacha20-ietf-poly1305
@@ -854,7 +854,7 @@ proxies:
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ajv
-  name: 29|🇫🇮_芬兰 (2)
+  name: 29,35|🇪🇪EE_2|3.8MB/s
   network: grpc
   password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
   port: 443
@@ -874,37 +874,20 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: 35|GB_1|1.5MB/s
+- name: 35|DE_1|2.1MB/s
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: 35|SG_1|3.4MB/s
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: eukhost.com
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: 35|HK_1|2.3MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.98.41.28
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: 35|🇬SG_1|1.0MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2053
-  server: 62.171.141.237
+  server: 213.239.156.175
   skip-cert-verify: true
   sni: 44-ml-2.ccc4vortex.top
   type: trojan
@@ -913,20 +896,93 @@ proxies:
     headers:
       Host: 44-ml-2.ccc4vortex.top
     path: /images
-- name: 35|🇸US_1|2.1MB/s
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - www.tno.nl
+    path:
+    - /
+  name: 35|🇮FI_1|3.3MB/s
+  network: http
+  packet-encoding: xudp
+  port: 8880
+  server: free3.familysharing.ir
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: daac0f43-53d2-e217-033e-3c31ac69a99c
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 35|🇩🇪DE_4|2.5MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 10443
+  server: farsh.barfobaroon.ir
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 93167556-bd88-4571-90c3-71e31d7a3bc9
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: 35|GB_1|2.5MB/s
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: 35|🇱NL_5|3.0MB/s
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- name: 35|🇸🇬SG_3|1.2MB/s
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 159.195.76.131
+  server: 46.250.244.12
   skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
+  sni: 44-ml-2.ccc4vortex.top
   type: trojan
   udp: true
   ws-opts:
     headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
+      Host: 44-ml-2.ccc4vortex.top
     path: /images
-- name: 35|🇺🇸US_2|3.1MB/s
+- name: 35|TW_1|1.0MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: /images
+- name: 35|🇸US_4|1.8MB/s
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -939,32 +995,18 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- name: 35|🇺🇸US_3|3.0MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 172.86.126.128
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: 35|🇸US_8|1.5MB/s
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2097
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
   type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 35|🇰HK_2|2.7MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 43651efe.cf.877774.xyz
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
 - name: 36|[Trojan] 🇧🇬 保加利亚 V2CROSS.COM
   password: MeaDiUmPlkWbZJ2BON8tz
   port: 28259

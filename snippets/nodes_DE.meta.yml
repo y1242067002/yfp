@@ -537,12 +537,19 @@ proxies:
   sni: api.live-weather.cloud
   type: hysteria2
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 35|DE_1|3.0MB/s
+- name: 35|DE_1|2.1MB/s
   network: tcp
-  packet-encoding: xudp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 35|🇩🇪DE_2|3.1MB/s
+  network: tcp
   port: 443
   reality-opts:
     public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
@@ -553,10 +560,25 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 35|🇩🇪DE_4|2.5MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 10443
+  server: farsh.barfobaroon.ir
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 93167556-bd88-4571-90c3-71e31d7a3bc9
   xudp: true
-- name: 35,37|US_speednode_0027
+- name: 35,37|DE_speednode_0003
+  password: None
   port: 443
-  server: 172.64.69.89
+  server: 149.36.50.1
   skip-cert-verify: true
   tls: true
   type: http
@@ -564,8 +586,10 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: firefox
-  name: 35|🇩🇪DE_3|1.4MB/s
+  encryption: none
+  name: 35|🇪DE_6|2.9MB/s
   network: xhttp
+  packet-encoding: xudp
   port: 443
   server: 212.16.92.54
   servername: mother-earth.fyi
@@ -577,92 +601,106 @@ proxies:
     host: mother-earth.fyi
     mode: packet-up
     path: /api/v1/uploadFile
+    reuse-settings:
+      c-max-reuse-times: 16-32
+      h-keep-alive-period: 300
+      h-max-request-times: 30-60
+      h-max-reusable-secs: 60-180
+      max-connections: 32-64
     x-padding-bytes: 100-1000
     x-padding-key: _dc
     x-padding-method: tokenish
     x-padding-obfs-mode: true
     x-padding-placement: query
-- client-fingerprint: firefox
-  encryption: none
-  name: 35|🇪DE_4|1.2MB/s
-  network: xhttp
+  xudp: true
+- client-fingerprint: chrome
+  name: 35|🇪DE_7|2.3MB/s
+  network: ws
   packet-encoding: xudp
+  port: 2053
+  server: 104.26.6.109
+  servername: pilot4f8f.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: pilot4f8f.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/56.0.2924.87 Safari/537.36
+    path: /
+  xudp: true
+- name: 35|🇩🇪DE_8|3.2MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 8080
+  server: 104.25.0.1
+  servername: nautica-cff.kloningstrife002.workers.dev
+  type: vless
+  udp: true
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  ws-opts:
+    headers:
+      Host: nautica-cff.kloningstrife002.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/65.0.3325.162 Safari/537.36
+    path: /138.2.74.219-28616
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: 35|🇪DE_9|4.4MB/s
+  obfs: ''
+  obfs-password: ''
+  password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
-  server: r9.pythonmakemigreat.wiki
-  servername: assets.study.golangwikito.cfd
-  tls: true
-  type: vless
+  server: 177.3.221.167
+  skip-cert-verify: false
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  type: hysteria2
   udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    mode: packet-up
-    path: /
-    reuse-settings:
-      max-connections: '3'
-    x-padding-bytes: 100-500
-  xudp: true
+  up: ''
 - client-fingerprint: firefox
-  encryption: none
-  name: 35|🇩🇪DE_5|1.1MB/s
-  network: xhttp
+  flow: xtls-rprx-vision
+  name: 35|🇩🇪DE_10|3.2MB/s
+  network: tcp
   packet-encoding: xudp
-  port: 8443
+  port: 31011
   reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
-  server: r2.pythonmakemigreat.wiki
-  servername: assets.study.golangwikito.cfd
+    public-key: VMqtrdG6WWEfhmlAWTJAc3LEGCEdFq2V_Y-axewGZik
+    short-id: 2ca519018b29c299
+  server: 13.143.137.15
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
   tls: true
   type: vless
   udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    host: fl-b2.golangwikito.cfd
-    mode: packet-up
-    path: /
-    reuse-settings:
-      max-connections: '3'
-    x-padding-bytes: 100-500
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
   xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  name: 35|🇩🇪DE_6|1.1MB/s
-  network: xhttp
-  packet-encoding: xudp
-  port: 8443
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
-  server: r6.pythonmakemigreat.wiki
-  servername: assets.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    mode: packet-up
-    path: /
-    reuse-settings:
-      max-connections: '3'
-    x-padding-bytes: 100-500
-  xudp: true
-- name: 35|🇩🇪DE_7|2.6MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
+- name: 35|🇪DE_11|1.4MB/s
+  password: ''
+  port: 9443
+  server: 135.136.0.98
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: 37|DE_speednode_0003
-  password: None
+  username: ''
+- client-fingerprint: chrome
+  encryption: none
+  name: 35|🇪DE_12|1.9MB/s
+  network: ws
+  packet-encoding: xudp
   port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
+  server: quiz.int.vidio.com.ex33r.eu.cc
+  servername: quiz.int.vidio.com.ex33r.eu.cc
   tls: true
-  type: http
+  type: vless
   udp: true
+  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
+  ws-opts:
+    headers:
+      Host: quiz.int.vidio.com.ex33r.eu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.94 Safari/537.36
+    path: /id-pusat
+  xudp: true

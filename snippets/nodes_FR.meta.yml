@@ -294,7 +294,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 19|🇫🇷FR_10|373KB/s|M003-260806 [5...
+  name: 19,35|🇳🇱NL_10|2.2MB/s
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 443
@@ -307,8 +307,8 @@ proxies:
   ws-opts:
     early-data-header-name: Sec-WebSocket-Protocol
     headers:
-      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
     max-early-data: 2560
     path: /tr/xgIpW572ghv1vWk0aW9
 - client-fingerprint: chrome
@@ -515,9 +515,51 @@ proxies:
         (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
     path: /
   xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 35|FR_1|1.9MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 99.86.127.15
+  servername: d4afoyczh5tek.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
+  ws-opts:
+    headers:
+      Host: d4afoyczh5tek.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 35|🇫🇷FR_2|1.5MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 99.86.127.15
+  servername: dkfsoyk9ju2as.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
+  ws-opts:
+    headers:
+      Host: dkfsoyk9ju2as.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/56.0.2924.87 Safari/537.36
+    path: /
+  xudp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 35|FR_1|1.0MB/s
+  name: 35|🇷FR_3|2.7MB/s
   network: tcp
   packet-encoding: xudp
   port: 443

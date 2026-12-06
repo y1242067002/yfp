@@ -238,3 +238,38 @@ proxies:
   type: vless
   udp: true
   uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 35|🇺RU_1|2.0MB/s
+  network: xhttp
+  port: 443
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 35|🇺RU_2|2.2MB/s
+  network: xhttp
+  packet-encoding: xudp
+  port: 443
+  server: 48.102.213.255
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+  xudp: true

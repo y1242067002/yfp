@@ -79,19 +79,25 @@ proxies:
   type: vless
   udp: true
   uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
-- name: 35|GB_1|1.5MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: eukhost.com
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: 35|GB_1|2.5MB/s
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
   type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
+- name: 35,37|GB_speednode_0008
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇬🇧 英国 V2CROSS.COM
@@ -125,11 +131,4 @@ proxies:
   skip-cert-verify: true
   sni: fra32.chasem2026sud.com
   type: trojan
-  udp: true
-- name: 37|GB_speednode_0008
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
   udp: true

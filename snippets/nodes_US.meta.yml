@@ -1312,29 +1312,13 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
+- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
   name: 33,34|美国2|@ripaojiedian
-  network: tcp
+  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
   port: 443
-  reality-opts:
-    public-key: J17gXd889eT4F0SQQZ03PFP6OTkok-2JPILHjKYkbAI
-    short-id: 82d7f9442034245c
-  server: 143.203.81.123
-  servername: www.apple.com
+  server: ra1.us.fastinterbf.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 777a3ec8-ace1-4bc2-a904-f1151718a2f9
-- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
-  name: 33,34|美国|@ripaojiedian
-  password: RZFRJEdyQQ3JKgYhzhXjhuX1
-  port: 443
-  server: 143.203.81.124
-  skip-cert-verify: true
-  sni: us1.fastline0927.com
+  sni: ra1.us.fastinterbf.com
   tls: false
   type: hysteria2
   udp: true
@@ -1372,20 +1356,50 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 35|🇸US_1|2.1MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 35|🇸US_1|1.1MB/s
+  network: xhttp
   port: 443
-  server: 159.195.76.131
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+  server: ooo.000-3.kdns.fr
+  servername: ooo.000-3.kdns.fr
+  tls: true
+  type: vless
   udp: true
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  xhttp-opts:
+    host: ooo.000-3.kdns.fr
+    mode: auto
+    path: /QXmGxE0L5EiNTZSLayF79ecS
+- name: 35|🇺🇸US_2|2.0MB/s
+  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
+  port: 35001
+  server: 104.223.109.230
+  skip-cert-verify: true
+  sni: bing.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 35|🇸US_3|2.0MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 185.18.250.245
+  servername: edu.ruangguru.com.r3xxe.eu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
   ws-opts:
     headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 35|🇺🇸US_2|3.1MB/s
+      Host: edu.ruangguru.com.r3xxe.eu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/49.0.2623.112 Safari/537.36
+    path: /nl-tw
+  xudp: true
+- name: 35|🇸US_4|1.8MB/s
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -1398,20 +1412,31 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- name: 35|🇺🇸US_3|3.0MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 172.86.126.128
+- name: 35|🇺🇸US_5|1.8MB/s
+  port: 9443
+  server: 38.95.111.226
   skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+  tls: true
+  type: http
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 35|🇸US_4|1.1MB/s
+  x-toolall-mihomo: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 35|🇸US_6|1.3MB/s
+  network: xhttp
+  port: 443
+  server: rrr.260920-006.ccwu.cc
+  servername: rrr.260920-006.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  xhttp-opts:
+    host: rrr.260920-006.ccwu.cc
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- name: 35|🇸US_7|3.3MB/s
   password: 'null'
   port: 9002
   server: 138.199.35.220
@@ -1420,6 +1445,61 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: 35|🇸US_8|1.5MB/s
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2097
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 35|🇺🇸US_9|1.6MB/s
+  network: xhttp
+  port: 443
+  server: ddddd.r0-6.cc.cd
+  servername: ddddd.r0-6.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: ddddd.r0-6.cc.cd
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- name: 35|🇺🇸US_10|3.3MB/s
+  password: ''
+  port: 8443
+  server: 45.150.164.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 35|🇺🇸US_11|3.1MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 35|🇸US_12|3.2MB/s
+  password: ''
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇺🇸 _US_美国_1
@@ -1503,3 +1583,10 @@ proxies:
   type: vmess
   udp: true
   uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
+- name: 37|US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
