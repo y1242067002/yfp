@@ -1,20 +1,35 @@
 proxies:
-- name: 19|CA丨yoyapai.com
+- client-fingerprint: chrome
+  name: 18|CA丨yoyapai.com
   network: ws
-  port: 8080
-  server: 104.21.70.21
-  servername: xstack.mahanfixe.workers.dev
+  port: 443
+  server: 162.159.8.42
+  servername: t1s1.rittbo.kdns.fr
   skip-cert-verify: false
-  sni: xstack.mahanfixe.workers.dev
+  sni: t1s1.rittbo.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  ws-opts:
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+    path: /
+- name: 18,21|🇨丨yoyapai.com
+  network: ws
+  port: 8880
+  server: 104.17.121.110
+  skip-cert-verify: false
   tls: false
   type: vless
   udp: true
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  uuid: f3d6c244-772a-428f-b8fe-e2d632cd76e4
   ws-opts:
     headers:
-      Host: xstack.mahanfixe.workers.dev
-    path: /xiron
-- name: 19|🇨🇦加拿大丨yoyapai.com (2)
+      Host: svn-panel-team.lorqino.ir
+    path: /mmd
+    v2ray-http-upgrade: true
+- name: '18,21|🇨🇦加拿大丨yoyapai.com (2) #1'
   network: ws
   port: 2052
   server: 104.21.88.174
@@ -28,7 +43,7 @@ proxies:
       Host: nexo.xelviro.ir
     path: /wss
     v2ray-http-upgrade: true
-- name: 19|🇨🇦加拿大丨yoyapai.com (3)
+- name: '18,21|🇨🇦加拿大丨yoyapai.com (3) #1'
   network: ws
   port: 8880
   server: 104.17.121.110
@@ -42,7 +57,7 @@ proxies:
       Host: svn-panel-team.lorqino.ir
     path: /mmd
     v2ray-http-upgrade: true
-- name: 19|🇦CA加拿大丨yoyapai.com (2)
+- name: '18,21|🇦CA加拿大丨yoyapai.com (2) #1'
   network: ws
   port: 8880
   server: 155.46.167.30
@@ -55,7 +70,7 @@ proxies:
     headers:
       Host: vms.lifetime50.workers.dev
     path: /
-- name: 19|🇦CA加拿大丨yoyapai.com (3)
+- name: 18,21|🇦CA加拿大丨yoyapai.com (3)
   network: ws
   port: 8880
   server: 104.21.23.72
@@ -68,7 +83,7 @@ proxies:
     headers:
       Host: calm-haze-d105.21-7cd.workers.dev
     path: /pyip=ProxyIP.SG.CMLiussss.net
-- name: 19|🇨🇦CA加拿大丨yoyapai.com (4)
+- name: 18,21|🇨🇦CA加拿大丨yoyapai.com (4)
   network: ws
   port: 8880
   server: 104.21.23.72
@@ -82,7 +97,7 @@ proxies:
       Host: rapid-lab-95ef.173-74c.workers.dev
     path: /
 - client-fingerprint: chrome
-  name: 19|CA加拿大丨yoyapai.com
+  name: 18,21|CA加拿大丨yoyapai.com
   network: ws
   port: 8443
   server: ad-013.pixel9xdmq.info
@@ -98,7 +113,7 @@ proxies:
       Host: ad-013.pixel9xdmq.info
     path: /
 - client-fingerprint: chrome
-  name: 19|🇦CA加拿大丨yoyapai.com (5)
+  name: 18,21|🇦CA加拿大丨yoyapai.com (5)
   network: ws
   password: humanity
   port: 443
@@ -112,7 +127,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 19|🇨🇦CA加拿大丨yoyapai.com (6)
+  name: 18,21|🇨🇦CA加拿大丨yoyapai.com (6)
   network: ws
   password: humanity
   port: 443
@@ -127,7 +142,7 @@ proxies:
     path: /assignment
 - alterId: 0
   cipher: auto
-  name: 19|🇦CA加拿大
+  name: '18,21|🇦CA加拿大 #1'
   network: ws
   port: 443
   server: hk2.998998.best
@@ -142,10 +157,25 @@ proxies:
     headers:
       Host: server15.9966338.xyz
     path: /asivewritten
+- name: '18,21|CA丨yoyapai.com #1'
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: xstack.mahanfixe.workers.dev
+  skip-cert-verify: false
+  sni: xstack.mahanfixe.workers.dev
+  tls: false
+  type: vless
+  udp: true
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  ws-opts:
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+    path: /xiron
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 19|🇦CA加拿大丨yoyapai.com (7)
+  name: '18,21|🇦CA加拿大丨yoyapai.com (7) #1'
   network: ws
   port: 443
   server: 104.17.147.208
@@ -160,7 +190,7 @@ proxies:
     headers:
       Host: b.rack.sxsc.dpdns.org
     path: /?ed=2048
-- name: 19|CA加拿大(mibei77.com 米贝节点分享)
+- name: 18,21|CA(mibei77.com 米贝节点分享)_2
   network: ws
   port: 443
   server: 172.64.149.88
@@ -175,7 +205,38 @@ proxies:
     headers:
       Host: top-e4s.pages.dev
     path: /
-- name: 19|CA加拿大(mibei77.com 米贝节点分享) (2)
+- cipher: aes-256-gcm
+  name: '18,21|CA_2|214KB/s|A004-260618 [8fa0... #1'
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '18,21|🇦CA_3|278KB/s|B007-260618 [901... #1'
+  password: itzvpn@321
+  port: 8388
+  server: 192.99.151.230
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: '18,21|🇨🇦CA_1|206KB/s|M003-260806 [9a... #1'
+  network: tcp
+  packet-encoding: xudp
+  port: 18000
+  server: 134.195.196.211
+  servername: '@VPNine1'
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- name: 21|CA加拿大(mibei77.com 米贝节点分享) (2)_...
   network: ws
   port: 443
   server: 172.64.152.19
@@ -190,30 +251,47 @@ proxies:
     headers:
       Host: jp3.yohototo.top
     path: /tyxyws
-- alterId: 0
-  cipher: auto
-  name: 19|🇦CA_2|307KB/s|A004-260618 [66d...
-  network: raw
-  packet-encoding: xudp
-  port: 18000
-  server: 134.195.196.211
-  servername: /?telegram---mehrosaboran
+- client-fingerprint: chrome
+  name: 21|CA加拿大(mibei77.com 米贝节点分享) (3)
+  network: ws
+  port: 443
+  server: 172.67.67.89
+  servername: v1n4.11676767.xyz
   skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
+  sni: v1n4.11676767.xyz
+  tls: true
+  type: vless
   udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n4.11676767.xyz
+    path: /pdf/out.html
+- client-fingerprint: chrome
+  name: 21|CA加拿大(mibei77.com 米贝节点分享) (4)
+  network: ws
+  port: 2083
+  server: 147.182.158.54
+  servername: v1n4.11676767.xyz
+  skip-cert-verify: false
+  sni: v1n4.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n4.11676767.xyz
+    path: /pdf/out.html
 - cipher: aes-256-gcm
-  name: 19|🇦CA_1|119KB/s|B007-260618 [72d...
+  name: 21|🇦CA_1|119KB/s|B007-260618 [72d...
   password: Y6R9pAtvxxzmGC
   port: 5601
   server: 51.222.155.113
   sub_tag: B007-260618
   type: ss
   udp: true
-- name: 29|🇨🇦_加拿大
+- name: 28|🇨🇦_加拿大
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -228,7 +306,7 @@ proxies:
     headers:
       Host: 44-ml-2.ccc4vortex.top
     path: /images
-- name: 29|🇨🇦_加拿大 (2)
+- name: 28|🇨🇦_加拿大 (2)
   network: ws
   port: 443
   server: 23.227.38.171
@@ -244,7 +322,7 @@ proxies:
       Host: eeeccc.ttttlefjljl.xyz
     path: /images
 - client-fingerprint: chrome
-  name: 29|🇨🇦_加拿大 (3)
+  name: 28|🇨🇦_加拿大 (3)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -260,7 +338,7 @@ proxies:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇨🇦_加拿大 (4)
+  name: 28|🇨🇦_加拿大 (4)
   password: qXOkXQ1RuWoCcruQEaeJ9u
   port: 443
   server: 212.193.6.205
@@ -270,7 +348,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 36|[VMess] 🇨🇦 _CA_加拿大
+  name: 35|[VMess] 🇨🇦 _CA_加拿大
   network: ws
   port: 80
   server: 108.181.10.17

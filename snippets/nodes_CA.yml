@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 19|🇦CA加拿大丨yoyapai.com (5)
+  name: 18,21|🇦CA加拿大丨yoyapai.com (5)
   network: ws
   password: humanity
   port: 443
@@ -14,7 +14,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 19|🇨🇦CA加拿大丨yoyapai.com (6)
+  name: 18,21|🇨🇦CA加拿大丨yoyapai.com (6)
   network: ws
   password: humanity
   port: 443
@@ -29,7 +29,7 @@ proxies:
     path: /assignment
 - alterId: 0
   cipher: auto
-  name: 19|🇦CA加拿大
+  name: '18,21|🇦CA加拿大 #1'
   network: ws
   port: 443
   server: hk2.998998.best
@@ -44,30 +44,46 @@ proxies:
     headers:
       Host: server15.9966338.xyz
     path: /asivewritten
-- alterId: 0
+- cipher: aes-256-gcm
+  name: '18,21|CA_2|214KB/s|A004-260618 [8fa0... #1'
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '18,21|🇦CA_3|278KB/s|B007-260618 [901... #1'
+  password: itzvpn@321
+  port: 8388
+  server: 192.99.151.230
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- alterId: '0'
   cipher: auto
-  name: 19|🇦CA_2|307KB/s|A004-260618 [66d...
-  network: raw
+  name: '18,21|🇨🇦CA_1|206KB/s|M003-260806 [9a... #1'
+  network: tcp
   packet-encoding: xudp
   port: 18000
   server: 134.195.196.211
-  servername: /?telegram---mehrosaboran
+  servername: '@VPNine1'
   skip-cert-verify: false
-  sub_tag: A004-260618
+  sub_tag: M003-260806
   tls: false
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
 - cipher: aes-256-gcm
-  name: 19|🇦CA_1|119KB/s|B007-260618 [72d...
+  name: 21|🇦CA_1|119KB/s|B007-260618 [72d...
   password: Y6R9pAtvxxzmGC
   port: 5601
   server: 51.222.155.113
   sub_tag: B007-260618
   type: ss
   udp: true
-- name: 29|🇨🇦_加拿大
+- name: 28|🇨🇦_加拿大
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -83,7 +99,7 @@ proxies:
       Host: 44-ml-2.ccc4vortex.top
     path: /images
 - client-fingerprint: chrome
-  name: 29|🇨🇦_加拿大 (3)
+  name: 28|🇨🇦_加拿大 (3)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -99,7 +115,7 @@ proxies:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇨🇦_加拿大 (4)
+  name: 28|🇨🇦_加拿大 (4)
   password: qXOkXQ1RuWoCcruQEaeJ9u
   port: 443
   server: 212.193.6.205
@@ -109,7 +125,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 36|[VMess] 🇨🇦 _CA_加拿大
+  name: 35|[VMess] 🇨🇦 _CA_加拿大
   network: ws
   port: 80
   server: 108.181.10.17

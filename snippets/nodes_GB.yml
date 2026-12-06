@@ -1,6 +1,14 @@
 proxies:
+- cipher: aes-256-gcm
+  name: '18,21|🇧GB_1|383KB/s|M003-260806 [a5d... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  sub_tag: M003-260806
+  type: ss
+  udp: true
 - cipher: aes-128-gcm
-  name: 19|🇧GB_1|123KB/s|M001-260618 [960...
+  name: 21|🇧GB_1|123KB/s|M001-260618 [960...
   password: shadowsocks
   port: 443
   server: 141.98.101.179
@@ -10,7 +18,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 29|🇬🇧_英国
+  name: 28|🇬🇧_英国
   network: ws
   password: MiTiVPN
   port: 443
@@ -28,7 +36,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 29|🇬🇧_英国 (3)
+  name: 28|🇬🇧_英国 (3)
   network: ws
   password: MiTiVPN
   port: 443
@@ -46,7 +54,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 29|🇬🇧_英国 (4)
+  name: 28|🇬🇧_英国 (4)
   network: ws
   password: MiTiVPN
   port: 443
@@ -63,7 +71,7 @@ proxies:
     path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
 - alterId: 0
   cipher: auto
-  name: 36|[VMess] 🇬🇧 英国 V2CROSS.COM
+  name: 35|[VMess] 🇬🇧 英国 V2CROSS.COM
   port: 180
   server: 82.198.246.46
   skip-cert-verify: true
@@ -71,7 +79,7 @@ proxies:
   type: vmess
   udp: true
   uuid: d13fc2f5-3e05-4795-81eb-44143a09e552
-- name: 36|[Trojan] 🇬🇧 英国 伦敦Virgin Media
+- name: 35|[Trojan] 🇬🇧 英国 伦敦Virgin Media
   password: n5ix4FcMQYENMQPL+YKbvyJ8nZ84+bNTsj
   port: 10369
   server: 82.26.155.20
@@ -79,7 +87,7 @@ proxies:
   sni: fra35.chasem2026sud.com
   type: trojan
   udp: true
-- name: 36|[Trojan] 🇬🇧 英国 伦敦Virgin Media ...
+- name: 35|[Trojan] 🇬🇧 英国 伦敦Virgin Media ...
   password: n5ix4FcMQYENMQPL+YKbvyJ8nZ84+bNTsj
   port: 10369
   server: 82.26.155.199
@@ -87,7 +95,7 @@ proxies:
   sni: fra4.chasem2026sud.com
   type: trojan
   udp: true
-- name: '36|[Trojan] 🇬🇧 英国 伦敦Virgin Media ... #1'
+- name: '35|[Trojan] 🇬🇧 英国 伦敦Virgin Media ... #1'
   password: n5ix4FcMQYENMQPL+YKbvyJ8nZ84+bNTsj
   port: 10369
   server: 82.26.155.105

@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 19|🇩🇪DE德国 (2)
+  name: '18,21|🇩🇪DE德国 (2) #1'
   port: 52080
   server: 23.165.200.150
   skip-cert-verify: false
@@ -10,7 +10,7 @@ proxies:
   udp: true
   uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
 - client-fingerprint: chrome
-  name: 19|🇫🇷FR_12|320KB/s|C002-260622 [5...
+  name: 18,21|🇫🇷FR_12|320KB/s|C002-260622 [5...
   network: ws
   password: 19877587-ed94-4033-88cd-4ac50a5e8718
   port: 443
@@ -29,7 +29,45 @@ proxies:
     path: /WangCai-8
 - alterId: '0'
   cipher: auto
-  name: 19|🇪DE_2|1.0MB/s|K001-260618 [27d...
+  name: 18,21|🇩🇪DE_12|706KB/s|S004-260618 [2...
+  network: tcp
+  packet-encoding: xudp
+  port: 5382
+  server: dashboard.abdshop.top
+  skip-cert-verify: false
+  sub_tag: S004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b
+  xudp: true
+- client-fingerprint: chrome
+  name: 18,21|🇩🇪DE_6|207KB/s|F003-260618 [57...
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 164.92.228.56
+  skip-cert-verify: true
+  sni: 666-4sd.pages.dev
+  sub_tag: F003-260618
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /
+- cipher: aes-256-gcm
+  name: '18,21|🇪DE_4|431KB/s|A004-260618 [beb... #1'
+  password: Y6R9pAtvxxzmGC
+  port: 5000
+  server: 213.202.208.199
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: 21|🇪DE_2|1.0MB/s|K001-260618 [27d...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -43,7 +81,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: rc4-md5
-  name: 19|🇪DE_1|2.7MB/s|A004-260618 [3e8...
+  name: 21|🇪DE_1|2.7MB/s|A004-260618 [3e8...
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 169.150.210.233
@@ -52,7 +90,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇩🇪_德国 (3)
+  name: 28|🇩🇪_德国 (3)
   network: ws
   port: 443
   server: 13.140.28.46
@@ -69,7 +107,7 @@ proxies:
     path: /api/v1/gpu-stream/socket
 - alterId: 0
   cipher: auto
-  name: 29|🇩🇪_德国 (7)
+  name: 28|🇩🇪_德国 (7)
   network: ws
   port: 443
   server: 85.215.41.19
@@ -86,7 +124,7 @@ proxies:
     path: /api/v1/gpu-stream/socket
 - alterId: 0
   cipher: auto
-  name: 29|🇩🇪_德国 (8)
+  name: 28|🇩🇪_德国 (8)
   network: ws
   port: 443
   server: 111.88.74.167
@@ -103,7 +141,7 @@ proxies:
     path: /api/v1/gpu-stream/socket
 - alterId: 0
   cipher: auto
-  name: 29|🇩🇪_德国 (9)
+  name: 28|🇩🇪_德国 (9)
   network: ws
   port: 443
   server: 89.127.218.61
@@ -118,7 +156,7 @@ proxies:
     headers:
       Host: renderer-stream-2-62.mirra.now
     path: /api/v1/gpu-stream/socket
-- name: 29|🇩🇪_德国 (16)
+- name: 28|🇩🇪_德国 (16)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -133,7 +171,7 @@ proxies:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
     path: /images
-- name: 29|🇩🇪_德国 (19)
+- name: 28|🇩🇪_德国 (19)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 2053
@@ -149,7 +187,7 @@ proxies:
       Host: 44-ml-2.ccc4vortex.top
     path: /images
 - client-fingerprint: chrome
-  name: 29|🇩🇪_德国 (20)
+  name: 28|🇩🇪_德国 (20)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -165,7 +203,7 @@ proxies:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
 - client-fingerprint: chrome
-  name: 29|🇩🇪_德国 (21)
+  name: 28|🇩🇪_德国 (21)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -181,7 +219,7 @@ proxies:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
 - client-fingerprint: chrome
-  name: 29|🇩🇪_德国 (23)
+  name: 28|🇩🇪_德国 (23)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -197,7 +235,7 @@ proxies:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
 - client-fingerprint: safari
-  name: 29|🇩🇪_德国 (24)
+  name: 28|🇩🇪_德国 (24)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443

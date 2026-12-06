@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 19|🇸SG新加坡丨yoyapai.com
+  name: '18,21|🇸SG新加坡丨yoyapai.com #1'
   network: ws
   port: 443
   server: 103.25.202.102
@@ -16,7 +16,7 @@ proxies:
       Host: asia.csmaster.site
     path: /
 - client-fingerprint: chrome
-  name: 19|🇬SG新加坡丨yoyapai.com (2)
+  name: '18,21|🇬SG新加坡丨yoyapai.com (2) #1'
   network: ws
   port: 443
   server: 104.21.28.176
@@ -30,7 +30,155 @@ proxies:
       Host: sg.lovehk.xyz
     path: /Singapore1
 - client-fingerprint: chrome
-  name: 19|SG新加坡(mibei77.com 米贝节点分享)
+  name: 18|SG新加坡(mibei77.com 米贝节点分享)
+  network: ws
+  port: 8443
+  server: 161.118.227.139
+  servername: senflarelink-node-m3bfbn.pages.dev
+  skip-cert-verify: false
+  sni: senflarelink-node-m3bfbn.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-m3bfbn.pages.dev
+    path: /flow=
+- client-fingerprint: chrome
+  name: 18,28|🇸🇮_斯洛文尼亚 (2)
+  network: ws
+  port: 443
+  server: xray-bzvhnc.cranl.net
+  servername: xray-bzvhnc.cranl.net
+  skip-cert-verify: false
+  sni: xray-bzvhnc.cranl.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
+  ws-opts:
+    headers:
+      Host: xray-bzvhnc.cranl.net
+    path: /vless
+- client-fingerprint: chrome
+  name: 18,28|🇸🇮_斯洛文尼亚 (3)
+  network: ws
+  port: 443
+  server: xray-c02-3pkt1e.cranl.net
+  servername: xray-c02-3pkt1e.cranl.net
+  skip-cert-verify: false
+  sni: xray-c02-3pkt1e.cranl.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
+  ws-opts:
+    headers:
+      Host: xray-c02-3pkt1e.cranl.net
+    path: /vless
+- client-fingerprint: chrome
+  encryption: none
+  name: 18,21|🇬SG_3|287KB/s|M003-260806 [249...
+  network: ws
+  packet-encoding: xudp
+  port: 627
+  server: 142.91.101.39
+  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 60895c89-44ea-41ec-bbde-f016f95b7635
+  ws-opts:
+    headers:
+      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.101 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- cipher: rc4-md5
+  name: '18,21|🇸🇬SG_1|165KB/s|A004-260618 [7f... #1'
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.235.240
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: '18,21|🇸🇬SG_2|113KB/s|B007-260618 [9e... #1'
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: '18,21|🇬SG_4|185KB/s|A004-260618 [d20... #1'
+  network: ws
+  packet-encoding: xudp
+  port: 8080
+  server: 104.18.33.45
+  sub_tag: A004-260618
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.110 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  name: 18,21|🇸🇬_SG_新加坡_IPV4_3
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
+    short-id: b29516da
+  server: 172.104.186.185
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 21|SG(mibei77.com 米贝节点分享)
+  network: ws
+  port: 443
+  server: 188.166.231.184
+  servername: v1n4.11676767.xyz
+  skip-cert-verify: false
+  sni: v1n4.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n4.11676767.xyz
+    path: /pdf/out.html
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '21|SG新加坡(mibei77.com 米贝节点分享) (2) #1'
+  port: 23508
+  reality-opts:
+    public-key: b-X0WKbGUh4FDrCf5zMuKOyzPcrpZtkuA1F9JsQxyz4
+  server: 140.245.51.48
+  servername: www.iij.ad.jp
+  skip-cert-verify: false
+  sni: www.iij.ad.jp
+  tls: true
+  type: vless
+  udp: true
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+- client-fingerprint: chrome
+  name: 21|SG(mibei77.com 米贝节点分享)_2
   port: 443
   server: free.server.darknetlk.com
   servername: free.server.darknetlk.com
@@ -42,7 +190,7 @@ proxies:
   uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
 - client-fingerprint: chrome
   encryption: none
-  name: 19|SG_1|237KB/s|M003-260806 [3630...
+  name: 21|SG_1|237KB/s|M003-260806 [3630...
   network: ws
   packet-encoding: xudp
   port: 627
@@ -64,7 +212,7 @@ proxies:
   - ''
   alterId: '0'
   cipher: auto
-  name: 19|🇸🇬SG_4|248KB/s|M003-260806 [a0...
+  name: 21|🇸🇬SG_4|248KB/s|M003-260806 [a0...
   network: ws
   packet-encoding: xudp
   port: 443
@@ -81,7 +229,7 @@ proxies:
       Host: sg-vm.5577472.xyz
     path: /vmess-argo
   xudp: true
-- name: 19|🇸🇬SG_2|341KB/s|A004-260618 [b3...
+- name: 21|🇸🇬SG_2|341KB/s|A004-260618 [b3...
   network: ws
   packet-encoding: xudp
   port: 80
@@ -97,25 +245,7 @@ proxies:
         (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile Safari/537.36
     path: /
   xudp: true
-- client-fingerprint: chrome
-  name: 19|🇬_SG__IPV4
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: b29516da
-  server: 172.104.186.185
-  servername: itunes.apple.com
-  skip-cert-verify: false
-  sni: itunes.apple.com
-  tls: true
-  type: vless
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-- name: 29|🇸🇬_新加坡 (2)
+- name: 28|🇸🇬_新加坡 (2)
   network: ws
   port: 443
   server: 43.174.192.1
@@ -130,7 +260,7 @@ proxies:
     headers:
       Host: eeeccc.ttttlefjljl.xyz
     path: /images
-- name: 29|🇸🇬_新加坡 (3)
+- name: 28|🇸🇬_新加坡 (3)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -146,7 +276,7 @@ proxies:
       Host: 0o3vr2n5k2.bpuk2026.top
     path: /images
 - client-fingerprint: chrome
-  name: 29|🇸🇬_新加坡 (4)
+  name: 28|🇸🇬_新加坡 (4)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -162,7 +292,7 @@ proxies:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
 - client-fingerprint: chrome
-  name: 29|🇸🇬_新加坡 (5)
+  name: 28|🇸🇬_新加坡 (5)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -177,7 +307,7 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- name: 29|🇸🇬_新加坡 (6)
+- name: 28|🇸🇬_新加坡 (6)
   network: ws
   port: 8443
   server: 207.148.127.157
@@ -194,7 +324,7 @@ proxies:
     path: /images
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (7)
+  name: 28|🇸🇬_新加坡 (7)
   port: 443
   reality-opts:
     public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
@@ -209,7 +339,7 @@ proxies:
   uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (8)
+  name: 28|🇸🇬_新加坡 (8)
   port: 443
   reality-opts:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
@@ -223,7 +353,7 @@ proxies:
   udp: true
   uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇸🇬_新加坡 (9)
+  name: 28|🇸🇬_新加坡 (9)
   password: JU2q16VbzePsdasZEbPXWT
   port: 443
   server: 194.87.41.228
