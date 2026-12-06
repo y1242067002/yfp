@@ -1,6 +1,6 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 19,29|🇮🇹_意大利 (5)
+  name: 19,29|🇮🇹_意大利 (6)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
@@ -9,7 +9,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29|🇮🇹_意大利 (3)
+  name: 19,29|🇮🇹_意大利 (4)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
@@ -18,7 +18,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,35|IT_1|3.2MB/s
+  name: 19,29|🇮🇹_意大利 (11)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
@@ -27,7 +27,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,35|🇮🇹IT_3|2.5MB/s
+  name: 19,29|🇮🇹_意大利 (9)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
@@ -45,7 +45,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29|🇮🇹_意大利 (6)
+  name: 19,29|🇮🇹_意大利 (7)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
@@ -54,7 +54,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,35|🇮🇹IT_4|1.5MB/s
+  name: 19,29|🇮🇹_意大利 (2)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
@@ -63,7 +63,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29|🇮🇹_意大利 (4)
+  name: 19,29|🇮🇹_意大利 (5)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
@@ -72,7 +72,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29|🇮🇹_意大利 (2)
+  name: 19,29|🇮🇹_意大利 (3)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
@@ -81,7 +81,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19,29,35|🇮🇹IT_2|2.2MB/s
+  name: 19,29|🇮🇹_意大利 (10)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
@@ -526,7 +526,7 @@ proxies:
   udp: true
 - alpn:
   - http/1.1
-  name: 19,35|🇳🇱NL_10|2.2MB/s
+  name: 19|🇫🇷FR_10|373KB/s|M003-260806 [5...
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 443
@@ -539,8 +539,8 @@ proxies:
   ws-opts:
     early-data-header-name: Sec-WebSocket-Protocol
     headers:
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
     max-early-data: 2560
     path: /tr/xgIpW572ghv1vWk0aW9
 - cipher: chacha20-ietf-poly1305
@@ -778,9 +778,241 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
+- client-fingerprint: safari
+  name: 29|日期：12-06
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 94.183.191.227
+  servername: hkk-2-8hhh.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- client-fingerprint: safari
+  name: 29|免费VPN：tt.vg/FJOE2Mm
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 2053
+  server: 92.38.139.72
+  servername: hkk-2-8hhh.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
 - alterId: 0
   cipher: auto
-  name: 29|日期：12-05
+  name: 29|🇳🇱_荷兰 (3)
+  network: ws
+  port: 443
+  server: 64.188.97.153
+  servername: renderer-stream-2-62.mirra.now
+  skip-cert-verify: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- name: 29|🇧🇬_保加利亚
+  network: ws
+  password: humanity
+  port: 443
+  server: 193.239.160.134
+  servername: www.calmlunch.com
+  skip-cert-verify: false
+  sni: www.calmlunch.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /assignment
+- alterId: 0
+  cipher: auto
+  name: 29|🇳🇱_荷兰 (4)
+  network: ws
+  port: 33736
+  server: 78.17.71.236
+  servername: Telegram-Leviko_v2ray
+  skip-cert-verify: false
+  sni: Telegram-Leviko_v2ray
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b3a11068-1a7e-4643-85de-7c82cce46943
+  ws-opts:
+    headers:
+      Host: Telegram-Leviko_v2ray
+    path: /vmess-ws
+- alpn:
+  - http/1.1
+  name: 29|🇺🇸_美国 (2)
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 199.232.78.160
+  servername: ssl.fastly.com
+  skip-cert-verify: false
+  sni: ssl.fastly.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn-ss-mitivpn---mitivpn--mitivpn.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- alpn:
+  - http/1.1
+  name: 29|🇬🇧_英国
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 151.101.56.7
+  servername: ssl.fastly.com
+  skip-cert-verify: false
+  sni: ssl.fastly.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- alterId: 0
+  cipher: auto
+  name: 29|🇨🇿_捷克
+  network: ws
+  port: 443
+  server: 95.85.233.138
+  servername: renderer-stream-2-62.mirra.now
+  skip-cert-verify: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 29|🇩🇪_德国 (3)
+  network: ws
+  port: 443
+  server: 13.140.28.46
+  servername: renderer-stream-2-62.mirra.now
+  skip-cert-verify: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alpn:
+  - http/1.1
+  name: 29|🇬🇧_英国 (3)
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 151.101.56.6
+  servername: ssl.fastly.com
+  skip-cert-verify: false
+  sni: ssl.fastly.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn---ss--s---mitivpn-1.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSus---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- alpn:
+  - http/1.1
+  name: 29|🇬🇧_英国 (4)
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 151.101.56.7
+  servername: ssl.fastly.com
+  skip-cert-verify: false
+  sni: ssl.fastly.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn---ss--s---mitivpn-2.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- alpn:
+  - http/1.1
+  name: 29|🇺🇸_美国 (11)
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 167.82.76.27
+  servername: ssl.fastly.com
+  skip-cert-verify: false
+  sni: ssl.fastly.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn---ss--s---mitivpn-3.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- alterId: 0
+  cipher: auto
+  name: 29|🇺🇸_美国 (12)
+  network: ws
+  port: 8443
+  server: www.nextkyc.com
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  sni: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: 29|🇩🇪_德国 (7)
+  network: ws
+  port: 443
+  server: 85.215.41.19
+  servername: renderer-stream-2-62.mirra.now
+  skip-cert-verify: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 29|🇷🇺_俄罗斯 (10)
   network: ws
   port: 443
   server: 5.188.26.85
@@ -795,218 +1027,716 @@ proxies:
     headers:
       Host: renderer-stream-2-62.mirra.now
     path: /api/v1/gpu-stream/socket
-- client-fingerprint: firefox
-  name: 29|🇨🇦_加拿大
-  network: ws
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  port: 2053
-  server: 104.248.107.186
-  servername: likejennie.pages.dev
-  skip-cert-verify: false
-  sni: likejennie.pages.dev
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /
 - alterId: 0
   cipher: auto
-  name: 29|🇮🇷_伊朗
-  port: 5390
-  server: 94.182.145.114
+  name: 29|🇩🇪_德国 (8)
+  network: ws
+  port: 443
+  server: 111.88.74.167
+  servername: renderer-stream-2-62.mirra.now
   skip-cert-verify: false
-  tls: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
   type: vmess
   udp: true
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-- name: 29|🇸🇬_新加坡 (2)
-  password: Z5lvhmLqSc
-  port: 48994
-  server: matrix.phonicsindia.mobi
-  servername: m.microsoft.com
-  skip-cert-verify: false
-  sni: m.microsoft.com
-  tls: true
-  type: trojan
-  udp: true
-- name: 29|🇸🇬_新加坡 (3)
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
-  servername: m.microsoft.com
-  skip-cert-verify: false
-  sni: m.microsoft.com
-  tls: true
-  type: trojan
-  udp: true
-- name: 29|🇸🇬_新加坡 (4)
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
-  servername: 173.234.15.84
-  skip-cert-verify: false
-  sni: 173.234.15.84
-  tls: true
-  type: trojan
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ajv
-  name: 29,35|🇪🇪EE_2|3.8MB/s
-  network: grpc
-  password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
-  port: 443
-  server: 31.77.138.33
-  servername: fl.global-cdn.org
-  skip-cert-verify: false
-  sni: fl.global-cdn.org
-  tls: true
-  type: trojan
-  udp: true
-- cipher: aes-128-gcm
-  name: 29|🇯🇵_日本 (6)
-  password: nz5ZH0UdJ3ETvoF48hSwtxbp
-  port: 443
-  server: a.xstupid.com
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 35|DE_1|2.1MB/s
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- name: 35|SG_1|3.4MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 213.239.156.175
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   ws-opts:
     headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- alpn:
-  - ''
-  alterId: '0'
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - www.tno.nl
-    path:
-    - /
-  name: 35|🇮FI_1|3.3MB/s
-  network: http
-  packet-encoding: xudp
-  port: 8880
-  server: free3.familysharing.ir
+  name: 29|🇺🇸_美国 (13)
+  network: ws
+  port: 443
+  server: 2.27.16.177
+  servername: renderer-stream-2-62.mirra.now
   skip-cert-verify: false
-  tls: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
   type: vmess
   udp: true
-  uuid: daac0f43-53d2-e217-033e-3c31ac69a99c
-  xudp: true
-- alpn:
-  - ''
-  alterId: '0'
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
   cipher: auto
-  name: 35|🇩🇪DE_4|2.5MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 10443
-  server: farsh.barfobaroon.ir
+  name: 29|🇷🇺_俄罗斯 (11)
+  network: ws
+  port: 443
+  server: 80.240.252.241
+  servername: renderer-stream-2-62.mirra.now
   skip-cert-verify: false
-  tls: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
   type: vmess
   udp: true
-  uuid: 93167556-bd88-4571-90c3-71e31d7a3bc9
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: ios
-  name: 35|GB_1|2.5MB/s
-  network: tcp
-  password: 5GLNLmNZFM
-  port: 2095
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: ios
-  name: 35|🇱NL_5|3.0MB/s
-  network: tcp
-  password: 5GLNLmNZFM
-  port: 2053
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
-  udp: true
-- name: 35|🇸🇬SG_3|1.2MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 46.250.244.12
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   ws-opts:
     headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: 35|TW_1|1.0MB/s
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 29|🇫🇮_芬兰
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
+  server: 95.81.126.119
+  servername: renderer-stream-2-62.mirra.now
+  skip-cert-verify: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
   udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   ws-opts:
     headers:
-      Host: zhilegelian444.bpca2026.top
-    path: /images
-- name: 35|🇸US_4|1.8MB/s
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 29|🇩🇪_德国 (9)
+  network: ws
+  port: 443
+  server: 89.127.218.61
+  servername: renderer-stream-2-62.mirra.now
+  skip-cert-verify: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- name: 29|🇯🇵_日本 (3)
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 141.98.41.80
-  skip-cert-verify: true
+  server: 45.192.200.133
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
   sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
   type: trojan
   udp: true
   ws-opts:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- alpn:
-  - h2
-  client-fingerprint: ios
-  name: 35|🇸US_8|1.5MB/s
-  network: tcp
-  password: 5GLNLmNZFM
-  port: 2097
-  server: 159.194.246.98
+- name: 29|🇯🇵_日本 (4)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 35.78.169.69
+  servername: uuu-2-8uuu.ccc3cosmo.top
   skip-cert-verify: false
-  sni: 159.194.246.98
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
   type: trojan
   udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇯🇵_日本 (5)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 172.234.89.153
+  servername: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: false
+  sni: 44-ml-2.ccc4vortex.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: 29|🇺🇸_美国 (15)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 141.98.41.80
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇺🇸_美国 (16)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 132.243.28.205
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇺🇸_美国 (17)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 141.98.41.29
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇺🇸_美国 (18)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 137.184.191.160
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇰🇷_韩国 (3)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 8443
+  server: 168.107.40.4
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇧🇪_比利时
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 35.241.172.224
+  servername: 0o3vr2n5k2.bpuk2026.top
+  skip-cert-verify: false
+  sni: 0o3vr2n5k2.bpuk2026.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: 29|🇰🇷_韩国 (4)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 123.111.169.70
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇰🇷_韩国 (5)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 141.164.44.60
+  servername: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: false
+  sni: 44-ml-2.ccc4vortex.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: 29|🇩🇪_德国 (16)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 165.22.87.79
+  servername: 0o3vr2n5k2.bpuk2026.top
+  skip-cert-verify: false
+  sni: 0o3vr2n5k2.bpuk2026.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: 29|🇲🇾_马来西亚
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 2087
+  server: 47.250.81.46
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇺🇸_美国 (22)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 108.165.189.78
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇩🇪_德国 (19)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 2053
+  server: 62.171.141.237
+  servername: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: false
+  sni: 44-ml-2.ccc4vortex.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- alterId: 0
+  cipher: auto
+  name: 29|🇺🇸_美国 (23)
+  network: ws
+  port: 443
+  server: 204.12.225.226
+  servername: avgobeat.org
+  skip-cert-verify: false
+  sni: avgobeat.org
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- name: 29|🇨🇦_加拿大
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 23.227.38.61
+  servername: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: false
+  sni: 44-ml-2.ccc4vortex.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: 29|🇩🇪_德国 (20)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 2.26.61.126
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇨🇦_加拿大 (3)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 23.227.38.99
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇩🇪_德国 (21)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 167.233.92.34
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇦🇹_奥地利
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 193.219.97.183
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇪🇪_爱沙尼亚
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 8443
+  server: 46.36.219.229
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇸🇬_新加坡 (3)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 209.97.161.7
+  servername: 0o3vr2n5k2.bpuk2026.top
+  skip-cert-verify: false
+  sni: 0o3vr2n5k2.bpuk2026.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: 29|🇪🇪_爱沙尼亚 (2)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 8443
+  server: 5.101.180.125
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇸🇪_瑞典 (4)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 89.22.233.52
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇪🇪_爱沙尼亚 (3)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 8443
+  server: 5.45.119.170
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇸🇬_新加坡 (4)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 206.189.146.48
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇸🇬_新加坡 (5)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 178.128.20.158
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇩🇪_德国 (23)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 159.195.76.131
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇦🇲_亚美尼亚
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 88.218.92.205
+  servername: 0o3vr2n5k2.bpuk2026.top
+  skip-cert-verify: false
+  sni: 0o3vr2n5k2.bpuk2026.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: 29|🇸🇨_塞舌尔 (18)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 8443
+  server: 37.203.209.18
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇺🇸_美国 (25)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 44.240.99.186
+  servername: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: false
+  sni: 44-ml-2.ccc4vortex.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- client-fingerprint: safari
+  name: 29|🇩🇪_德国 (24)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 167.71.50.110
+  servername: hkk-2-8hhh.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- name: 29|🇲🇩_摩尔多瓦
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 5.181.158.96
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇮🇹_意大利
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 89.36.211.90
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- alterId: 0
+  cipher: auto
+  name: 29|🇺🇸_美国 (10)
+  port: 443
+  server: 165.140.217.2
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b65a2d69-5634-42a2-e4be-54e8a6176900
+- name: 29|🇺🇸_美国 (35)
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  servername: hk.catxstar.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  tls: true
+  type: trojan
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇨🇦_加拿大 (4)
+  password: qXOkXQ1RuWoCcruQEaeJ9u
+  port: 443
+  server: 212.193.6.205
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇦🇪_阿拉伯联合酋长国 (16)
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+  port: 443
+  server: 89.125.151.127
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇭🇰_香港 (7)
+  password: OCgJS1e4uikcNpqiu0hcf1
+  port: 443
+  server: 91.149.236.53
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇯🇵_日本 (19)
+  password: 0B3jjobcauNj7T9MQvjvls
+  port: 443
+  server: 103.115.18.88
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇳🇱_荷兰 (11)
+  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
+  port: 1080
+  server: 213.176.16.147
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇸🇬_新加坡 (9)
+  password: JU2q16VbzePsdasZEbPXWT
+  port: 443
+  server: 194.87.41.228
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇺🇸_美国 (36)
+  password: KGFBLxiBDjaCnq22ZXgQzF
+  port: 443
+  server: 166.88.186.70
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- name: 35|US_1|3.0MB/s
+  network: ws
+  password: 73bcd72f-9545-4cb8-8daf-7d004501880d
+  port: 1891
+  server: 216.195.213.239
+  skip-cert-verify: false
+  sni: xuanyuan507.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /proxyip=ProxyIP.HK.CMLiussss.net
 - name: 36|[Trojan] 🇧🇬 保加利亚 V2CROSS.COM
   password: MeaDiUmPlkWbZJ2BON8tz
   port: 28259

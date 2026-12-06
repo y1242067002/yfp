@@ -115,94 +115,119 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: /ws
+- name: 29|🇸🇬_新加坡 (2)
+  network: ws
+  port: 443
+  server: 43.174.192.1
+  servername: eeeccc.ttttlefjljl.xyz
+  skip-cert-verify: false
+  sni: eeeccc.ttttlefjljl.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  ws-opts:
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+    path: /images
+- name: 29|🇸🇬_新加坡 (3)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 209.97.161.7
+  servername: 0o3vr2n5k2.bpuk2026.top
+  skip-cert-verify: false
+  sni: 0o3vr2n5k2.bpuk2026.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- client-fingerprint: chrome
+  name: 29|🇸🇬_新加坡 (4)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 206.189.146.48
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
 - client-fingerprint: chrome
   name: 29|🇸🇬_新加坡 (5)
   network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 46.250.231.61
-  servername: byyzz.pages.dev
+  server: 178.128.20.158
+  servername: uuu-2-8uuu.ccc3cosmo.top
   skip-cert-verify: false
-  sni: byyzz.pages.dev
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 29|🇸🇬_新加坡 (6)
+  network: ws
+  port: 8443
+  server: 207.148.127.157
+  servername: 33333.bpjp2027.top
+  skip-cert-verify: false
+  sni: 33333.bpjp2027.top
   tls: true
   type: vless
   udp: true
-  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   ws-opts:
     headers:
-      Host: byyzz.pages.dev
-    path: /?proxyip=proxyip.oracle.cmliussss.net
-- client-fingerprint: chrome
-  name: 29|🇸🇬_新加坡 (2)
-  password: Z5lvhmLqSc
-  port: 48994
-  server: matrix.phonicsindia.mobi
-  servername: m.microsoft.com
-  skip-cert-verify: false
-  sni: m.microsoft.com
-  tls: true
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 29|🇸🇬_新加坡 (3)
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
-  servername: m.microsoft.com
-  skip-cert-verify: false
-  sni: m.microsoft.com
-  tls: true
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 29|🇸🇬_新加坡 (4)
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
-  servername: 173.234.15.84
-  skip-cert-verify: false
-  sni: 173.234.15.84
-  tls: true
-  type: trojan
-  udp: true
-- name: 35|SG_1|3.4MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 213.239.156.175
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
+      Host: 33333.bpjp2027.top
     path: /images
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 35|🇬SG_2|2.7MB/s
-  network: xhttp
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 29|🇸🇬_新加坡 (7)
   port: 443
-  server: cdn-genshin-v4-sg.damaoooo.com
-  servername: cdn-genshin-v4-sg.damaoooo.com
+  reality-opts:
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
+  server: 163.128.98.104
+  servername: www.apple.com
+  skip-cert-verify: false
+  sni: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: bc473a68-a21a-407b-a0d3-35bb204bf26a
-  xhttp-opts:
-    host: cdn-genshin-v4-sg.damaoooo.com
-    mode: auto
-    path: /14fa083f-771a-4b79-82af-e2bc21729dbd
-- name: 35|🇸🇬SG_3|1.2MB/s
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 29|🇸🇬_新加坡 (8)
   port: 443
-  server: 46.250.244.12
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  server: 66.90.116.78
+  servername: www.apple.com
+  skip-cert-verify: false
+  sni: www.apple.com
+  tls: true
+  type: vless
   udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇸🇬_新加坡 (9)
+  password: JU2q16VbzePsdasZEbPXWT
+  port: 443
+  server: 194.87.41.228
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true

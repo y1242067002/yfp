@@ -49,48 +49,90 @@ proxies:
   sub_tag: M001-260618
   type: ss
   udp: true
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 29|🇬🇧_英国
-  port: 20116
-  reality-opts:
-    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
-    short-id: c8ac2d3510a3907b
-  server: 194.147.88.91
-  servername: betmenvpn.store
-  skip-cert-verify: false
-  sni: betmenvpn.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 29|🇬🇧_英国 (2)
-  port: 443
-  reality-opts:
-    public-key: RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk
-    short-id: 25349b36802f
-  server: 195.72.166.251
-  servername: www.lloydsbankinggroup.com
-  skip-cert-verify: false
-  sni: www.lloydsbankinggroup.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
 - alpn:
-  - h2
-  client-fingerprint: ios
-  name: 35|GB_1|2.5MB/s
-  network: tcp
-  password: 5GLNLmNZFM
-  port: 2095
-  server: 159.194.246.98
+  - http/1.1
+  client-fingerprint: chrome
+  name: 29|🇬🇧_英国
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 151.101.56.7
+  servername: ssl.fastly.com
   skip-cert-verify: false
-  sni: 159.194.246.98
+  sni: ssl.fastly.com
+  tls: true
   type: trojan
   udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- client-fingerprint: firefox
+  name: 29|🇬🇧_英国 (2)
+  network: ws
+  port: 443
+  server: k2.cloud--vpn.site
+  servername: ssl.fastly.com
+  skip-cert-verify: false
+  sni: ssl.fastly.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: daee66b7-3f5e-46d7-83c1-4d93a5fb33c3
+  ws-opts:
+    headers:
+      Host: c12.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 29|🇬🇧_英国 (3)
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 151.101.56.6
+  servername: ssl.fastly.com
+  skip-cert-verify: false
+  sni: ssl.fastly.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn---ss--s---mitivpn-1.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSus---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 29|🇬🇧_英国 (4)
+  network: ws
+  password: MiTiVPN
+  port: 443
+  server: 151.101.56.7
+  servername: ssl.fastly.com
+  skip-cert-verify: false
+  sni: ssl.fastly.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn---ss--s---mitivpn-2.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- flow: xtls-rprx-vision
+  name: 29|🇬🇧_英国 (5)
+  port: 443
+  reality-opts:
+    public-key: oL6Lhe9gy1kVs8l62niPjY68Fhn2K5fL-hF3v5FdIEQ
+    short-id: be15ef12ff45
+  server: 178.107.54.36
+  servername: api.guidalence.org
+  skip-cert-verify: false
+  sni: api.guidalence.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
 - name: 35,37|GB_speednode_0008
   port: 443
   server: 212.102.63.31

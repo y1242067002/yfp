@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 19,33,35|HK_1|1012KB/s
+  name: 19,33|🇭🇰 香港2|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -194,21 +194,40 @@ proxies:
   tls: true
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇭🇰_香港 (3)
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.104
-  servername: www.17173.com
+- name: 28|@ConfigV2RayNG 🇭🇰
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  port: 5010
+  server: 152.32.254.68
   skip-cert-verify: false
-  sni: www.17173.com
+  sni: nas.aizhzo.com
+  tls: false
+  type: hysteria2
+- name: 29|🇭🇰_香港 (4)
+  network: ws
+  port: 443
+  server: 103.219.194.151
+  servername: eeeccc.ttttlefjljl.xyz
+  skip-cert-verify: false
+  sni: eeeccc.ttttlefjljl.xyz
   tls: true
   type: vless
   udp: true
-  uuid: 55a1bc37-588f-44df-8cdb-a99800062343
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  ws-opts:
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+    path: /images
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇭🇰_香港 (7)
+  password: OCgJS1e4uikcNpqiu0hcf1
+  port: 443
+  server: 91.149.236.53
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 33,34|香港|@ripaojiedian
