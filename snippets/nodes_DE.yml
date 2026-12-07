@@ -90,163 +90,23 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇩🇪_德国 (3)
+  name: 29|🇩🇪_德国 (30)
   network: ws
-  port: 443
-  server: 13.140.28.46
-  servername: renderer-stream-2-62.mirra.now
+  port: 80
+  server: 91.107.169.224
   skip-cert-verify: false
-  sni: renderer-stream-2-62.mirra.now
-  tls: true
+  tls: false
   type: vmess
   udp: true
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
   ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
-- alterId: 0
-  cipher: auto
-  name: 29|🇩🇪_德国 (7)
-  network: ws
+    v2ray-http-upgrade: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇩🇪_德国 (16)
+  password: SWBJ2eOCrLJkAAA
   port: 443
-  server: 85.215.41.19
-  servername: renderer-stream-2-62.mirra.now
+  server: 136.176.66.193
   skip-cert-verify: false
-  sni: renderer-stream-2-62.mirra.now
-  tls: true
-  type: vmess
+  tls: false
+  type: ss
   udp: true
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
-- alterId: 0
-  cipher: auto
-  name: 29|🇩🇪_德国 (8)
-  network: ws
-  port: 443
-  server: 111.88.74.167
-  servername: renderer-stream-2-62.mirra.now
-  skip-cert-verify: false
-  sni: renderer-stream-2-62.mirra.now
-  tls: true
-  type: vmess
-  udp: true
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
-- alterId: 0
-  cipher: auto
-  name: 29|🇩🇪_德国 (9)
-  network: ws
-  port: 443
-  server: 89.127.218.61
-  servername: renderer-stream-2-62.mirra.now
-  skip-cert-verify: false
-  sni: renderer-stream-2-62.mirra.now
-  tls: true
-  type: vmess
-  udp: true
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
-- name: 29|🇩🇪_德国 (16)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 165.22.87.79
-  servername: 0o3vr2n5k2.bpuk2026.top
-  skip-cert-verify: false
-  sni: 0o3vr2n5k2.bpuk2026.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: 29|🇩🇪_德国 (19)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2053
-  server: 62.171.141.237
-  servername: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: false
-  sni: 44-ml-2.ccc4vortex.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇩🇪_德国 (20)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 2.26.61.126
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇩🇪_德国 (21)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 167.233.92.34
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇩🇪_德国 (23)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 159.195.76.131
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: safari
-  name: 29|🇩🇪_德国 (24)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 167.71.50.110
-  servername: hkk-2-8hhh.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images

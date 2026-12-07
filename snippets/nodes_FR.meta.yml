@@ -915,7 +915,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 22,35|🇱NL_9|2.4MB/s
+  name: 22|🇫🇷FR_10|373KB/s|M003-260806 [5...
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 443
@@ -928,8 +928,8 @@ proxies:
   ws-opts:
     early-data-header-name: Sec-WebSocket-Protocol
     headers:
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
     max-early-data: 2560
     path: /tr/xgIpW572ghv1vWk0aW9
 - client-fingerprint: chrome
@@ -1136,90 +1136,232 @@ proxies:
         (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
     path: /
   xudp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 35|FR_1|2.9MB/s
-  network: tcp
+- name: 29|🇫🇷_法国 (3)
+  network: ws
+  port: 80
+  server: 152.228.162.19
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  ws-opts:
+    path: /vless/
+- name: 29|🇫🇷_法国 (4)
+  network: ws
+  port: 80
+  server: ov-france1.09vpn.com
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  ws-opts:
+    path: /vless/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+- client-fingerprint: chrome
+  name: 29|🇫🇷_法国 (5)
+  network: ws
   port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 104.224.47.81
-  servername: crops-video.download
+  server: 185.16.110.62
+  servername: shazam.wbciran.com
+  skip-cert-verify: false
+  sni: shazam.wbciran.com
   tls: true
   type: vless
   udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  ws-opts:
+    path: /usiHjIz
 - alpn:
-  - h2
+  - http/1.1
   client-fingerprint: chrome
-  name: 35|🇷FR_2|1.6MB/s
-  network: tcp
-  password: 5GLNLmNZFM
-  port: 8443
-  server: 159.194.246.98
+  name: 29|🇫🇷_法国 (7)
+  network: ws
+  port: 443
+  server: 147.90.14.132
+  servername: app-base-njw3ky.pages.dev
   skip-cert-verify: false
-  sni: 159.194.246.98
+  sni: app-base-njw3ky.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  ws-opts:
+    headers:
+      Host: app-base-njw3ky.pages.dev
+    path: /ws?ip=147.90.14.132:443
+- client-fingerprint: firefox
+  name: 29|🇫🇷_法国 (8)
+  network: ws
+  port: 443
+  server: 84.247.132.145
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇫🇷_法国 (9)
+  network: ws
+  port: 443
+  server: 51.38.50.15
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇫🇷_法国 (10)
+  network: ws
+  port: 443
+  server: 45.155.103.57
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇫🇷_法国 (11)
+  network: ws
+  port: 443
+  server: 185.234.100.40
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇫🇷_法国 (12)
+  network: ws
+  port: 443
+  server: 31.56.176.194
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇫🇷_法国 (13)
+  network: ws
+  port: 443
+  server: 89.208.97.72
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇫🇷_法国 (14)
+  network: ws
+  port: 443
+  server: 172.234.185.220
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- name: 29|🇫🇷_法国
+  password: 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV
+  port: 8443
+  server: fr.pipewer.com
+  servername: fr.pipewer.com
+  skip-cert-verify: false
+  sni: fr.pipewer.com
+  tls: true
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  name: 35|🇫🇷FR_3|2.2MB/s
-  network: tcp
-  packet-encoding: xudp
+  name: 29|🇫🇷_法国 (15)
   port: 443
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  server: us-tube-01.kolhoz.fuck-rkn.xyz
-  servername: crops-video.download
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  server: 194.122.84.180
+  servername: fr3.starmy.store
+  skip-cert-verify: false
+  sni: fr3.starmy.store
   tls: true
   type: vless
   udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  xudp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 35|🇷FR_4|1.6MB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.124.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11 Mbps
-- name: 35,37|FR_speednode_0007
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇫🇷_法国 (16)
+  port: 443
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  server: fr3.starmy.store
+  servername: fr3.starmy.store
+  skip-cert-verify: false
+  sni: fr3.starmy.store
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: 35|🇫🇷FR_6|4.0MB/s
-  password: 'null'
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇫🇷_法国 (2)
+  password: ySGkGhr2sKHV
+  port: 443
+  server: 23.162.152.245
+  skip-cert-verify: false
+  tls: false
+  type: ss
   udp: true
-  username: 'null'
-- name: 35|🇷FR_7|3.1MB/s
-  password: 'null'
-  port: 8090
-  server: 80.124.109.22
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - cipher: aes-256-cfb
   name: 36|[SS] 🇫🇷 _FR_法国
   password: asdKkaskJKfnsa
   port: 443
   server: 51.158.54.209
   type: ss
+  udp: true
+- name: 37|FR_speednode_0007
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true

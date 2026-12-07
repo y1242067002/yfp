@@ -291,54 +291,68 @@ proxies:
   sub_tag: B007-260618
   type: ss
   udp: true
-- name: 29|🇨🇦_加拿大
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 23.227.38.61
-  servername: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: false
-  sni: 44-ml-2.ccc4vortex.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: 29|🇨🇦_加拿大 (2)
+- client-fingerprint: chrome
+  name: 29|🇨🇦_加拿大
   network: ws
   port: 443
-  server: 23.227.38.171
-  servername: eeeccc.ttttlefjljl.xyz
+  server: 184.107.141.234
+  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
   skip-cert-verify: false
-  sni: eeeccc.ttttlefjljl.xyz
+  sni: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
   tls: true
   type: vless
   udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
   ws-opts:
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇨🇦_加拿大 (3)
+    path: /vless
+- client-fingerprint: firefox
+  name: 29|🇨🇦_加拿大 (2)
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 23.227.38.99
-  servername: uuu-2-8uuu.ccc3cosmo.top
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 2053
+  server: 104.248.107.186
+  servername: likejennie.pages.dev
   skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
+  sni: likejennie.pages.dev
   tls: true
   type: trojan
   udp: true
   ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- cipher: chacha20-ietf-poly1305
+    path: /
+- client-fingerprint: firefox
   name: 29|🇨🇦_加拿大 (4)
+  network: ws
+  port: 443
+  server: 104.248.107.186
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇨🇦_加拿大 (5)
+  network: ws
+  port: 443
+  server: 51.161.11.51
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇨🇦_加拿大 (3)
   password: qXOkXQ1RuWoCcruQEaeJ9u
   port: 443
   server: 212.193.6.205

@@ -58,103 +58,67 @@ proxies:
   type: vless
   udp: true
   uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
-- name: 29|🇰🇷_韩国
-  network: ws
-  port: 443
-  server: 140.245.65.122
-  servername: eeeccc.tkgogocsgo.top
-  skip-cert-verify: false
-  sni: eeeccc.tkgogocsgo.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: eeeccc.tkgogocsgo.top
-    path: /images
-- name: 29|🇰🇷_韩国 (2)
-  network: ws
-  port: 443
-  server: 54.116.249.102
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: false
-  sni: eeeccc.ttttlefjljl.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇰🇷_韩国 (3)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 168.107.40.4
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   name: 29|🇰🇷_韩国 (4)
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 123.111.169.70
-  servername: uuu-2-8uuu.ccc3cosmo.top
+  server: 152.70.253.44
+  servername: vip.freevpn.cloudns.biz
   skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 29|🇰🇷_韩国 (5)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.164.44.60
-  servername: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: false
-  sni: 44-ml-2.ccc4vortex.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: 29|🇰🇷_韩国 (6)
-  network: ws
-  port: 443
-  server: 152.67.210.234
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: false
-  sni: eeeccc.ttttlefjljl.xyz
+  sni: vip.freevpn.cloudns.biz
   tls: true
   type: vless
   udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
   ws-opts:
     headers:
-      Host: eeeccc.ttttlefjljl.xyz
-    path: /images
-- name: 35|🇷KR_1|1.3MB/s
-  password: ''
-  port: 3128
-  server: 43.155.198.53
-  skip-cert-verify: true
-  type: http
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- alterId: 0
+  cipher: auto
+  name: 29|🇰🇷_韩国
+  port: 80
+  server: 217.142.138.61
+  skip-cert-verify: false
+  tls: false
+  type: vmess
   udp: true
-  username: ''
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇰🇷_韩国 (3)
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  server: 107.149.126.40
+  servername: www.17173.com
+  skip-cert-verify: false
+  sni: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+- client-fingerprint: firefox
+  name: 29|🇰🇷_韩国 (5)
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  sni: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+- cipher: aes-256-gcm
+  name: 29|🇰🇷_韩国 (2)
+  password: NekoClaudeKorean2026!
+  port: 8388
+  server: 203.236.144.48
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true

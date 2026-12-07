@@ -385,8 +385,8 @@ proxies:
     headers:
       Host: wallweb8.pages.dev
     path: /
-- client-fingerprint: firefox
-  name: 19,22,29|🇸🇨_塞舌尔 (20)
+- client-fingerprint: chrome
+  name: 19,22,29|🇸🇨_塞舌尔 (23)
   port: 443
   reality-opts:
     public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
@@ -399,8 +399,8 @@ proxies:
   type: vless
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: chrome
-  name: 19,22,29|🇱🇹_立陶宛 (4)
+- client-fingerprint: firefox
+  name: 19,22|US美国(mibei77.com 米贝节点分享) (17)_...
   port: 443
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
@@ -459,8 +459,9 @@ proxies:
   type: vless
   udp: true
   uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- flow: xtls-rprx-vision
-  name: 19,22,29|🇸🇨_塞舌尔 (10)
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 19,22,29|🇸🇨_塞舌尔 (6)
   port: 8443
   server: nl.alpheratzz.org
   servername: api-v1-6b10251e.vmagnum.win
@@ -521,7 +522,7 @@ proxies:
       Host: 1.proxy2.us.ci.
     path: /?ed=2560
 - client-fingerprint: chrome
-  name: 19,22|US美国(mibei77.com 米贝节点分享) (37)_...
+  name: 19,22,29|🇺🇸_美国 (5)
   network: ws
   port: 443
   server: 172.66.0.172
@@ -564,7 +565,7 @@ proxies:
   type: vless
   udp: true
   uuid: 8bb77b5e-1570-403f-b83c-829c4e455f77
-- name: 19,29|🇫🇮_芬兰 (3)
+- name: 19,29|🇫🇮_芬兰
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: 48.102.142.245
@@ -574,7 +575,7 @@ proxies:
   type: hysteria2
   udp: true
 - client-fingerprint: chrome
-  name: 19|US美国(mibei77.com 米贝节点分享) (19)
+  name: 19,29|🇺🇸_美国 (36)
   network: ws
   port: 8443
   server: 172.66.0.118
@@ -589,13 +590,10 @@ proxies:
     headers:
       Host: senflarelink-node-m3bfbn.pages.dev
     path: /flow=
-- alpn:
-  - ''
-  alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 19,29,35|🇺🇸US_3|1.8MB/s
+  name: 19,29|🇺🇸_美国 (14)
   network: ws
-  packet-encoding: xudp
   port: 443
   server: 204.12.225.226
   servername: avgobeat.org
@@ -609,7 +607,6 @@ proxies:
     headers:
       Host: avgobeat.org
     path: /linkvws
-  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 19|US美国(mibei77.com 米贝节点分享) (21)
@@ -657,7 +654,7 @@ proxies:
       Host: guessable-turnpikes.cdn-content.com
     path: /ws
 - client-fingerprint: chrome
-  name: 19,22,29|🇮🇳_印度 (4)
+  name: 19,22,29|🇮🇳_印度 (5)
   network: ws
   port: 443
   server: xray-dmr3b3hy-calm-maple-7.cloady.io
@@ -685,7 +682,7 @@ proxies:
     headers:
       Host: jp3.yohototo.top
     path: /tyxyws
-- name: 19,22,29|🇮🇳_印度 (3)
+- name: 19,22,29|🇮🇳_印度 (7)
   network: ws
   port: 443
   server: xray-ikmqcro3-rapid-river-6.cloady.io
@@ -716,7 +713,7 @@ proxies:
     path: /tyxyws
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22,29|🇸🇨_塞舌尔 (17)
+  name: 19,22|西班牙(mibei77.com 米贝节点分享) (6)
   port: 443
   reality-opts:
     public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
@@ -1040,7 +1037,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
 - client-fingerprint: chrome
-  name: 19,22,29|🇺🇸_美国 (26)
+  name: 19,22|🇺🇸_US_美国_IPV4_3
   network: ws
   port: 443
   reality-opts:
@@ -1052,7 +1049,6 @@ proxies:
   sni: itunes.apple.com
   tls: true
   type: vless
-  udp: true
   uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
   ws-opts:
     headers:
@@ -1563,7 +1559,7 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: ios
-  name: 22|US美国(mibei77.com 米贝节点分享) (34)_...
+  name: 22,29|🇩🇴_多米尼加共和国
   network: ws
   port: 443
   server: 181.36.229.212
@@ -1761,173 +1757,25 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (2)
-  network: ws
-  password: MiTiVPN
-  port: 443
-  server: 199.232.78.160
-  servername: ssl.fastly.com
-  skip-cert-verify: false
-  sni: ssl.fastly.com
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: mitivpn-ss-mitivpn---mitivpn--mitivpn.global.ssl.fastly.net
-    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (11)
-  network: ws
-  password: MiTiVPN
-  port: 443
-  server: 167.82.76.27
-  servername: ssl.fastly.com
-  skip-cert-verify: false
-  sni: ssl.fastly.com
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: mitivpn---ss--s---mitivpn-3.global.ssl.fastly.net
-    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
 - alterId: 0
   cipher: auto
-  name: 29|🇺🇸_美国 (12)
+  name: 29|🇺🇸_美国 (10)
   network: ws
   port: 8443
-  server: www.nextkyc.com
-  servername: v2ray1.dozapp.xyz
+  server: 141.193.213.21
+  servername: matrix.phonicsindia.mobi
   skip-cert-verify: false
-  sni: v2ray1.dozapp.xyz
+  sni: matrix.phonicsindia.mobi
   tls: true
   type: vmess
   udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   ws-opts:
     headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: 29|🇺🇸_美国 (13)
-  network: ws
-  port: 443
-  server: 2.27.16.177
-  servername: renderer-stream-2-62.mirra.now
-  skip-cert-verify: false
-  sni: renderer-stream-2-62.mirra.now
-  tls: true
-  type: vmess
-  udp: true
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
+      Host: matrix.phonicsindia.mobi
+    path: /
 - client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (15)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.98.41.80
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (16)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 132.243.28.205
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (17)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.98.41.29
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (18)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 137.184.191.160
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 29|🇺🇸_美国 (21)
-  network: ws
-  port: 443
-  server: 172.86.105.183
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: false
-  sni: eeeccc.ttttlefjljl.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (22)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 108.165.189.78
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (24)
+  name: 29|🇺🇸_美国 (11)
   network: ws
   port: 443
   server: 170.114.52.2
@@ -1939,182 +1787,382 @@ proxies:
   udp: true
   uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
   ws-opts:
-    path: /
-- name: 29|🇦🇲_亚美尼亚
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- name: 29|🇺🇸_美国 (12)
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 88.218.92.205
-  servername: 0o3vr2n5k2.bpuk2026.top
+  port: 80
+  server: aisplay.ais.co.th
+  servername: d18hybc8il36ui.cloudfront.net
   skip-cert-verify: false
-  sni: 0o3vr2n5k2.bpuk2026.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: 29|🇺🇸_美国 (25)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 44.240.99.186
-  servername: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: false
-  sni: 44-ml-2.ccc4vortex.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (27)
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
-    short-id: 51ecfe9e
-  server: 172.236.241.130
-  servername: itunes.apple.com
-  skip-cert-verify: false
-  sni: itunes.apple.com
-  tls: true
+  sni: d18hybc8il36ui.cloudfront.net
+  tls: false
   type: vless
   udp: true
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-- client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (28)
+    path: /zaya
+- alterId: 0
+  cipher: auto
+  name: 29|🇺🇸_美国 (15)
   network: ws
   port: 443
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-  server: 172.235.51.71
-  servername: itunes.apple.com
+  server: 192.9.250.241
+  servername: avgobeat.org
   skip-cert-verify: false
-  sni: itunes.apple.com
+  sni: avgobeat.org
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: /ws
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: 29|🇺🇸_美国 (16)
+  network: ws
+  port: 443
+  server: 204.28.128.85
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    path: /linkvws
+- name: 29|🇺🇸_美国 (17)
+  network: ws
+  port: 80
+  server: 3h-unitedstates1.09vpn.com
+  servername: 3h-unitedstates1.09vpn.com
+  skip-cert-verify: false
+  sni: 3h-unitedstates1.09vpn.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+  ws-opts:
+    path: /vless/
 - client-fingerprint: chrome
   name: 29|🇺🇸_美国 (29)
   network: ws
   port: 443
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-  server: 172.235.32.253
-  servername: itunes.apple.com
+  server: u88s.trx166.com
+  servername: u88s.trx166.com
   skip-cert-verify: false
-  sni: itunes.apple.com
+  sni: u88s.trx166.com
   tls: true
   type: vless
   udp: true
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  uuid: 23023471-fac2-4ed0-b2d0-7bd3c7d175ad
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: /ws
-- client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (30)
+      Host: u88s.trx166.com
+    path: /vless
+- name: 29|🇺🇸_美国 (30)
+  network: ws
+  password: f93661ff-fb16-4376-9aff-83db8c1e4479
+  port: 2096
+  server: bestcdn2.868863.xyz
+  servername: 17966133427718.168381.xyz
+  skip-cert-verify: false
+  sni: 17966133427718.168381.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17966133422406.168381.xyz
+    path: /tianboephth
+- name: 29|🇺🇸_美国 (31)
+  network: ws
+  password: f93661ff-fb16-4376-9aff-83db8c1e4479
+  port: 2087
+  server: bestcdn2.868863.xyz
+  servername: 17966133425278.206353.xyz
+  skip-cert-verify: false
+  sni: 17966133425278.206353.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17966133426242.206353.xyz
+    path: /agrbniuh
+- name: 29|🇺🇸_美国 (32)
+  network: ws
+  password: f93661ff-fb16-4376-9aff-83db8c1e4479
+  port: 2096
+  server: bestcdn2.868863.xyz
+  servername: 17966133421957.206355.xyz
+  skip-cert-verify: false
+  sni: 17966133421957.206355.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17966133421421.206355.xyz
+    path: /videomuaawe
+- name: 29|🇺🇸_美国 (34)
+  network: ws
+  password: f93661ff-fb16-4376-9aff-83db8c1e4479
+  port: 2096
+  server: bestcdn2.868863.xyz
+  servername: 17966133426898.206356.xyz
+  skip-cert-verify: false
+  sni: 17966133426898.206356.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17966133421365.206356.xyz
+    path: /dmusicmuaawe
+- client-fingerprint: firefox
+  name: 29|🇺🇸_美国 (40)
   network: ws
   port: 443
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-  server: 172.235.50.209
-  servername: itunes.apple.com
+  server: 104.223.38.6
+  servername: vip.freevpn.cloudns.biz
   skip-cert-verify: false
-  sni: itunes.apple.com
+  sni: vip.freevpn.cloudns.biz
   tls: true
   type: vless
   udp: true
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: /ws
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇺🇸_美国 (41)
+  network: ws
+  port: 443
+  server: 104.168.145.98
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇺🇸_美国 (42)
+  network: ws
+  port: 443
+  server: 103.11.76.196
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇺🇸_美国 (43)
+  network: ws
+  port: 443
+  server: 148.177.146.71
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 29|🇺🇸_美国 (44)
+  network: ws
+  port: 443
+  server: 103.7.137.51
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇺🇸_美国
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+  server: 104.192.82.19
+  servername: www.17173.com
+  skip-cert-verify: false
+  sni: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fb4d8a52-7416-4986-b589-ba236246eaf0
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 29|🇺🇸_美国 (3)
-  port: 4443
+  port: 443
   reality-opts:
-    public-key: 321Ii2xbCoyll6WJ0Qm1Sh8qcC0kxXvUaZhe3kyasD8
-    short-id: a1b2c3d4e5f6a7b8
-  server: 45.159.79.71
-  servername: sentry.io
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  server: 137.175.6.17
+  servername: www.apple.com
   skip-cert-verify: false
-  sni: sentry.io
+  sni: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 20dd9433-389e-4573-ba7b-689619cf13da
+  uuid: 328c510c-bc1a-4c7d-a4c9-77c715065a01
 - client-fingerprint: chrome
   name: 29|🇺🇸_美国 (7)
-  port: 443
+  port: 59098
   reality-opts:
-    public-key: F2VfBr2UmjDTErB_oruvW5aIvzH_xGfM2AW5_w-DF0I
-  server: 130.12.102.125
-  servername: localhost
+    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
+    short-id: c7f3a060
+  server: 35.212.159.236
+  servername: www.tesla.com
   skip-cert-verify: false
-  sni: localhost
+  sni: www.tesla.com
   tls: true
   type: vless
   udp: true
-  uuid: 6429d27e-a7d4-4e04-ae57-e88243fbbfe3
-- client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (6)
-  port: 443
-  reality-opts:
-    public-key: F2VfBr2UmjDTErB_oruvW5aIvzH_xGfM2AW5_w-DF0I
-  server: 130.12.102.26
-  servername: localhost
-  skip-cert-verify: false
-  sni: localhost
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6429d27e-a7d4-4e04-ae57-e88243fbbfe3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇺🇸_美国 (9)
-  port: 443
-  reality-opts:
-    public-key: nqwCf6oW49tEtmQ0EzxigZ0uu1pg0E30CS54G40Iti0
-    short-id: 4477382ff6d3d41c
-  server: 51.81.203.63
-  servername: www.icloud.com
-  skip-cert-verify: false
-  sni: www.icloud.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb2dbb6a-a1ea-4023-9ace-6466cee57241
+  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
 - alterId: 0
   cipher: auto
-  name: 29|🇺🇸_美国 (10)
-  port: 443
-  server: 165.140.217.2
+  name: 29|🇺🇸_美国 (8)
+  port: 52080
+  server: 107.174.133.115
   skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
-  uuid: b65a2d69-5634-42a2-e4be-54e8a6176900
+  uuid: e7fb8bc6-5e0a-4e64-86cc-eb0ddd7ef4dd
+- name: 29|🇺🇸_美国 (13)
+  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
+  port: 443
+  server: 176.122.173.224
+  servername: 176.122.173.224
+  skip-cert-verify: false
+  sni: 176.122.173.224
+  tls: true
+  type: trojan
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇺🇸_美国 (14)
+  name: 29|🇺🇸_美国 (20)
+  port: 443
+  reality-opts:
+    public-key: 3XDozLVIfNqaBb7viWiGxeraYaD7N0ejmmOpjPIV100
+    short-id: a1ab5a56bcca12
+  server: 172.96.164.66
+  servername: usanode.velox-network.org
+  skip-cert-verify: false
+  sni: usanode.velox-network.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
+- alterId: 0
+  cipher: auto
+  name: 29|🇺🇸_美国 (22)
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇺🇸_美国 (23)
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 104.164.82.74
+  servername: mother-earth.fyi
+  skip-cert-verify: false
+  sni: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇺🇸_美国 (24)
+  port: 443
+  reality-opts:
+    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
+    short-id: 6ba85179e30d4fc2
+  server: latvia-1.shared-download.vip
+  servername: latvia-1.shared-download.vip
+  skip-cert-verify: false
+  sni: latvia-1.shared-download.vip
+  tls: true
+  type: vless
+  udp: true
+  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇺🇸_美国 (26)
+  port: 443
+  reality-opts:
+    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
+    short-id: 6ba85179e30d4fc2
+  server: 150.241.75.79
+  servername: latvia-1.shared-download.vip
+  skip-cert-verify: false
+  sni: latvia-1.shared-download.vip
+  tls: true
+  type: vless
+  udp: true
+  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+- client-fingerprint: chrome
+  name: 29,35|DE_1|1.1MB/s
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  servername: hk.catxstar.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  tls: true
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇺🇸_美国 (33)
+  port: 443
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  server: usa3.nfnpx.online
+  servername: usa3.nfnpx.online
+  skip-cert-verify: false
+  sni: usa3.nfnpx.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇺🇸_美国 (35)
   port: 443
   reality-opts:
     public-key: MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA
@@ -2127,63 +2175,50 @@ proxies:
   type: vless
   udp: true
   uuid: 0aa4c943-cb18-4c8c-80be-34424b93ee29
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇺🇸_美国 (39)
+  port: 31004
+  reality-opts:
+    public-key: _9Fyv5EnW_bAiKD3_ts9Tg26GDkeyY4AC7AWMWZKyXs
+    short-id: c5e4c2396145e553
+  server: 13.143.137.15
+  servername: 919c2e654b58.j.cloudfront.hls.ttvnw.net
+  skip-cert-verify: false
+  sni: 919c2e654b58.j.cloudfront.hls.ttvnw.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇺🇸_美国 (32)
-  port: 443
-  server: 47.77.239.41
-  servername: 47.77.239.41
-  skip-cert-verify: false
-  sni: 47.77.239.41
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 29|🇺🇸_美国 (33)
+  name: 29|🇺🇸_美国 (45)
   port: 443
   reality-opts:
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  server: 38.125.120.177
-  servername: www.apple.com
+    public-key: LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc
+    short-id: 3cf39a81d92c6ad4
+  server: 16b245t.us15.safetunn.shop
+  servername: 16b245t.us15.safetunn.shop
   skip-cert-verify: false
-  sni: www.apple.com
+  sni: 16b245t.us15.safetunn.shop
   tls: true
   type: vless
   udp: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 29|🇺🇸_美国 (34)
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇺🇸_美国 (18)
+  password: DGjtV63aPW3E
   port: 443
-  reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
-  server: 154.40.137.87
-  servername: www.apple.com
+  server: 67.220.73.247
   skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-- name: 29|🇺🇸_美国 (35)
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  servername: hk.catxstar.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  tls: true
-  type: trojan
+  tls: false
+  type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇺🇸_美国 (36)
-  password: KGFBLxiBDjaCnq22ZXgQzF
+  name: 29|🇺🇸_美国 (21)
+  password: eDfN7SODQceIOmIAbtJJtK
   port: 443
-  server: 166.88.186.70
+  server: 198.98.53.130
   skip-cert-verify: false
   tls: false
   type: ss
@@ -2278,172 +2313,27 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: 35|US_1|4.1MB/s
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers: {}
-    path:
-    - /QQqun-737805443
-  name: 35|🇺🇸US_2|3.0MB/s
-  network: http
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 35|🇩🇪DE_4|1.2MB/s
+  network: tcp
   packet-encoding: xudp
-  port: 52080
-  server: 107.174.133.115
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: e7fb8bc6-5e0a-4e64-86cc-eb0ddd7ef4dd
-  xudp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 35|🇺🇸US_4|1.4MB/s
-  password: dongtaiwang.com
-  port: 11008
-  server: 38.6.222.131
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: '11'
-- name: 35|🇸US_5|2.2MB/s
   port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  name: 35|🇸US_6|2.2MB/s
-  network: ws
-  port: 8443
-  server: 64.225.121.21
-  servername: 6t.us.ci
+  reality-opts:
+    public-key: Vubvp6rCc4TCm_vzdjNSenPFZ2VK1rIxat61wQifx3g
+    short-id: 7a4e91c2b805d3f6
+  server: 64.188.97.87
+  servername: de2.edge-sync.one
   tls: true
   type: vless
   udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: 6t.us.ci
-    max-early-data: 2048
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-- client-fingerprint: chrome
-  name: 35|🇺🇸US_7|3.9MB/s
-  network: ws
-  port: 443
-  server: 66.42.103.118
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: 8t.de5.net
-    max-early-data: 2048
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084
-- client-fingerprint: chrome
-  name: 35|🇸US_8|2.7MB/s
-  network: ws
-  port: 443
-  server: 203.88.123.113
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: 8t.de5.net
-    max-early-data: 2048
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084
-- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  name: 35|🇺🇸US_9|2.6MB/s
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  port: 443
-  server: starlink-us3.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-  udp: true
-- name: 35|🇸US_10|1008KB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 35|🇸US_11|2.2MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: 35|🇸US_12|2.1MB/s
-  network: xhttp
-  port: 443
-  server: r.r0-4.cc.cd
-  servername: r.r0-4.cc.cd
-  tls: true
-  type: vless
-  udp: true
-  uuid: da988d4c-540f-4719-896e-a878812bad69
+  uuid: d4c62396-4c5c-4c0f-9864-535c9acf6729
   xhttp-opts:
-    host: r.r0-4.cc.cd
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- client-fingerprint: chrome
-  name: 35|🇺🇸US_13|2.2MB/s
-  network: ws
-  password: DEVV-ACON
-  port: 443
-  server: pme.acon-script.store
-  skip-cert-verify: false
-  sni: pme.acon-script.store
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /acon-trojan-ws
+    host: 64.188.97.87
+    mode: stream-one
+    path: /api/v2/state
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇺🇸 _US_美国_1

@@ -30,7 +30,7 @@ proxies:
       Host: sg.lovehk.xyz
     path: /Singapore1
 - client-fingerprint: chrome
-  name: 19|SG新加坡(mibei77.com 米贝节点分享)
+  name: 19,29|🇸🇬_新加坡 (6)
   network: ws
   port: 8443
   server: 161.118.227.139
@@ -45,8 +45,7 @@ proxies:
     headers:
       Host: senflarelink-node-m3bfbn.pages.dev
     path: /flow=
-- client-fingerprint: chrome
-  name: 19,29|🇸🇮_斯洛文尼亚 (2)
+- name: 19|SG新加坡(mibei77.com 米贝节点分享) (2)
   network: ws
   port: 443
   server: xray-bzvhnc.cranl.net
@@ -62,7 +61,7 @@ proxies:
       Host: xray-bzvhnc.cranl.net
     path: /vless
 - client-fingerprint: chrome
-  name: 19,29|🇸🇮_斯洛文尼亚 (3)
+  name: 19|SG新加坡(mibei77.com 米贝节点分享) (3)
   network: ws
   port: 443
   server: xray-c02-3pkt1e.cranl.net
@@ -245,115 +244,83 @@ proxies:
         (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile Safari/537.36
     path: /
   xudp: true
-- name: 29|🇸🇬_新加坡 (2)
-  network: ws
-  port: 443
-  server: 43.174.192.1
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: false
-  sni: eeeccc.ttttlefjljl.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-    path: /images
-- name: 29|🇸🇬_新加坡 (3)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 209.97.161.7
-  servername: 0o3vr2n5k2.bpuk2026.top
-  skip-cert-verify: false
-  sni: 0o3vr2n5k2.bpuk2026.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇸🇬_新加坡 (4)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 206.189.146.48
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: 29|🇸🇬_新加坡 (5)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 178.128.20.158
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 29|🇸🇬_新加坡 (6)
-  network: ws
-  port: 8443
-  server: 207.148.127.157
-  servername: 33333.bpjp2027.top
-  skip-cert-verify: false
-  sni: 33333.bpjp2027.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: 33333.bpjp2027.top
-    path: /images
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (7)
-  port: 443
-  reality-opts:
-    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
-    short-id: 147ee475565ba91c
-  server: 163.128.98.104
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
+- client-fingerprint: firefox
   name: 29|🇸🇬_新加坡 (8)
+  network: ws
+  port: 443
+  server: 168.138.165.174
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇸🇬_新加坡
   port: 443
   reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  server: 66.90.116.78
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  server: 107.149.188.38
+  servername: www.17173.com
+  skip-cert-verify: false
+  sni: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇸🇬_新加坡 (4)
+  port: 443
+  reality-opts:
+    public-key: esEeATk4ISYOZHzKEzrUrpw1HKGnrhrC1GTx_OL5zCs
+  server: 92.243.74.23
+  servername: gm4.omgcloud.ru
+  skip-cert-verify: false
+  sni: gm4.omgcloud.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9522779f-3a9c-4c19-a9ab-9411b16422ab
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇸🇬_新加坡 (5)
+  port: 16895
+  reality-opts:
+    public-key: WJzpV_gWmHcWPcnCOZcUiVqameKQZKprSonfDFT4gDw
+    short-id: b1a82dc6
+  server: ddixx-1dd1.dankenet.help
+  servername: www.lamer.com.sg
+  skip-cert-verify: false
+  sni: www.lamer.com.sg
+  tls: true
+  type: vless
+  udp: true
+  uuid: 82febe8f-7b35-4890-bf1a-b2ce87b87125
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 29|🇸🇬_新加坡 (9)
+  port: 443
+  reality-opts:
+    public-key: i1RINvRzTeUwhv7zCWd6Id3VoNPy1EwDu23HvoFFaBI
+    short-id: 05fcabc8f30a6969
+  server: 163.128.98.55
   servername: www.apple.com
   skip-cert-verify: false
   sni: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  uuid: 93e7a613-4c5a-432f-82c1-032535311a2a
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇸🇬_新加坡 (9)
+  name: 29|🇸🇬_新加坡 (7)
   password: JU2q16VbzePsdasZEbPXWT
   port: 443
   server: 194.87.41.228
@@ -369,38 +336,3 @@ proxies:
   sni: sg001.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  name: 35|🇬SG_1|3.1MB/s
-  network: ws
-  port: 443
-  server: 157.230.44.151
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: 6t.us.ci
-    max-early-data: 2048
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-- client-fingerprint: chrome
-  encryption: none
-  name: 35|🇬SG_2|4.3MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 2083
-  server: 104.18.45.251
-  servername: duyl-vp.176192.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: be0e2778-cf90-4b0f-8c62-455e7a4498e4
-  ws-opts:
-    headers:
-      Host: duyl-vp.176192.xyz
-      User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; A37fw Build/LMY47V) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /jump
-  xudp: true
