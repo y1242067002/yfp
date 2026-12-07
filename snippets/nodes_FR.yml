@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: '18,21|FR法丨yoyapai.com #1'
+  name: '19,22|FR法丨yoyapai.com #1'
   network: ws
   password: humanity
   port: 443
@@ -14,7 +14,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: '18,21|🇫🇷FR法丨yoyapai.com #1'
+  name: '19,22|🇫🇷FR法丨yoyapai.com #1'
   network: ws
   password: humanity
   port: 443
@@ -28,7 +28,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: '18,21|🇫🇷FR法丨yoyapai.com (2) #1'
+  name: '19,22|🇫🇷FR法丨yoyapai.com (2) #1'
   network: ws
   password: humanity
   port: 443
@@ -42,7 +42,7 @@ proxies:
   ws-opts:
     path: /assignment
 - cipher: aes-256-gcm
-  name: 18,21|🇫🇷FR_3|91KB/s|M003-260806 [017...
+  name: 19,22|🇫🇷FR_3|91KB/s|M003-260806 [017...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
@@ -50,7 +50,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '18,21|🇫🇷FR_1|1.3MB/s|M003-260806 [8c... #1'
+  name: '19,22|🇫🇷FR_1|1.3MB/s|M003-260806 [8c... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.175
@@ -58,7 +58,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 21|🇫🇷FR_1|484KB/s|M003-260806 [20...
+  name: 22|🇫🇷FR_1|484KB/s|M003-260806 [20...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.137.99.183
@@ -68,7 +68,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 21|🇫🇷FR_24|199KB/s|M003-260806 [3...
+  name: 22|🇫🇷FR_24|199KB/s|M003-260806 [3...
   network: ws
   password: vP!XvZBNdw.e*ddSgmH!
   port: 2096
@@ -88,7 +88,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 21|🇫🇷FR_10|373KB/s|M003-260806 [5...
+  name: 22,35|🇱NL_9|2.4MB/s
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 443
@@ -101,12 +101,24 @@ proxies:
   ws-opts:
     early-data-header-name: Sec-WebSocket-Protocol
     headers:
-      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
     max-early-data: 2560
     path: /tr/xgIpW572ghv1vWk0aW9
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 35|🇷FR_2|1.6MB/s
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 8443
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
 - cipher: aes-256-cfb
-  name: 35|[SS] 🇫🇷 _FR_法国
+  name: 36|[SS] 🇫🇷 _FR_法国
   password: asdKkaskJKfnsa
   port: 443
   server: 51.158.54.209
