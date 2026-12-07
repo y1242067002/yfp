@@ -38,22 +38,21 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 22|GB国(mibei77.com 米贝节点分享)
-  port: 20116
+- flow: xtls-rprx-vision
+  name: 22,29|🇬🇧_英国 (26)
+  port: 443
   reality-opts:
-    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
-    short-id: c8ac2d3510a3907b
-  server: 194.147.88.91
-  servername: betmenvpn.store
+    public-key: oL6Lhe9gy1kVs8l62niPjY68Fhn2K5fL-hF3v5FdIEQ
+    short-id: be15ef12ff45
+  server: 178.107.54.36
+  servername: api.guidalence.org
   skip-cert-verify: false
-  sni: betmenvpn.store
+  sni: api.guidalence.org
   tls: true
   type: vless
   udp: true
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-- name: 22|🇧GB_2|1.6MB/s|A004-260618 [87e...
+  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
+- name: 22|🇬🇧GB_5|541KB/s|A004-260618 [87...
   network: tcp
   packet-encoding: xudp
   port: 4443
@@ -72,6 +71,69 @@ proxies:
   sub_tag: M001-260618
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: 22|🇧GB_4|104KB/s|M003-260806 [120...
+  network: ws
+  port: 52014
+  server: 57.129.130.200
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 93c53b59-1523-4621-9528-77b016a28304
+  ws-opts:
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610M Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /@Marisa_kristi
+- client-fingerprint: chrome
+  name: 22|🇧GB_3|335KB/s|M003-260806 [9c6...
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.18.32.47
+  servername: sinavm2.soft10.ir
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  ws-opts:
+    headers:
+      Host: sinavm2.soft10.ir
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+  xudp: true
+- cipher: rc4-md5
+  name: 22|🇬🇧GB_1|185KB/s [a1915d230d8e]
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 146.70.61.37
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 22|🇬🇧GB_2|146KB/s|V002-260618 [e4...
+  network: ws
+  packet-encoding: xudp
+  port: 52014
+  server: 57.129.130.57
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  sub_tag: V002-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47ba5dc6-8961-48a0-8b54-f57ec524627a
+  ws-opts:
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+      User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
+        Chrome/12.0.742.100 Safari/534.30
+    path: /@Marisa_kristi
+  xudp: true
 - name: 29|🇬🇧_英国 (12)
   network: ws
   port: 80
@@ -100,20 +162,6 @@ proxies:
   type: vless
   udp: true
   uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
-- flow: xtls-rprx-vision
-  name: 29|🇬🇧_英国 (26)
-  port: 443
-  reality-opts:
-    public-key: oL6Lhe9gy1kVs8l62niPjY68Fhn2K5fL-hF3v5FdIEQ
-    short-id: be15ef12ff45
-  server: 178.107.54.36
-  servername: api.guidalence.org
-  skip-cert-verify: false
-  sni: api.guidalence.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
 - cipher: chacha20-ietf-poly1305
   name: 29|🇬🇧_英国 (4)
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -137,24 +185,6 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.195
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 29|🇬🇧_英国 (10)
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.165
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 29|🇬🇧_英国 (17)
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.206
   skip-cert-verify: false
   tls: false
   type: ss
@@ -205,15 +235,6 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇬🇧_英国 (23)
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.190
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
   name: 29|🇬🇧_英国 (24)
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
@@ -239,7 +260,7 @@ proxies:
   sni: gb002.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 33|🇬🇧 英国2|@ripaojiedian
+- name: 33,35|🇧GB_2|1.8MB/s
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb011.fjolskylduoryggisverndar.com
@@ -247,6 +268,31 @@ proxies:
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.Qj4JW1rSiOMfJjdlSX5r3uzv4Axf2DsLt5wP1YmSYhI
+  flow: xtls-rprx-vision
+  name: 35|GB_1|1.8MB/s
+  network: xhttp
+  packet-encoding: xudp
+  port: 443
+  server: holand.nexavps.ir
+  servername: holand.nexavps.ir.
+  tls: true
+  type: vless
+  udp: true
+  uuid: d4101f46-df60-4bcf-9e19-112639033fca
+  xhttp-opts:
+    host: holand.nexavps.ir.
+    mode: packet-up
+    path: /xh
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-max-request-times: 600-900
+      max-concurrency: 16-32
+      max-connections: '0'
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇬🇧 英国 V2CROSS.COM

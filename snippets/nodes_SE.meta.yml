@@ -1,4 +1,35 @@
 proxies:
+- name: 22|SE(mibei77.com 米贝节点分享)
+  network: ws
+  port: 443
+  server: 70.34.214.205
+  servername: eeeccc.ttttlefjljl.xyz
+  skip-cert-verify: false
+  sni: eeeccc.ttttlefjljl.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  ws-opts:
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+    path: /images
+- client-fingerprint: chrome
+  name: 22|SE瑞典(mibei77.com 米贝节点分享) (2)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 89.22.233.52
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
 - client-fingerprint: firefox
   name: 29|🇸🇪_瑞典 (8)
   network: ws

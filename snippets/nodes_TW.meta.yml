@@ -36,7 +36,7 @@ proxies:
   uuid: 31a40f42-4ad6-4a32-a760-71102b459584
 - grpc-opts:
     grpc-service-name: vless-grpc-reality
-  name: 19,22|TW台湾(mibei77.com 米贝节点分享) (11)
+  name: 19,22|TW台湾(mibei77.com 米贝节点分享) (2)_2
   network: grpc
   port: 8443
   server: 212.115.55.88
@@ -71,39 +71,9 @@ proxies:
   sni: sky1.tw.fastline0927.com
   type: hysteria2
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22|TW台湾(mibei77.com 米贝节点分享) (6)_2
-  port: 51283
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: false
-  sni: swdist.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22|TW台湾(mibei77.com 米贝节点分享) (5)_2
-  port: 47396
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: false
-  sni: swdist.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: 22|TW台湾(mibei77.com 米贝节点分享) (4)_2
+  name: 22|TW台湾(mibei77.com 米贝节点分享) (3)_2
   port: 47396
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
@@ -133,7 +103,7 @@ proxies:
   uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: 22|TW台湾(mibei77.com 米贝节点分享) (9)_2
+  name: 22|TW台湾(mibei77.com 米贝节点分享) (9)
   port: 19482
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
@@ -161,11 +131,11 @@ proxies:
   type: vless
   udp: true
   uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
-- name: 22|🇹TW_4|77KB/s|M001-260618 [e17f...
+- name: 22,35|🇹TW_3|3.7MB/s
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: twmoon1-cdn-route.couldflare-cdn.com
   sub_tag: M001-260618
   tls: true
@@ -286,10 +256,11 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 33|🇹🇼 台湾|@ripaojiedian
+  name: 33,35|🇹🇼TW_2|2.4MB/s
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
+  servername: px.ads.linkedin.com
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   type: anytls

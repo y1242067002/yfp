@@ -68,7 +68,7 @@ proxies:
   udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19,22|RU俄罗斯(mibei77.com 米贝节点分享) (2)_...
+  name: '19,22|RU俄罗斯(mibei77.com 米贝节点分享) (2) #1'
   port: 443
   reality-opts:
     public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
@@ -83,7 +83,7 @@ proxies:
   uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 19,22|RU俄罗斯(mibei77.com 米贝节点分享) (3)_...
+  name: '19,22|RU俄罗斯(mibei77.com 米贝节点分享) (3) #1'
   port: 443
   reality-opts:
     public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
@@ -142,7 +142,7 @@ proxies:
   uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19,22|DE德国(mibei77.com 米贝节点分享) (11)_...
+  name: '19,22|DE德国(mibei77.com 米贝节点分享) (11) #1'
   port: 443
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
@@ -177,7 +177,7 @@ proxies:
   type: http
   udp: true
 - client-fingerprint: chrome
-  name: 22|RU(mibei77.com 米贝节点分享)_2
+  name: '22|RU(mibei77.com 米贝节点分享) #1'
   network: ws
   port: 443
   server: 38.47.116.125
@@ -191,21 +191,6 @@ proxies:
   ws-opts:
     path: /
 - name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (5) #1'
-  network: ws
-  port: 443
-  server: 91.215.43.114
-  servername: session.stream-stars.org
-  skip-cert-verify: false
-  sni: session.stream-stars.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  ws-opts:
-    headers:
-      Host: session.stream-stars.org
-    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
-- name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (5)_...
   port: 443
   server: 176.114.83.136
   servername: qmhqtjkrnwqriwdqek.fcloudservices.site
@@ -239,6 +224,26 @@ proxies:
   type: vless
   udp: true
   uuid: 88888888-8888-8888-8888-888888888888
+- name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (2)_...
+  port: 443
+  server: 176.114.83.147
+  servername: okaqyrrjjtgvihuows.fcloudservices.site
+  skip-cert-verify: false
+  sni: okaqyrrjjtgvihuows.fcloudservices.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 00000000-0000-0001-0000-000000000000
+- name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (3)_...
+  port: 443
+  server: 176.114.83.145
+  servername: pahocvqbxnqezrxqgy.fcloudservices.site
+  skip-cert-verify: false
+  sni: pahocvqbxnqezrxqgy.fcloudservices.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 00000000-0000-0001-0000-000000000000
 - name: 22|RU_1|812KB/s|R002-260618 [5aee...
   port: 443
   server: 178.219.43.226
@@ -247,6 +252,16 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 22|🇷🇺RU_1|181KB/s|P002-260618 [4f...
+  password: 'null'
+  port: 1446
+  server: 46.29.166.134
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - client-fingerprint: firefox
   name: 29|🇷🇺_俄罗斯 (22)
   network: ws
@@ -466,3 +481,12 @@ proxies:
   type: vless
   udp: true
   uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+- name: 35|🇷RU_1|1.8MB/s
+  password: ''
+  port: 443
+  server: 82.147.71.46
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
