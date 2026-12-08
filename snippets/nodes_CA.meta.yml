@@ -322,22 +322,8 @@ proxies:
   sub_tag: B007-260618
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 29|🇨🇦_加拿大
-  network: ws
-  port: 443
-  server: 184.107.141.234
-  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
-  skip-cert-verify: false
-  sni: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
-  ws-opts:
-    path: /vless
 - client-fingerprint: firefox
-  name: 29|🇨🇦_加拿大 (2)
+  name: 29|🇨🇦_加拿大
   network: ws
   password: f426d3c9-fb43-43c0-868b-898dfa451a74
   port: 2053
@@ -350,47 +336,6 @@ proxies:
   udp: true
   ws-opts:
     path: /
-- client-fingerprint: firefox
-  name: 29|🇨🇦_加拿大 (4)
-  network: ws
-  port: 443
-  server: 104.248.107.186
-  servername: vip.freevpn.cloudns.biz
-  skip-cert-verify: false
-  sni: vip.freevpn.cloudns.biz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  ws-opts:
-    headers:
-      Host: vip.freevpn.cloudns.biz
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-- client-fingerprint: firefox
-  name: 29|🇨🇦_加拿大 (5)
-  network: ws
-  port: 443
-  server: 51.161.11.51
-  servername: vip.freevpn.cloudns.biz
-  skip-cert-verify: false
-  sni: vip.freevpn.cloudns.biz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  ws-opts:
-    headers:
-      Host: vip.freevpn.cloudns.biz
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-- cipher: chacha20-ietf-poly1305
-  name: 29|🇨🇦_加拿大 (3)
-  password: qXOkXQ1RuWoCcruQEaeJ9u
-  port: 443
-  server: 212.193.6.205
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇨🇦 _CA_加拿大

@@ -30,7 +30,7 @@ proxies:
       Host: sg.lovehk.xyz
     path: /Singapore1
 - client-fingerprint: chrome
-  name: 19,29|🇸🇬_新加坡 (6)
+  name: 19,29|🇸🇬_新加坡 (2)
   network: ws
   port: 8443
   server: 161.118.227.139
@@ -347,124 +347,89 @@ proxies:
     max-early-data: 2560
     path: /ISoOMY675XVPxHG4
   xudp: true
-- name: 28|🇸🇬239376 | ⚡️Telegram = t.me/S...
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  port: 443
-  server: 13.212.58.68
-  sni: vpn-sg-001.fastervpn.world
-  tls: false
-  type: hysteria2
-- name: 28|🇸🇬239377 | ⚡️Telegram = t.me/S...
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  port: 443
-  server: 18.143.172.78
-  sni: vpn-sg-001.fastervpn.world
-  tls: false
-  type: hysteria2
-- client-fingerprint: firefox
-  name: 29|🇸🇬_新加坡 (8)
-  network: ws
-  port: 443
-  server: 168.138.165.174
-  servername: vip.freevpn.cloudns.biz
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇸🇬_新加坡 (3)
+  port: 12960
+  reality-opts:
+    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
+    short-id: f1d06fbb
+  server: 119.161.102.60
+  servername: www.microsoft.com
   skip-cert-verify: false
-  sni: vip.freevpn.cloudns.biz
+  sni: www.microsoft.com
   tls: true
   type: vless
   udp: true
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  ws-opts:
-    headers:
-      Host: vip.freevpn.cloudns.biz
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+  uuid: d18884a7-5319-4e12-96d1-aba749b91b35
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡
+  name: 29|🇸🇬_新加坡 (4)
+  port: 12971
+  reality-opts:
+    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
+    short-id: f1d06fbb
+  server: 119.161.102.60
+  servername: www.microsoft.com
+  skip-cert-verify: false
+  sni: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d18884a7-5319-4e12-96d1-aba749b91b35
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇸🇬_新加坡 (6)
+  port: 443
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+  server: 52.77.252.163
+  servername: 13.212.7.57.nip.io
+  skip-cert-verify: false
+  sni: 13.212.7.57.nip.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇸🇬_新加坡 (7)
+  port: 47776
+  reality-opts:
+    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
+    short-id: d819a4be9016
+  server: sg.075661.xyz
+  servername: yahoo.com
+  skip-cert-verify: false
+  sni: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
+- fingerprint: c1fd40941f919b5c7896244097f22d9d958e625cd958b75f34ccfa42181f50b2
+  name: 29|🇸🇬_新加坡 (5)
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 52.77.252.163
+  servername: www.bing.com
+  skip-cert-verify: false
+  sni: www.bing.com
+  type: hysteria2
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 33,34|新加坡|@ripaojiedian
+  network: tcp
   port: 443
   reality-opts:
     public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
     short-id: d775f62d2182fd20
-  server: 107.149.188.38
+  server: 107.149.188.123
   servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
+  skip-cert-verify: true
+  tfo: false
+  tls: false
   type: vless
   udp: true
   uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (4)
-  port: 443
-  reality-opts:
-    public-key: esEeATk4ISYOZHzKEzrUrpw1HKGnrhrC1GTx_OL5zCs
-  server: 92.243.74.23
-  servername: gm4.omgcloud.ru
-  skip-cert-verify: false
-  sni: gm4.omgcloud.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9522779f-3a9c-4c19-a9ab-9411b16422ab
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (5)
-  port: 16895
-  reality-opts:
-    public-key: WJzpV_gWmHcWPcnCOZcUiVqameKQZKprSonfDFT4gDw
-    short-id: b1a82dc6
-  server: ddixx-1dd1.dankenet.help
-  servername: www.lamer.com.sg
-  skip-cert-verify: false
-  sni: www.lamer.com.sg
-  tls: true
-  type: vless
-  udp: true
-  uuid: 82febe8f-7b35-4890-bf1a-b2ce87b87125
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (9)
-  port: 443
-  reality-opts:
-    public-key: i1RINvRzTeUwhv7zCWd6Id3VoNPy1EwDu23HvoFFaBI
-    short-id: 05fcabc8f30a6969
-  server: 163.128.98.55
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 93e7a613-4c5a-432f-82c1-032535311a2a
-- cipher: chacha20-ietf-poly1305
-  name: 29|🇸🇬_新加坡 (7)
-  password: JU2q16VbzePsdasZEbPXWT
-  port: 443
-  server: 194.87.41.228
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 33|🇸🇬 新加坡|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: sg001.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: sg001.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 35|🇬SG_1|2.5MB/s
-  network: tcp
-  port: 51283
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
