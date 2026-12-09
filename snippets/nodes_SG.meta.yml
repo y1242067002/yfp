@@ -30,7 +30,7 @@ proxies:
       Host: sg.lovehk.xyz
     path: /Singapore1
 - client-fingerprint: chrome
-  name: 19,29|🇸🇬_新加坡 (2)
+  name: 19,29|🇸🇬_新加坡 (3)
   network: ws
   port: 8443
   server: 161.118.227.139
@@ -367,9 +367,86 @@ proxies:
         Gecko) Chrome/26.0.1410.64 Safari/537.31
     path: /
   xudp: true
+- name: 29|🇸🇬_新加坡 (2)
+  network: ws
+  port: 443
+  server: 43.160.254.163
+  servername: v1n3.11676767.xyz
+  skip-cert-verify: false
+  sni: v1n3.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+    path: /go.php/products
+- client-fingerprint: chrome
+  name: 29|🇸🇬_新加坡 (4)
+  network: ws
+  port: 443
+  server: 47.84.59.83
+  servername: senflarelink-node-8f0f7s.pages.dev
+  skip-cert-verify: false
+  sni: senflarelink-node-8f0f7s.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-8f0f7s.pages.dev
+    path: /
+- client-fingerprint: safari
+  name: 29|🇸🇬新加坡
+  network: ws
+  port: 443
+  server: chuixuecf.blowingsnowclouds.cc
+  servername: vip-sg1.cyberguard-u1s1.top
+  skip-cert-verify: false
+  sni: vip-sg1.cyberguard-u1s1.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
+  ws-opts:
+    headers:
+      Host: vipsg1.cyberguard-u1s1.top
+    path: /chuixue/sg1
+- client-fingerprint: safari
+  name: 29|🇸🇬新加坡 (2)
+  network: ws
+  port: 443
+  server: chuixuecf.blowingsnowclouds.cc
+  servername: vip-sg2.cyberguard-u1s1.top
+  skip-cert-verify: false
+  sni: vip-sg2.cyberguard-u1s1.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
+  ws-opts:
+    headers:
+      Host: vipsg2.cyberguard-u1s1.top
+    path: /chuixue/sg2
+- client-fingerprint: firefox
+  name: 29|🇸🇬_新加坡
+  port: 21004
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+  server: 103.106.229.177
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  sni: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (3)
+  name: 29|🇸🇬_新加坡 (5)
   port: 12960
   reality-opts:
     public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
@@ -382,61 +459,36 @@ proxies:
   type: vless
   udp: true
   uuid: d18884a7-5319-4e12-96d1-aba749b91b35
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (4)
-  port: 12971
-  reality-opts:
-    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
-    short-id: f1d06fbb
-  server: 119.161.102.60
-  servername: www.microsoft.com
-  skip-cert-verify: false
-  sni: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d18884a7-5319-4e12-96d1-aba749b91b35
-- client-fingerprint: chrome
+- client-fingerprint: safari
   flow: xtls-rprx-vision
   name: 29|🇸🇬_新加坡 (6)
   port: 443
   reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-  server: 52.77.252.163
-  servername: 13.212.7.57.nip.io
+    public-key: 230FTZ3Ru5jE7nCLs4KAhEQiBM_EpBp7O9_NG3u7ERc
+    short-id: d5740dcf
+  server: chuixuevl5.blowingsnowclouds.cc
+  servername: download-porter.hoyoverse.com
   skip-cert-verify: false
-  sni: 13.212.7.57.nip.io
+  sni: download-porter.hoyoverse.com
   tls: true
   type: vless
   udp: true
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- client-fingerprint: chrome
+  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
+- client-fingerprint: ios
   flow: xtls-rprx-vision
   name: 29|🇸🇬_新加坡 (7)
-  port: 47776
+  port: 443
   reality-opts:
-    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
-    short-id: d819a4be9016
-  server: sg.075661.xyz
-  servername: yahoo.com
+    public-key: NuSMwFxLxd9qfns2RiEYN-fJ-UUqbzQbmNSO9RAPzRc
+    short-id: e49dd779
+  server: chuixuevl6.blowingsnowclouds.cc
+  servername: download-porter.hoyoverse.com
   skip-cert-verify: false
-  sni: yahoo.com
+  sni: download-porter.hoyoverse.com
   tls: true
   type: vless
   udp: true
-  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
-- fingerprint: c1fd40941f919b5c7896244097f22d9d958e625cd958b75f34ccfa42181f50b2
-  name: 29|🇸🇬_新加坡 (5)
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 52.77.252.163
-  servername: www.bing.com
-  skip-cert-verify: false
-  sni: www.bing.com
-  type: hysteria2
-  udp: true
+  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 33,34|新加坡|@ripaojiedian
@@ -452,27 +504,4 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 35|🇸SG_1|1.5MB/s
-  network: tcp
-  port: 51283
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
-- name: 35|🇬SG_2|1.5MB/s
-  password: c0a34a
-  port: 62000
-  server: 66.80.2.252
-  skip-cert-verify: true
-  type: socks5
-  udp: true
-  username: usereb7d
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e

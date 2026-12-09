@@ -184,7 +184,7 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 19,35|🇰HK_3|2.8MB/s
+  name: 19,33|🇭🇰 香港3|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: 5641sdds.df6h451rh.xin
@@ -209,59 +209,73 @@ proxies:
     headers:
       Host: eeeccc.ttttlefjljl.xyz
     path: /images
-- client-fingerprint: chrome
-  name: 33|🇭🇰 香港|@ripaojiedian
+- name: 29|🇭🇰_香港
   network: ws
-  port: 1891
-  server: 216.236.51.62
-  servername: senflarelink-node-ze0qm5.pages.dev
-  skip-cert-verify: true
-  tfo: false
+  port: 443
+  server: 45.135.119.123
+  servername: v1n3.11676767.xyz
+  skip-cert-verify: false
+  sni: v1n3.11676767.xyz
   tls: true
   type: vless
   udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   ws-opts:
     headers:
-      Host: senflarelink-node-ze0qm5.pages.dev
-    path: /
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  flow: ''
-  name: 34|香港|@ripaojiedian
-  network: ws
-  port: 1891
-  server: 216.236.51.62
-  servername: senflarelink-node-ze0qm5.pages.dev
+      Host: v1n3.11676767.xyz
+    path: /go.php/products
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 29|🇭🇰_香港 (3)
+  port: 443
+  reality-opts:
+    public-key: Bt8p1w1P5zWruU_Blg11Y0bBiB7mHy6-4GZLZtPeREw
+    short-id: b2248634
+  server: chuixuevl9.blowingsnowclouds.cc
+  servername: cdn-dynmedia-1.microsoft.com
+  skip-cert-verify: false
+  sni: cdn-dynmedia-1.microsoft.com
   tls: true
   type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-ze0qm5.pages.dev
-    path: '%2F'
+  udp: true
+  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: 35|🇰HK_2|1.7MB/s
-  network: tcp
-  port: 47396
+  name: 29|🇭🇰_香港 (4)
+  port: 443
   reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  server: free.fugui.lol
-  servername: swdist.apple.com
+    public-key: 888QlOQEHED3U5VxsxhV_VXnpfADETzFK9UDN6ah_SA
+    short-id: c2024015
+  server: chuixuevl10.blowingsnowclouds.cc
+  servername: cdn-dynmedia-1.microsoft.com
   skip-cert-verify: false
+  sni: cdn-dynmedia-1.microsoft.com
   tls: true
   type: vless
   udp: true
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-- name: 35|🇰HK_4|1.3MB/s
-  password: x
-  port: 7143
-  server: by-us-fmt-5-edge-1.bringyour.com
+  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
+- name: 33,34,35|HK_1|5.1MB/s
+  network: tcp
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  port: 27110
+  server: hkff.fzvip1.com
   skip-cert-verify: true
-  sni: by-us-fmt-5-edge-1.bringyour.com
-  tls: true
-  type: http
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  username: 06H2RK9LSBV6PMHB1L9KDKE4EDU770FTR63V50NR9J1J9AF9TN17NHCP24
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 33,34|香港1|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  server: 191.223.39.121
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 523e6fa2-9900-416b-b158-8dd2f5b13cdc

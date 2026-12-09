@@ -1241,65 +1241,41 @@ proxies:
         like Gecko) Chrome/5.0.342.1 Safari/533.2
     path: /JVfQVSkS4J96MY2Y
   xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 29|🇫🇷_法国 (4)
+- name: 29|🇫🇷_法国 (3)
   network: ws
-  port: 443
-  server: 147.90.14.132
-  servername: app-base-njw3ky.pages.dev
-  skip-cert-verify: false
-  sni: app-base-njw3ky.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  ws-opts:
-    headers:
-      Host: app-base-njw3ky.pages.dev
-    path: /ws?ip=147.90.14.132:443
-- name: 29|🇫🇷_法国 (6)
-  network: ws
-  port: 20275
-  server: 51.68.34.78
+  port: 80
+  server: 152.228.162.19
   skip-cert-verify: false
   tls: false
   type: vless
   udp: true
-  uuid: 1f6c7131-2910-4e5e-9703-e489c4da0031
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
   ws-opts:
-    headers:
-      Host: 51.68.34.78
-    path: /vless-5
-- name: 35,37|FR_speednode_0007
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: fbff9296e4c2
-  name: 35|🇫🇷FR_2|1.8MB/s
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: 5bdc33e6167b1475
-  server: 196.196.149.4
-  servername: ec5a2bg.es2.hopnode.icu
-  tls: true
+    path: /vless/
+- name: 29|🇫🇷_法国 (4)
+  network: ws
+  port: 80
+  server: ov-france1.09vpn.com
+  servername: ov-france1.09vpn.com
+  skip-cert-verify: false
+  sni: ov-france1.09vpn.com
+  tls: false
   type: vless
   udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  xudp: true
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  ws-opts:
+    path: /vless/
 - cipher: aes-256-cfb
   name: 36|[SS] 🇫🇷 _FR_法国
   password: asdKkaskJKfnsa
   port: 443
   server: 51.158.54.209
   type: ss
+  udp: true
+- name: 37|FR_speednode_0007
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
