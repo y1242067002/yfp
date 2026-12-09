@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 19|🇸US國丨yoyapai.com
+  name: 19,22|US國丨yoyapai.com
   network: ws
   password: humanity
   port: 443
@@ -14,7 +14,7 @@ proxies:
   ws-opts:
     path: //assignment
 - client-fingerprint: chrome
-  name: 19|🇺🇸US美丨yoyapai.com
+  name: '19,22|🇺🇸US美丨yoyapai.com #1'
   network: ws
   password: humanity
   port: 443
@@ -28,7 +28,7 @@ proxies:
   ws-opts:
     path: /assignment
 - cipher: chacha20-ietf-poly1305
-  name: 19|🇸 US美國丨yoyapai.com
+  name: '19,22|🇸 US美國丨yoyapai.com #1'
   password: hbGrpfvNrJsUmKmPbR3iY2
   port: 443
   server: tinkered-pennies-puppies.freesocks.work
@@ -36,7 +36,7 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: 19|美國丨yoyapai.com
+- name: '19,22|美國丨yoyapai.com #1'
   network: ws
   password: humanity
   port: 443
@@ -48,7 +48,7 @@ proxies:
   ws-opts:
     path: /assignment
 - cipher: aes-128-gcm
-  name: 19|🇺🇸US美國丨yoyapai.com (6)
+  name: '19,22|🇺🇸US美國丨yoyapai.com (6) #1'
   password: JVrsLLN1tkN8oXZO
   port: 13223
   server: chengbai02.ascwt179.com
@@ -58,7 +58,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇺🇸 US美國
+  name: '19,22|🇺🇸 US美國 #1'
   network: ws
   port: 36803
   server: cindy52.ceoiii.com
@@ -71,7 +71,7 @@ proxies:
     headers:
       Host: ajax.microsoft.com
     path: /hls/cctv5phd.m3u8
-- name: 19|美國丨yoyapai.com (2)
+- name: '19,22|美國丨yoyapai.com (2) #1'
   network: ws
   password: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
   port: 443
@@ -86,15 +86,19 @@ proxies:
     headers:
       Host: blackshadow.dpdns.org
     path: /195.123.218.174-443
-- alterId: 0
+- alpn:
+  - ''
+  alterId: '0'
   cipher: auto
-  name: '19,22|US美国(mibei77.com 米贝节点分享) (10) #1'
+  name: 19,22|❓Other_14|147KB/s|A001-260618 ...
   network: ws
+  packet-encoding: xudp
   port: 443
   server: 204.12.225.226
   servername: avgobeat.org
   skip-cert-verify: false
   sni: avgobeat.org
+  sub_tag: A001-260618
   tls: true
   type: vmess
   udp: true
@@ -103,6 +107,7 @@ proxies:
     headers:
       Host: avgobeat.org
     path: /linkvws
+  xudp: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -135,7 +140,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '19,22|US_9|229KB/s|M003-260806 [0566... #1'
+  name: 19|US_9|229KB/s|M003-260806 [0566...
   network: tcp
   packet-encoding: xudp
   port: 18000
@@ -149,7 +154,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
 - cipher: aes-256-gcm
-  name: '19,22|🇺🇸US_5|215KB/s|M003-260806 [0c... #1'
+  name: 19|🇺🇸US_5|215KB/s|M003-260806 [0c...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.91.100.39
@@ -157,7 +162,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '19,22|🇺🇸US_3|1.1MB/s|M003-260806 [4f... #1'
+  name: 19|🇺🇸US_3|1.1MB/s|M003-260806 [4f...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 162.251.62.31
@@ -165,7 +170,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '19,22|🇸US_1|229KB/s|A004-260618 [60a... #1'
+  name: 19|🇸US_1|229KB/s|A004-260618 [60a...
   password: FoOiGlkAA9yPEGP
   port: 7307
   server: 15.204.246.132
@@ -188,7 +193,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
 - cipher: aes-256-gcm
-  name: '19,22|🇺🇸US_14|176KB/s|M003-260806 [b... #1'
+  name: 19|🇺🇸US_14|176KB/s|M003-260806 [b...
   password: itzvpn@321
   port: 8388
   server: 135.148.42.13
@@ -196,7 +201,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '19,22|🇺🇸US_4|1.2MB/s|M003-260806 [c3... #1'
+  name: 19|🇺🇸US_4|1.2MB/s|M003-260806 [c3...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.22.17.219
@@ -204,23 +209,23 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '19,22|🇸US_11|84KB/s|M003-260806 [c7e... #1'
+  name: 19|🇸US_11|84KB/s|M003-260806 [c7e...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.121.43.18
   sub_tag: M003-260806
   type: ss
   udp: true
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 19,22|🇺🇸US_5|121KB/s|A004-260618 [31...
+  name: 19,22|🇺🇸US_1|158KB/s|M002-260618 [bb...
   network: tcp
   packet-encoding: xudp
   port: 18000
   server: 84.17.41.2
-  servername: jp01.a0a.xyz
+  servername: vmess.lbw666.dpdns.org
   skip-cert-verify: false
-  sub_tag: A004-260618
+  sub_tag: M002-260618
   tls: false
   type: vmess
   udp: true
@@ -229,7 +234,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 19,22|🇺🇸 机场推荐:dafei.de 美国 15_IPV4_3
+  name: 19,22|🇺🇸 机场推荐:dafei.de 美国 15_IPV4_2
   network: ws
   port: 443
   server: 172.67.190.164
@@ -245,7 +250,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 19,22|🇺🇸_US_美国_IPV4 (3)_3
+  name: 19,22|🇺🇸_US_美国_IPV4 (3)_2
   network: ws
   port: 443
   server: 104.18.42.163
@@ -261,7 +266,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 19,22|🇺🇸 机场推荐:dafei.de 美国 89_IPV4_3
+  name: 19,22|🇺🇸 机场推荐:dafei.de 美国 89_IPV4_2
   network: ws
   port: 443
   server: 188.114.99.137
@@ -381,7 +386,7 @@ proxies:
     path: /images
 - alterId: '0'
   cipher: auto
-  name: 22|🇺🇸US_5|136KB/s|K001-260618 [1e...
+  name: 22|🇸US_5|136KB/s|K001-260618 [1e4...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -403,7 +408,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇸US_3|213KB/s|M003-260806 [473...
+  name: 22|🇺🇸US_3|213KB/s|M003-260806 [47...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.91.107.19
@@ -495,6 +500,44 @@ proxies:
   password: itzvpn@321
   port: 8388
   server: 200.102.179.179
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇸US_10|267KB/s|A004-260618 [96...
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 38.22.17.197
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 22|🇸US_3|214KB/s|S004-260618 [aa3...
+  network: tcp
+  packet-encoding: xudp
+  port: 18000
+  server: 67.220.85.46
+  servername: community.fastly.steamstatic.com
+  skip-cert-verify: false
+  sub_tag: S004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- cipher: aes-256-gcm
+  name: 22|🇺🇸US_2|241KB/s|M003-260806 [c3...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.36.123
   sub_tag: M003-260806
   type: ss
   udp: true
@@ -722,6 +765,27 @@ proxies:
   tls: false
   type: ss
   udp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /x
+  name: 35|🇸US_4|2.5MB/s
+  network: http
+  packet-encoding: xudp
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇺🇸 _US_美国_1

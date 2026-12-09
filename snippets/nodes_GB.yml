@@ -1,6 +1,6 @@
 proxies:
 - cipher: aes-256-gcm
-  name: '19,22|🇧GB_1|383KB/s|M003-260806 [a5d... #1'
+  name: 19|🇧GB_1|383KB/s|M003-260806 [a5d...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.114.120.221
@@ -12,6 +12,32 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 146.70.61.37
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 22|🇬🇧GB_5|317KB/s|M003-260806 [49...
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 22|🇬🇧GB_1|246KB/s|A004-260618 [65...
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 98.98.207.163
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 22,29|🇦🇪_阿拉伯联合酋长国
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+  port: 443
+  server: 89.125.151.127
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: false
   type: ss
   udp: true
 - alterId: 0

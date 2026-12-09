@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|🇪EE爱沙尼亚丨yoyapai.com (2)
+  name: '19,22|🇪EE爱沙尼亚丨yoyapai.com (2) #1'
   port: 443
   reality-opts:
     public-key: uqLRHVERHP974FJk39ltiV8pkcGAWYKJfOJ1nMALahU
@@ -18,7 +18,7 @@ proxies:
   - http/1.1
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19|🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.c...
+  name: '19,22|🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.c... #1'
   port: 443
   server: 138.124.100.128
   servername: ee4.fast-connect-service.site
@@ -28,7 +28,7 @@ proxies:
   type: vless
   udp: true
   uuid: 88888888-8888-8888-8888-888888888888
-- name: '19,22|EE_1|105KB/s|K001-260618 [968f... #1'
+- name: 19|EE_1|105KB/s|K001-260618 [968f...
   password: None
   port: 9443
   server: 95.153.31.66
@@ -102,3 +102,19 @@ proxies:
   type: vless
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- client-fingerprint: chrome
+  encryption: none
+  name: 35|EE_1|2.5MB/s
+  network: raw
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  server: ee-tcp.h1.vpnprime.ru
+  servername: 4d4f0et.ee5.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  xudp: true

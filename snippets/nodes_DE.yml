@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 19|🇩🇪DE德国 (2)
+  name: '19,22|🇩🇪DE德国 (2) #1'
   port: 52080
   server: 23.165.200.150
   skip-cert-verify: false
@@ -25,7 +25,7 @@ proxies:
     path: /WangCai-8
 - alterId: '0'
   cipher: auto
-  name: '19,22|DE_12|706KB/s|S004-260618 [2fa... #1'
+  name: 19|DE_12|706KB/s|S004-260618 [2fa...
   network: tcp
   packet-encoding: xudp
   port: 5382
@@ -38,7 +38,7 @@ proxies:
   uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b
   xudp: true
 - client-fingerprint: chrome
-  name: '19,22|🇪DE_6|207KB/s|F003-260618 [57e... #1'
+  name: 19|🇪DE_6|207KB/s|F003-260618 [57e...
   network: ws
   password: zhs000666
   port: 443
@@ -54,7 +54,7 @@ proxies:
         like Gecko) Chrome/60.0.3112.90 Safari/537.36
     path: /
 - cipher: aes-256-gcm
-  name: '19,22|🇪DE_4|431KB/s|A004-260618 [beb... #1'
+  name: 19|🇪DE_4|431KB/s|A004-260618 [beb...
   password: Y6R9pAtvxxzmGC
   port: 5000
   server: 213.202.208.199
@@ -174,7 +174,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 22|🇪DE_1|91KB/s|B007-260618 [1134...
+  name: 22|DE_1|91KB/s|B007-260618 [1134b...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -188,7 +188,7 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 22|🇩🇪DE_2|309KB/s|K001-260618 [27...
+  name: 22|🇪DE_2|309KB/s|K001-260618 [27d...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -306,3 +306,14 @@ proxies:
   tls: false
   type: ss
   udp: true
+- country: 🇬SG
+  name: 35|🇪DE_4|1.2MB/s
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: sclass-c2.catcat321.com
+  type: trojan
+  udp: true
+  x-toolall-mihomo: true
