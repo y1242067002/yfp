@@ -186,11 +186,13 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - cipher: chacha20-ietf-poly1305
-  name: 22|🇬🇧GB_5|317KB/s|M003-260806 [49...
+  name: 22,29|🇬🇧_英国 (4)
   password: n87cM0Lv7Y3T
   port: 443
   server: 66.163.117.245
+  skip-cert-verify: false
   sub_tag: M003-260806
+  tls: false
   type: ss
   udp: true
 - cipher: rc4-md5
@@ -202,13 +204,11 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 22,29|🇦🇪_阿拉伯联合酋长国
+  name: 22|🇧GB_6|147KB/s|A001-260618 [66d...
   password: 2RXtncRmxOCPnNJvr9E2Ko
   port: 443
   server: 89.125.151.127
-  skip-cert-verify: false
   sub_tag: A001-260618
-  tls: false
   type: ss
   udp: true
 - client-fingerprint: chrome
@@ -233,7 +233,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇬🇧_英国 (4)
+  name: 29|🇬🇧_英国
   network: ws
   port: 443
   server: uk01a.anyco.vip
@@ -248,102 +248,70 @@ proxies:
     headers:
       Host: www.bing.com
     path: /ccLS/fsldse_192.m3u8
-- client-fingerprint: firefox
-  name: 29|🇬🇧_英国 (24)
+- alterId: 0
+  cipher: auto
+  name: 29|🇬🇧_英国 (2)
+  network: ws
   port: 443
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  server: 8d3887t.nl25.h1clayd.shop
-  servername: 8d3887t.nl25.h1clayd.shop
+  server: 172.237.110.54
+  servername: www.bing.com
   skip-cert-verify: false
-  sni: 8d3887t.nl25.h1clayd.shop
+  sni: www.bing.com
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-- client-fingerprint: edge
-  name: 29|🇬🇧_英国 (21)
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /ccLS/fsldse_192.m3u8
+- cipher: aes-128-gcm
+  name: 29|🇬🇧_英国 (3)
+  password: shadowsocks
   port: 443
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  server: 71b840t.de7.h1clayd.click
-  servername: 71b840t.de7.h1clayd.click
+  server: 141.98.101.182
   skip-cert-verify: false
-  sni: 71b840t.de7.h1clayd.click
-  tls: true
-  type: vless
+  tls: false
+  type: ss
   udp: true
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-- client-fingerprint: firefox
-  name: 29|🇬🇧_英国 (18)
+- cipher: aes-128-gcm
+  name: 29|🇬🇧_英国 (5)
+  password: shadowsocks
   port: 443
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-  server: c3c488t.de27.hopnode.icu
-  servername: c3c488t.de27.hopnode.icu
-  skip-cert-verify: false
-  sni: c3c488t.de27.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: firefox
-  name: 29|🇬🇧_英国 (26)
-  port: 443
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: 1463e3da6fb051f8
-  server: 95e489t.pl17.hopnode.icu
-  servername: 95e489t.pl17.hopnode.icu
-  skip-cert-verify: false
-  sni: 95e489t.pl17.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: firefox
-  name: 29|🇬🇧_英国 (27)
-  port: 443
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  server: bdc5a0t.lt1.h1clayd.click
-  servername: bdc5a0t.lt1.h1clayd.click
-  skip-cert-verify: false
-  sni: bdc5a0t.lt1.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 29|🇬🇧_英国 (28)
-  port: 443
-  reality-opts:
-    public-key: 8kEyxV5uB0TQzUbTw2olPNb0tLmAcLlwoRilMdnsGDA
-    short-id: c4cd3ee1
-  server: chuixuevl20.blowingsnowclouds.cc
-  servername: cdn-dynmedia-1.microsoft.com
-  skip-cert-verify: false
-  sni: cdn-dynmedia-1.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
-- cipher: chacha20-ietf-poly1305
-  name: 29|🇬🇧_英国
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: leviko-nl2957.shopingggg.ir
+  server: 141.98.101.179
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇬🇧_英国 (3)
+  name: 29|🇬🇧_英国 (6)
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.216
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇬🇧_英国 (7)
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.220
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇬🇧_英国 (8)
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.198
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇬🇧_英国 (9)
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.201
@@ -352,41 +320,30 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇬🇧_英国 (5)
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  name: 29|🇬🇧_英国 (10)
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
-  server: 82.38.31.202
+  server: 82.38.31.48
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇬🇧_英国 (8)
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  name: 29|🇬🇧_英国 (11)
+  password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.61
+  server: 82.38.31.218
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
-- name: 35|🇬GB_1|2.2MB/s|R002-260618
-  port: 9443
-  server: 84.17.50.214
+- name: 35,37|GB_speednode_0008
+  port: 443
+  server: 212.102.63.31
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- name: 35|🇬🇧GB_2|1.2MB/s
-  password: x
-  port: 7149
-  server: by-us-fmt-5-edge-7.bringyour.com
-  sni: by-us-fmt-5-edge-7.bringyour.com
-  tls: true
-  type: http
-  udp: true
-  username: 06H2VJUU1I4I0PPGGQSJHQD80TTRVJ4OREUVIFQBT64F4RERTBL1A805C8
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇬🇧 英国 V2CROSS.COM
@@ -420,11 +377,4 @@ proxies:
   skip-cert-verify: true
   sni: fra32.chasem2026sud.com
   type: trojan
-  udp: true
-- name: 37|GB_speednode_0008
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
   udp: true

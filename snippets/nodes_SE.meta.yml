@@ -51,50 +51,53 @@ proxies:
     path: /flow=
   xudp: true
 - client-fingerprint: firefox
-  name: 29|🇸🇪_瑞典 (5)
-  network: ws
-  port: 443
-  server: 51.20.160.11
-  servername: uk1.connectsuite.org
-  skip-cert-verify: false
-  sni: uk1.connectsuite.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      Host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇸🇪_瑞典 (4)
+  grpc-opts:
+    grpc-service-name: sync.v1.RelayService
+  name: 29|🇸🇪_瑞典
+  network: grpc
   port: 443
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  server: 94.185.83.38
-  servername: brointelengence.com
+    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
+    short-id: 1ffa7edc68cbee82
+  server: 88.216.130.35
+  servername: store.shiftsforge.com
   skip-cert-verify: false
-  sni: brointelengence.com
+  sni: store.shiftsforge.com
   tls: true
   type: vless
   udp: true
-  uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
+  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: api.v1.StreamService
+  name: 29|🇸🇪_瑞典 (2)
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
+    short-id: d1a124bd123d6fd6
+  server: 88.216.130.52
+  servername: cloud.on3ok.com
+  skip-cert-verify: false
+  sni: cloud.on3ok.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: 35|SE_1|1.1MB/s
+  name: 35|🇪SE_1|1.3MB/s
   network: tcp
   packet-encoding: xudp
   port: 443
   reality-opts:
-    public-key: Q13D5Wu8z-5uryBHm5p2O2GgxqP8w5vfRYFNGHiIE2M
-    short-id: edb9c544a2540c02
-  server: 196.196.148.216
-  servername: bc72c3t.se4.safetunn.shop
+    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+    short-id: ''
+  server: 136.148.219.215
+  servername: samtalsrum.mooo.com
   tls: true
   type: vless
   udp: true
-  uuid: 6b6348fa-990e-4911-ae5d-69e8341ab831
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
   xudp: true

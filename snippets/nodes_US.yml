@@ -88,9 +88,9 @@ proxies:
     path: /195.123.218.174-443
 - alpn:
   - ''
-  alterId: '0'
+  alterId: 0
   cipher: auto
-  name: 19,22|❓Other_14|147KB/s|A001-260618 ...
+  name: 19,22,29|🇺🇸_美国 (4)
   network: ws
   packet-encoding: xudp
   port: 443
@@ -279,7 +279,8 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- name: 22,29|🇺🇸_美国 (33)
+- client-fingerprint: chrome
+  name: 22,29|🇺🇸_美国 (38)
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -543,24 +544,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇺🇸_美国 (4)
-  network: ws
-  port: 8443
-  server: 141.193.213.21
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  sni: matrix.phonicsindia.mobi
-  tls: true
-  type: vmess
-  udp: true
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  ws-opts:
-    headers:
-      Host: matrix.phonicsindia.mobi
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 29|🇺🇸_美国 (5)
+  name: 29|🇺🇸_美国 (12)
   network: ws
   port: 443
   server: 169.197.141.159
@@ -577,10 +561,10 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: 29|🇺🇸_美国 (6)
+  name: 29|🇺🇸_美国 (14)
   network: ws
   port: 443
-  server: avgobeat.org
+  server: 204.28.128.85
   servername: avgobeat.org
   skip-cert-verify: false
   sni: avgobeat.org
@@ -592,144 +576,88 @@ proxies:
     headers:
       Host: avgobeat.org
     path: /linkvws
-- name: 29|🇺🇸_美国 (15)
-  network: ws
-  password: 8ac125bd-8201-4426-b1da-2628e8a3519c
-  port: 2096
-  server: bestcdn2.868863.xyz
-  servername: 17967327963131.206356.xyz
-  skip-cert-verify: false
-  sni: 17967327963131.206356.xyz
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17967327968765.206356.xyz
-    path: /dmusicmuaawe
-- name: 29|🇺🇸_美国 (16)
-  network: ws
-  password: 8ac125bd-8201-4426-b1da-2628e8a3519c
-  port: 2096
-  server: bestcdn2.868863.xyz
-  servername: 17967327963222.168381.xyz
-  skip-cert-verify: false
-  sni: 17967327963222.168381.xyz
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17967327966155.168381.xyz
-    path: /tianboephth
-- name: 29|🇺🇸_美国 (17)
-  network: ws
-  password: 8ac125bd-8201-4426-b1da-2628e8a3519c
-  port: 2096
-  server: bestcdn2.868863.xyz
-  servername: 17967327968006.206355.xyz
-  skip-cert-verify: false
-  sni: 17967327968006.206355.xyz
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17967327965116.206355.xyz
-    path: /videomuaawe
-- name: 29|🇺🇸_美国 (18)
-  network: ws
-  password: 8ac125bd-8201-4426-b1da-2628e8a3519c
-  port: 2096
-  server: bestcdn2.868863.xyz
-  servername: 17967119091131.206355.xyz
-  skip-cert-verify: false
-  sni: 17967119091131.206355.xyz
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17967119092769.206355.xyz
-    path: /videomuaawe
-- name: 29|🇺🇸_美国 (19)
-  network: ws
-  password: 8ac125bd-8201-4426-b1da-2628e8a3519c
-  port: 2087
-  server: bestcdn2.868863.xyz
-  servername: 17967327961213.206353.xyz
-  skip-cert-verify: false
-  sni: 17967327961213.206353.xyz
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17967327966734.206353.xyz
-    path: /agrbniuh
-- name: 29|🇺🇸_美国 (20)
-  network: ws
-  password: 8ac125bd-8201-4426-b1da-2628e8a3519c
-  port: 2096
-  server: bestcdn2.868863.xyz
-  servername: 17967206698515.168381.xyz
-  skip-cert-verify: false
-  sni: 17967206698515.168381.xyz
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17967206691275.168381.xyz
-    path: /tianboephth
-- name: 29|🇺🇸_美国 (21)
-  network: ws
-  password: 8ac125bd-8201-4426-b1da-2628e8a3519c
-  port: 2096
-  server: bestcdn2.868863.xyz
-  servername: 17967206698906.206355.xyz
-  skip-cert-verify: false
-  sni: 17967206698906.206355.xyz
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17967206696161.206355.xyz
-    path: /videomuaawe
-- name: 29|🇺🇸_美国 (22)
-  network: ws
-  password: 8ac125bd-8201-4426-b1da-2628e8a3519c
-  port: 2096
-  server: bestcdn2.868863.xyz
-  servername: 17967206693137.206356.xyz
-  skip-cert-verify: false
-  sni: 17967206693137.206356.xyz
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17967206699546.206356.xyz
-    path: /dmusicmuaawe
-- name: 29|🇺🇸_美国 (23)
-  network: ws
-  password: 8ac125bd-8201-4426-b1da-2628e8a3519c
-  port: 2096
-  server: bestcdn2.868863.xyz
-  servername: 17967094159187.206356.xyz
-  skip-cert-verify: false
-  sni: 17967094159187.206356.xyz
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17967094153912.206356.xyz
-    path: /dmusicmuaawe
 - alterId: 0
   cipher: auto
-  name: 29|🇺🇸_美国 (12)
+  name: 29|🇺🇸_美国 (15)
+  network: ws
+  port: 443
+  server: 192.9.250.241
+  servername: avgobeat.org
+  skip-cert-verify: false
+  sni: avgobeat.org
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: 29|🇺🇸_美国 (21)
+  network: ws
+  port: 443
+  server: 172.66.0.1
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  sni: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+- name: 29|🇺🇸_美国 (25)
+  network: ws
+  password: 45bf5bea-b6a8-4b5f-951e-bff1e4e5a7ea
+  port: 2087
+  server: bestcdn2.868863.xyz
+  servername: 17968723081299.206353.xyz
+  skip-cert-verify: false
+  sni: 17968723081299.206353.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17968723089979.206353.xyz
+    path: /agrbniuh
+- name: 29|🇺🇸_美国 (26)
+  network: ws
+  password: 45bf5bea-b6a8-4b5f-951e-bff1e4e5a7ea
+  port: 2096
+  server: bestcdn2.868863.xyz
+  servername: 17968723089836.206356.xyz
+  skip-cert-verify: false
+  sni: 17968723089836.206356.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17968723083589.206356.xyz
+    path: /dmusicmuaawe
+- name: 29|🇺🇸_美国 (30)
+  network: ws
+  password: 45bf5bea-b6a8-4b5f-951e-bff1e4e5a7ea
+  port: 2096
+  server: bestcdn2.868863.xyz
+  servername: 17968723084776.206355.xyz
+  skip-cert-verify: false
+  sni: 17968723084776.206355.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17968723085723.206355.xyz
+    path: /videomuaawe
+- alterId: 0
+  cipher: auto
+  name: 29|🇺🇸_美国 (20)
   port: 23567
   server: 172.245.106.236
   skip-cert-verify: false
@@ -737,27 +665,8 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alterId: 0
-  cipher: auto
-  name: 29|🇺🇸_美国 (13)
-  port: 1270
-  server: 38.22.17.197
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: chacha20-ietf-poly1305
-  name: 29|🇺🇸_美国 (8)
-  password: DGjtV63aPW3E
-  port: 443
-  server: 67.220.73.247
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 29|🇺🇸_美国 (11)
+  name: 29|🇺🇸_美国 (18)
   password: 6yzcGxLalx0T
   port: 443
   server: 108.181.88.2
@@ -765,27 +674,15 @@ proxies:
   tls: false
   type: ss
   udp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    path:
-    - /x
-  name: 35|🇸US_4|2.5MB/s
-  network: http
-  packet-encoding: xudp
-  port: 23567
-  server: 172.245.106.236
+- cipher: chacha20-ietf-poly1305
+  name: 29|🇺🇸_美国 (22)
+  password: TyWIy6paiFUX
+  port: 443
+  server: 38.99.82.34
   skip-cert-verify: false
   tls: false
-  type: vmess
+  type: ss
   udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  xudp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇺🇸 _US_美国_1

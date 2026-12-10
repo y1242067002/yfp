@@ -74,14 +74,40 @@ proxies:
     path: /images
 - alterId: 0
   cipher: auto
-  name: 29|🇯🇵_日本
+  name: 29|🇯🇵_日本 (3)
+  network: ws
+  port: 80
+  server: 172.111.146.64
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  ws-opts:
+    path: /vmess/
+- alterId: 0
+  cipher: auto
+  name: 29|🇯🇵_日本 (4)
   network: ws
   port: 80
   server: 168.138.43.75
+  servername: 168.138.43.75
   skip-cert-verify: false
+  sni: 168.138.43.75
   tls: false
   type: vmess
   udp: true
   uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
   ws-opts:
+    headers:
+      Host: 168.138.43.75
     path: /cctv13.m3u8
+- cipher: aes-256-gcm
+  name: 29,33|🇯🇵 日本2|@ripaojiedian
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.8.135
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true

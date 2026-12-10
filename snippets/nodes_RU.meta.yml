@@ -206,75 +206,101 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯
+- client-fingerprint: firefox
+  name: 29|🇷🇺_俄罗斯 (4)
+  network: ws
   port: 443
-  reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  server: 9a7c6ct.msk5.hopnode.icu
-  servername: 9a7c6ct.msk5.hopnode.icu
+  server: 170.168.5.35
+  servername: ru1g.offzaim.online
   skip-cert-verify: false
-  sni: 9a7c6ct.msk5.hopnode.icu
+  sni: ru1g.offzaim.online
   tls: true
   type: vless
   udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- client-fingerprint: firefox
+  uuid: 1f43201f-a694-0017-bf02-7403987c198b
+  ws-opts:
+    path: /cd
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 29|🇷🇺_俄罗斯 (3)
   port: 443
   reality-opts:
-    public-key: bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0
-    short-id: '02'
-  server: 155.212.190.83
-  servername: amd.com
+    public-key: SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc
+    short-id: 5b555442d5975d6b
+  server: ru1.japancase.site
+  servername: ru1.japancase.site
   skip-cert-verify: false
-  sni: amd.com
+  sni: ru1.japancase.site
   tls: true
   type: vless
   udp: true
-  uuid: 88888888-8888-8888-8888-888888888888
-- flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯 (4)
+  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
+- client-fingerprint: chrome
+  name: 29|🇷🇺_俄罗斯 (8)
   port: 443
   reality-opts:
-    public-key: bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0
-    short-id: '02'
-  server: 155.212.190.83
-  servername: amd.com
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+    short-id: 4a6efd81
+  server: 46.8.220.11
+  servername: tvsportslive.fr
   skip-cert-verify: false
-  sni: amd.com
+  sni: tvsportslive.fr
   tls: true
   type: vless
   udp: true
-  uuid: 9d5eed7b-48f6-5c06-a080-f41e378dffa8
-- client-fingerprint: firefox
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+- client-fingerprint: chrome
+  name: 29|🇷🇺_俄罗斯 (12)
+  port: 443
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+  server: 45.92.143.22
+  servername: 95e489t.pl17.hopnode.icu
+  skip-cert-verify: false
+  sni: 95e489t.pl17.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯 (5)
+  name: 29|🇷🇺_俄罗斯 (11)
   port: 443
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
-  servername: crops-video.download
+    public-key: VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA
+    short-id: caee11cf164c6e6a
+  server: 83.141.70.102
+  servername: ru1.cloudgran.net
   skip-cert-verify: false
-  sni: crops-video.download
+  sni: ru1.cloudgran.net
   tls: true
   type: vless
   udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-- client-fingerprint: firefox
+  uuid: d061d0e9-1349-499b-99fa-6ff91d23097d
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯 (6)
-  port: 443
+  grpc-opts: {}
+  name: 29|🇷🇺_俄罗斯
+  network: grpc
+  port: 2090
   reality-opts:
-    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
-  server: 82.202.180.133
-  servername: smart-api02.burevestnik.io
+    public-key: khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ
+    short-id: 60cfa5be
+  server: 185.151.241.227
+  servername: studio.lindenmark-studio.de
   skip-cert-verify: false
-  sni: smart-api02.burevestnik.io
+  sni: studio.lindenmark-studio.de
   tls: true
   type: vless
   udp: true
-  uuid: ada7e824-5efe-46f9-bbe9-0568f7798800
+  uuid: ea3c32ff-8f23-4cde-b6ff-beed320fba82
+- auth: 41edb44c8e
+  name: 35|RU_1|3.2MB/s
+  password: 41edb44c8e
+  port: 11592
+  server: 103.88.243.142
+  skip-cert-verify: true
+  sni: srv-17e124.21freedom.net
+  type: hysteria2
+  udp: true

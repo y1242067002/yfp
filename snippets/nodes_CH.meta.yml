@@ -84,7 +84,40 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 29|🇨🇭_瑞士
+- client-fingerprint: chrome
+  name: 29|🇨🇭_瑞士
+  network: ws
+  port: 443
+  server: 199.68.196.28
+  servername: tvvtvtv.pages.dev
+  skip-cert-verify: false
+  sni: tvvtvtv.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: tvvtvtv.pages.dev
+    path: /
+- client-fingerprint: firefox
+  name: 29|🇨🇭_瑞士 (2)
+  network: ws
+  port: 8443
+  server: 83.228.193.229
+  servername: senflarelink-node-4ov84o.pages.dev
+  skip-cert-verify: false
+  sni: senflarelink-node-4ov84o.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+    path: /flow=
+- client-fingerprint: chrome
+  name: 29|🇨🇭_瑞士 (4)
   network: ws
   port: 443
   server: 194.147.173.117
@@ -99,32 +132,29 @@ proxies:
     headers:
       Host: uk1.connectsuite.org
     path: /cdn-cgi/ws
-- client-fingerprint: chrome
-  encryption: none
-  name: 35|🇭CH_3|1.7MB/s
-  network: xhttp
-  packet-encoding: xudp
+- client-fingerprint: firefox
+  name: 35|CH_1|1.3MB/s
+  network: tcp
   port: 443
   reality-opts:
-    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
-    short-id: c898929c408fec52
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
   server: 153.56.229.45
-  servername: e3b2d8x.ch1.h1clayd.click
+  servername: db66aft.ch1.h1clayd.click
   tls: true
   type: vless
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  xhttp-opts:
-    path: /958588e311e6
-  xudp: true
-- name: 35|🇨CH_2|3.9MB/s|R002-260618
+- name: 35|🇭CH_2|2.3MB/s|K001-260618
+  password: ''
   port: 9443
-  server: 37.120.213.210
+  server: 149.88.27.33
   skip-cert-verify: true
-  sub_tag: R002-260618
+  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
+  username: ''
   x-toolall-mihomo: true
 - cipher: aes-256-cfb
   name: 36|[SS] 🇨🇭 _CH_瑞士

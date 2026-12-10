@@ -203,16 +203,15 @@ proxies:
   xudp: true
 - alpn:
   - ''
-  alterId: 0
+  alterId: '0'
   cipher: auto
-  name: 22,29|🇩🇪_德国 (10)
+  name: 22|🇪DE_9|513KB/s|B007-260618 [23c...
   network: ws
   packet-encoding: xudp
   port: 8080
   server: vlesse.fsonwon.tech
   servername: vlesse.fsonwon.tech
   skip-cert-verify: false
-  sni: vlesse.fsonwon.tech
   sub_tag: B007-260618
   tls: false
   type: vmess
@@ -225,16 +224,15 @@ proxies:
   xudp: true
 - alpn:
   - ''
-  alterId: 0
+  alterId: '0'
   cipher: auto
-  name: 22,29|🇩🇪_德国 (5)
+  name: 22|🇩🇪DE_12|855KB/s|B007-260618 [7...
   network: ws
   packet-encoding: xudp
   port: 443
   server: vlesse.fsonwon.tech
   servername: vlesse.fsonwon.tech
   skip-cert-verify: false
-  sni: vlesse.fsonwon.tech
   sub_tag: B007-260618
   tls: true
   type: vmess
@@ -247,16 +245,14 @@ proxies:
   xudp: true
 - alpn:
   - ''
-  alterId: 0
+  alterId: '0'
   cipher: auto
-  name: 22,29|🇩🇪_德国 (3)
+  name: 22|🇩🇪DE_7|198KB/s|S004-260618 [76...
   network: ws
   packet-encoding: xudp
   port: 8080
   server: 172.104.240.130
-  servername: vlesse.fsonwon.tech
   skip-cert-verify: false
-  sni: vlesse.fsonwon.tech
   sub_tag: S004-260618
   tls: false
   type: vmess
@@ -269,24 +265,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇩🇪_德国 (30)
-  network: ws
-  port: 443
-  server: 172.104.240.130
-  servername: vlesse.fsonwon.tech
-  skip-cert-verify: false
-  sni: vlesse.fsonwon.tech
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  ws-opts:
-    headers:
-      Host: vlesse.fsonwon.tech
-    path: /vmess
-- alterId: 0
-  cipher: auto
-  name: 29|🇩🇪_德国 (9)
+  name: 29|🇩🇪_德国 (43)
   network: ws
   port: 80
   server: 91.107.169.224
@@ -297,23 +276,3 @@ proxies:
   uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
   ws-opts:
     v2ray-http-upgrade: true
-- cipher: chacha20-ietf-poly1305
-  name: 29|🇩🇪_德国 (46)
-  password: SWBJ2eOCrLJkAAA
-  port: 443
-  server: 136.176.66.193
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- country: 🇬SG
-  name: 35|🇪DE_4|1.2MB/s
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: sclass-c2.catcat321.com
-  type: trojan
-  udp: true
-  x-toolall-mihomo: true

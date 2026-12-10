@@ -114,7 +114,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-  name: 19,22,29|🇩🇪_德国 (65)
+  name: 19,22,29|🇩🇪_德国 (62)
   network: grpc
   port: 443
   reality-opts:
@@ -429,7 +429,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: 9de69a52a650
-  name: 22,29|🇩🇪_德国 (55)
+  name: '22|DE德国(mibei77.com 米贝节点分享) (10) #1'
   network: grpc
   port: 443
   reality-opts:
@@ -506,16 +506,15 @@ proxies:
   xudp: true
 - alpn:
   - ''
-  alterId: 0
+  alterId: '0'
   cipher: auto
-  name: 22,29|🇩🇪_德国 (10)
+  name: 22|🇪DE_9|513KB/s|B007-260618 [23c...
   network: ws
   packet-encoding: xudp
   port: 8080
   server: vlesse.fsonwon.tech
   servername: vlesse.fsonwon.tech
   skip-cert-verify: false
-  sni: vlesse.fsonwon.tech
   sub_tag: B007-260618
   tls: false
   type: vmess
@@ -547,16 +546,15 @@ proxies:
   udp: true
 - alpn:
   - ''
-  alterId: 0
+  alterId: '0'
   cipher: auto
-  name: 22,29|🇩🇪_德国 (5)
+  name: 22|🇩🇪DE_12|855KB/s|B007-260618 [7...
   network: ws
   packet-encoding: xudp
   port: 443
   server: vlesse.fsonwon.tech
   servername: vlesse.fsonwon.tech
   skip-cert-verify: false
-  sni: vlesse.fsonwon.tech
   sub_tag: B007-260618
   tls: true
   type: vmess
@@ -569,16 +567,14 @@ proxies:
   xudp: true
 - alpn:
   - ''
-  alterId: 0
+  alterId: '0'
   cipher: auto
-  name: 22,29|🇩🇪_德国 (3)
+  name: 22|🇩🇪DE_7|198KB/s|S004-260618 [76...
   network: ws
   packet-encoding: xudp
   port: 8080
   server: 172.104.240.130
-  servername: vlesse.fsonwon.tech
   skip-cert-verify: false
-  sni: vlesse.fsonwon.tech
   sub_tag: S004-260618
   tls: false
   type: vmess
@@ -642,136 +638,189 @@ proxies:
   type: http
   udp: true
   username: testuser1
-- name: '28|Channel : @Daily_Configs'
-  obfs: salamander
-  obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
-  password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
-  port: 8444
-  server: 82.27.2.201
-  sni: n-eu-oidh.amberfieldtech.com
-  tls: false
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 29|🇩🇪_德国 (30)
+- client-fingerprint: chrome
+  name: 29|🇩🇪_德国 (5)
   network: ws
   port: 443
-  server: 172.104.240.130
-  servername: vlesse.fsonwon.tech
+  server: 176.124.221.157
+  servername: tvvtvtv.pages.dev
   skip-cert-verify: false
-  sni: vlesse.fsonwon.tech
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  ws-opts:
-    headers:
-      Host: vlesse.fsonwon.tech
-    path: /vmess
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 29|🇩🇪_德国 (72)
-  network: ws
-  port: 443
-  server: 31.76.29.167
-  servername: lvi-sub.xyz
-  skip-cert-verify: false
-  sni: lvi-sub.xyz
+  sni: tvvtvtv.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 90a7ce1b-39bc-4297-b427-456aca5fad01
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   ws-opts:
     headers:
-      Host: lvi-sub.xyz
-    path: /vpn-relay?token=9cb7dbef26995bb5b80ce3328765994c&pool=whitelist
+      Host: tvvtvtv.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇩🇪_德国 (6)
+  network: ws
+  port: 443
+  server: 94.156.122.37
+  servername: tvvtvtv.pages.dev
+  skip-cert-verify: false
+  sni: tvvtvtv.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: tvvtvtv.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇩🇪_德国 (7)
+  network: ws
+  port: 443
+  server: 5.39.249.167
+  servername: tvvtvtv.pages.dev
+  skip-cert-verify: false
+  sni: tvvtvtv.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: tvvtvtv.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇩🇪_德国 (23)
+  network: ws
+  port: 8443
+  server: orai5dfe.easyiran.org
+  servername: orai5dfe.easyiran.org
+  skip-cert-verify: false
+  sni: orai5dfe.easyiran.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb0d5adb-1cd5-4b02-b53c-e39feb9cf108
+  ws-opts:
+    path: /
+- client-fingerprint: firefox
+  name: 29|🇩🇪_德国 (57)
+  network: ws
+  port: 443
+  server: insightfailover.ratethatrestaurant.org
+  servername: insightfailover.ratethatrestaurant.org
+  skip-cert-verify: false
+  sni: insightfailover.ratethatrestaurant.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
+  ws-opts:
+    path: /media/ws/
+- client-fingerprint: chrome
+  name: 29|🇩🇪_德国 (58)
+  network: ws
+  port: 443
+  server: 93.152.217.175
+  servername: insightfailover.ratethatrestaurant.org
+  skip-cert-verify: false
+  sni: insightfailover.ratethatrestaurant.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
+  ws-opts:
+    path: /media/ws/
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国
+  port: 443
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  server: 179.254.148.55
+  servername: ger4.nfnpx.online
+  skip-cert-verify: false
+  sni: ger4.nfnpx.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
 - client-fingerprint: safari
-  name: 29|🇩🇪德国
-  network: ws
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (2)
   port: 443
-  server: chuixuecf.blowingsnowclouds.cc
-  servername: cyberguard-u1s1.top
+  reality-opts:
+    public-key: IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA
+    short-id: 4fc5cca298754087
+  server: 151.241.173.122
+  servername: www.apple.com
   skip-cert-verify: false
-  sni: cyberguard-u1s1.top
+  sni: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
-  ws-opts:
-    headers:
-      Host: vipde1.cyberguard-u1s1.top
-    path: /chuixue/de1
-- name: 29|🇩🇪_德国 (2)
-  port: 48544
-  server: 91.98.97.161
+  uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (4)
+  port: 8443
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  server: 152.53.182.222
+  servername: www.github.com
+  skip-cert-verify: false
+  sni: www.github.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (12)
+  port: 8443
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: 3cbc3d737fb9c4af
+  server: 83.243.86.217
+  servername: durov.sky-vault.top
+  skip-cert-verify: false
+  sni: durov.sky-vault.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (13)
+  port: 8443
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: 3cbc3d737fb9c4af
+  server: 83.243.86.209
   servername: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
   skip-cert-verify: false
   sni: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-  tls: false
-  type: vless
-  udp: true
-  uuid: edc2eab1-0fd6-4d8c-948e-37a4348ee2e4
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (49)
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 163.245.42.56
-  servername: /?TELEGRAM---------ICV2RAY---
-  skip-cert-verify: false
-  sni: /?TELEGRAM---------ICV2RAY---
   tls: true
   type: vless
   udp: true
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (50)
-  port: 443
+  name: 29|🇩🇪_德国 (14)
+  port: 8443
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 163.245.42.48
-  servername: mother-earth.fyi
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: 3cbc3d737fb9c4af
+  server: durov.sky-vault.top
+  servername: durov.sky-vault.top
   skip-cert-verify: false
-  sni: mother-earth.fyi
+  sni: durov.sky-vault.top
   tls: true
   type: vless
   udp: true
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (52)
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 9.247.23.209
-  servername: mother-earth.fyi
-  skip-cert-verify: false
-  sni: mother-earth.fyi
-  tls: true
-  type: vless
-  udp: true
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 29|🇩🇪_德国 (53)
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 153.56.228.241
-  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-  skip-cert-verify: false
-  sni: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (54)
   port: 443
   reality-opts:
     public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
@@ -784,97 +833,9 @@ proxies:
   type: vless
   udp: true
   uuid: 26843758-24de-4f76-b5d0-624038e353c4
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (59)
-  port: 443
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  server: 185.134.203.106
-  servername: 1.3.3.7
-  skip-cert-verify: false
-  sni: 1.3.3.7
-  tls: true
-  type: vless
-  udp: true
-  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (60)
-  port: 443
-  reality-opts:
-    public-key: wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc
-    short-id: 9f1abc4b96082001
-  server: 153.56.231.249
-  servername: 3dbd67t.pl11.hopnode.icu
-  skip-cert-verify: false
-  sni: 3dbd67t.pl11.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (66)
-  port: 443
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
-  server: ger10.starmy.store
-  servername: ger10.starmy.store
-  skip-cert-verify: false
-  sni: ger10.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: firefox
-  name: 29|🇩🇪_德国 (63)
-  port: 443
-  reality-opts:
-    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
-    short-id: 8956c57cb4c4f8d2
-  server: 193.148.253.75
-  servername: f0d7aft.nl13.h1clayd.click
-  skip-cert-verify: false
-  sni: f0d7aft.nl13.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- client-fingerprint: chrome
   name: 29|🇩🇪_德国 (67)
-  port: 3393
-  reality-opts:
-    public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
-    short-id: 9791feaccc1ca4d8
-  server: 4263735de24626gem.garluma.ir
-  servername: www.hetzner.com
-  skip-cert-verify: false
-  sni: www.hetzner.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 845f5627-0cbb-4bd1-b1ce-f50836a18ee9
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (68)
-  port: 443
-  server: 24c-48cf-8-de-d.vitaminp.ir
-  servername: 24c-48cf-8-de-d.vitaminp.ir
-  skip-cert-verify: false
-  sni: 24c-48cf-8-de-d.vitaminp.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (70)
   port: 443
   reality-opts:
     public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
@@ -889,37 +850,111 @@ proxies:
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (71)
-  port: 8443
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  server: 152.53.182.222
-  servername: www.github.com
-  skip-cert-verify: false
-  sni: www.github.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (73)
+  name: 29|🇩🇪_德国 (56)
   port: 443
   reality-opts:
-    public-key: ob_T9VBi0SdFhWh8MfyRnnjqoyvBpjrt10RcT-49hmc
-    short-id: f4008fa8
-  server: chuixuevl22.blowingsnowclouds.cc
-  servername: cdn-dynmedia-1.microsoft.com
+    public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
+    short-id: f7d0420b8ab26060
+  server: 130.78.23.12
+  servername: de3.global-cdn.org
   skip-cert-verify: false
-  sni: cdn-dynmedia-1.microsoft.com
+  sni: de3.global-cdn.org
   tls: true
   type: vless
   udp: true
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
+  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
+- client-fingerprint: chrome
+  name: 29|🇩🇪_德国 (59)
+  port: 443
+  reality-opts:
+    public-key: PCJTnX1bXxTj1kovn7SkKDWblbYkT4NAxhbHn_0Xw3E
+    short-id: ef94fb929a
+  server: 168.119.97.118
+  servername: images.apple.com
+  skip-cert-verify: false
+  sni: images.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: eb5391dc-2b87-4141-9f8a-ce6956d8f979
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (61)
+  port: 443
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  server: 185.134.203.106
+  servername: 1.3.3.7
+  skip-cert-verify: false
+  sni: 1.3.3.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 688af678-b53f-4759-ac5f-d97b2371527d
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (65)
+  port: 443
+  reality-opts:
+    public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
+    short-id: 29455a3a790acbd0
+  server: 177.1.187.187
+  servername: mcde.67resserv67.info
+  skip-cert-verify: false
+  sni: mcde.67resserv67.info
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (70)
+  port: 443
+  reality-opts:
+    public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
+    short-id: 29455a3a790acbd0
+  server: mcde.67resserv67.info
+  servername: mcde.67resserv67.info
+  skip-cert-verify: false
+  sni: mcde.67resserv67.info
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (68)
+  port: 443
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+  server: ger10.starmy.store
+  servername: ger10.starmy.store
+  skip-cert-verify: false
+  sni: ger10.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (69)
+  port: 443
+  server: 24c-48cf-8-de-d.vitaminp.ir
+  servername: 24c-48cf-8-de-d.vitaminp.ir
+  skip-cert-verify: false
+  sni: 24c-48cf-8-de-d.vitaminp.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
 - alterId: 0
   cipher: auto
-  name: 29|🇩🇪_德国 (9)
+  name: 29|🇩🇪_德国 (43)
   network: ws
   port: 80
   server: 91.107.169.224
@@ -930,23 +965,23 @@ proxies:
   uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
   ws-opts:
     v2ray-http-upgrade: true
-- cipher: chacha20-ietf-poly1305
-  name: 29|🇩🇪_德国 (46)
-  password: SWBJ2eOCrLJkAAA
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  grpc-opts: {}
+  name: 29|🇩🇪_德国 (54)
+  network: grpc
   port: 443
-  server: 136.176.66.193
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  server: 45.86.158.235
+  servername: 717252g.nl8.h1clayd.click
   skip-cert-verify: false
-  tls: false
-  type: ss
+  sni: 717252g.nl8.h1clayd.click
+  tls: true
+  type: vless
   udp: true
-- name: 33|🇩🇪 德国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: de004.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: 35,37|US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -954,74 +989,10 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 35|🇩🇪DE_2|3.8MB/s
+- name: 35|🇩🇪DE_2|1.5MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 35,37|DK_speednode_0005
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- country: 🇬SG
-  name: 35|🇪DE_4|1.2MB/s
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: sclass-c2.catcat321.com
-  type: trojan
-  udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: ios
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 35|🇪DE_5|1.1MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 19482
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-  name: 35|🇪DE_6|3.4MB/s
-  network: xhttp
-  packet-encoding: xudp
-  port: 443
-  server: url.valuenethealth.ir
-  servername: sni.valuenethealth.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: f473fb51-88e7-e6ad-beb4-adf4ac5f6c06
-  xhttp-opts:
-    host: jexnoral.global.ssl.fastly.net
-    mode: auto
-    path: /
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-keep-alive-period: 5
-      h-max-request-times: 300-600
-      h-max-reusable-secs: 180-300
-      max-concurrency: 2-4
-      max-connections: '0'
-    x-padding-bytes: 32-256
-  xudp: true

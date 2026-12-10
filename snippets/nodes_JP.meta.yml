@@ -292,95 +292,179 @@ proxies:
   type: vless
   udp: true
   uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
-- client-fingerprint: chrome
-  name: 29|日期：12-09
+- name: 29|日期：12-10
   network: ws
-  port: 443
-  server: 164.92.228.56
-  servername: senflarelink-node-pjmtc3.pages.dev
+  port: 20275
+  server: 51.68.34.78
   skip-cert-verify: false
-  sni: senflarelink-node-pjmtc3.pages.dev
-  tls: true
+  tls: false
   type: vless
   udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: 1f6c7131-2910-4e5e-9703-e489c4da0031
   ws-opts:
-    path: /
+    path: /vless-5
 - alterId: 0
   cipher: auto
-  name: 29|🇯🇵_日本
+  name: 29|🇯🇵_日本 (3)
+  network: ws
+  port: 80
+  server: 172.111.146.64
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  ws-opts:
+    path: /vmess/
+- alterId: 0
+  cipher: auto
+  name: 29|🇯🇵_日本 (4)
   network: ws
   port: 80
   server: 168.138.43.75
+  servername: 168.138.43.75
   skip-cert-verify: false
+  sni: 168.138.43.75
   tls: false
   type: vmess
   udp: true
   uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
   ws-opts:
+    headers:
+      Host: 168.138.43.75
     path: /cctv13.m3u8
-- client-fingerprint: ios
-  name: 29|🇯🇵日本
+- client-fingerprint: chrome
+  name: 29|🇯🇵_日本 (5)
   network: ws
   port: 443
-  server: chuixuecf.blowingsnowclouds.cc
-  servername: vip-jp1.cyberguard-u1s1.top
+  server: 3.112.67.101
+  servername: tvvtvtv.pages.dev
   skip-cert-verify: false
-  sni: vip-jp1.cyberguard-u1s1.top
+  sni: tvvtvtv.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   ws-opts:
     headers:
-      Host: vipjp1.cyberguard-u1s1.top
-    path: /chuixue/jp1
-- client-fingerprint: safari
-  name: 29|🇯🇵日本 (2)
+      Host: tvvtvtv.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇯🇵_日本 (6)
   network: ws
   port: 443
-  server: chuixuecf.blowingsnowclouds.cc
-  servername: vip-jp2.cyberguard-u1s1.top
+  server: 177.2.187.28
+  servername: tvvtvtv.pages.dev
   skip-cert-verify: false
-  sni: vip-jp2.cyberguard-u1s1.top
+  sni: tvvtvtv.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   ws-opts:
     headers:
-      Host: vipjp2.cyberguard-u1s1.top
-    path: /chuixue/jp2
+      Host: tvvtvtv.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: 29|🇯🇵_日本 (7)
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+  server: 139.162.91.247
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 29|🇯🇵_日本 (8)
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  server: 139.162.91.137
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 29|🇯🇵_日本 (9)
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 29|🇯🇵_日本 (10)
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  server: 139.162.91.235
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 29|🇯🇵_日本 (2)
+  name: 29|🇯🇵_日本
   port: 443
   reality-opts:
-    public-key: 70V0gDLKL3niFsNn__9MQhPMCTB_M4kNdbOKNIulii4
-    short-id: 3191b53b
-  server: chuixuevl1.blowingsnowclouds.cc
-  servername: updates.cdn-apple.com
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
+  servername: www.apple.com
   skip-cert-verify: false
-  sni: updates.cdn-apple.com
+  sni: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 29|🇯🇵_日本 (3)
-  port: 443
-  reality-opts:
-    public-key: XKNiiKGcjlO5JmFjfXAyWj3utWzrVJRRmoiCF_pVPDQ
-    short-id: 471edb92
-  server: chuixuevl2.blowingsnowclouds.cc
-  servername: updates.cdn-apple.com
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+- cipher: aes-256-gcm
+  name: 29,33|🇯🇵 日本2|@ripaojiedian
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.8.135
   skip-cert-verify: false
-  sni: updates.cdn-apple.com
-  tls: true
-  type: vless
+  tls: false
+  type: ss
   udp: true
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
 - client-fingerprint: chrome
   name: 33|🇯🇵 日本3|@ripaojiedian
   network: ws
@@ -416,26 +500,6 @@ proxies:
   type: vless
   udp: true
   uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: 33|🇯🇵 日本2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  server: 139.162.91.247
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -497,23 +561,6 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 34|日本2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  server: 139.162.91.247
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
   name: 34|日本|@ripaojiedian
   network: ws
   port: 443
@@ -529,20 +576,3 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 35|🇵JP_1|1.0MB/s
-  password: x
-  port: 7131
-  server: fireside.bringyour.com
-  sni: fireside.bringyour.com
-  tls: true
-  type: http
-  udp: true
-  username: 06H2QQGEHS6B7N8B073OT781EMUKN1748PP7CD6GVMFOB7IDT76CSI25E8
-- name: 35|🇯🇵JP_2|2.8MB/s
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  skip-cert-verify: true
-  type: socks5
-  udp: true
-  username: paZFN3JA
