@@ -1,5 +1,5 @@
 proxies:
-- name: 19,22|JP丨yoyapai.com_2
+- name: 19|JP丨yoyapai.com
   network: ws
   port: 443
   server: 89.125.244.28
@@ -14,7 +14,7 @@ proxies:
     headers:
       Host: notls.lukongtou.eu.org
     path: Telegram-WangCai2🇨🇳
-- name: 19,22|🇵JP日本節點丨yoyapai.com (2)_2
+- name: 19|🇯🇵JP日本節點丨yoyapai.com (2)
   network: ws
   port: 443
   server: 154.197.88.253
@@ -31,7 +31,7 @@ proxies:
     path: Telegram-WangCai2🇨🇳
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22|🇵JP日本丨yoyapai.com_2
+  name: 19|🇵JP日本丨yoyapai.com
   port: 443
   reality-opts:
     public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
@@ -44,7 +44,7 @@ proxies:
   type: vless
   udp: true
   uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
-- name: 19,22|🇯🇵JP日本丨yoyapai.com (2)_2
+- name: 19|🇯🇵JP日本丨yoyapai.com (2)
   network: ws
   port: 18122
   server: 155.248.168.35
@@ -59,7 +59,7 @@ proxies:
     headers:
       Host: notls.lukongtou.eu.org
     path: Telegram-WangCai2🇨🇳
-- name: 19,22|🇯🇵JP日本丨yoyapai.com (3)_2
+- name: 19|🇯🇵JP日本丨yoyapai.com (3)
   network: ws
   port: 11424
   server: 38.47.96.220
@@ -76,7 +76,7 @@ proxies:
     path: Telegram-WangCai2🇨🇳
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22|JP日本丨yoyapai.com_2
+  name: 19|JP日本丨yoyapai.com
   port: 443
   reality-opts:
     public-key: d1LjsQHtTCj7kHx2LHFisVDPc_xOtKnugy5YRFKXqUs
@@ -129,191 +129,6 @@ proxies:
   sub_tag: K001-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP日本丨yoyapai.com (4)_2
-  password: '!!str 123456'
-  port: 5555
-  server: 47.91.15.175
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 22|JP日本(mibei77.com 米贝节点分享) (3)
-  network: ws
-  port: 2083
-  server: 162.159.236.202
-  servername: iok990.pages.dev
-  skip-cert-verify: false
-  sni: iok990.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: iok990.pages.dev
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 22|JP日本(mibei77.com 米贝节点分享) (4)
-  network: ws
-  port: 443
-  server: d7.fu-2.ccwu.cc
-  servername: d7.fu-2.ccwu.cc
-  skip-cert-verify: false
-  sni: d7.fu-2.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6822f33c-55b0-41b1-8f96-644869942882
-  ws-opts:
-    headers:
-      Host: d7.fu-2.ccwu.cc
-    path: /gXUsF8viys9mv5mnZ75b
-    v2ray-http-upgrade: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: 0obt3m53uI6X5DfDWwPF6o
-  name: 22|JP日本(mibei77.com 米贝节点分享) (5)
-  network: grpc
-  port: 443
-  server: g9.fi-9.ccwu.cc
-  servername: g9.fi-9.ccwu.cc
-  skip-cert-verify: false
-  sni: g9.fi-9.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
-- client-fingerprint: chrome
-  name: 22|JP日本(mibei77.com 米贝节点分享) (6)
-  network: ws
-  port: 2053
-  server: 104.17.178.140
-  servername: iok990.pages.dev
-  skip-cert-verify: false
-  sni: iok990.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: iok990.pages.dev
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 22|JP日本(mibei77.com 米贝节点分享) (7)
-  network: ws
-  port: 443
-  server: f1.w-2.de5.net
-  servername: f1.w-2.de5.net
-  skip-cert-verify: false
-  sni: f1.w-2.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  ws-opts:
-    headers:
-      Host: f1.w-2.de5.net
-    path: /C9O3rMzaruAHKyDY
-    v2ray-http-upgrade: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: SJbu3BwzPpQdDbMxyRBQmevaj
-  name: 22|JP日本(mibei77.com 米贝节点分享) (8)
-  network: grpc
-  port: 443
-  server: f0.w-2.de5.net
-  servername: f0.w-2.de5.net
-  skip-cert-verify: false
-  sni: f0.w-2.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22,29|🇸🇨_塞舌尔 (7)
-  port: 443
-  reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: 217d9020b82aa769
-  server: 196.196.148.187
-  servername: 33999at.de22.hopnode.icu
-  skip-cert-verify: false
-  sni: 33999at.de22.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: fbff9296e4c2
-  name: 22,29|🇸🇨_塞舌尔 (4)
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: 5bdc33e6167b1475
-  server: 196.196.149.4
-  servername: ec5a2bg.es2.hopnode.icu
-  skip-cert-verify: false
-  sni: ec5a2bg.es2.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-- client-fingerprint: chrome
-  name: 22|尼日尔(mibei77.com 米贝节点分享) (4)
-  network: ws
-  port: 2087
-  server: 104.19.59.172
-  servername: iok990.pages.dev
-  skip-cert-verify: false
-  sni: iok990.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: iok990.pages.dev
-    path: /
-- name: 22|🇵JP_1|122KB/s|C002-260622 [d1a...
-  network: tcp
-  port: 18461
-  server: 168.110.21.56
-  sub_tag: C002-260622
-  type: vless
-  udp: true
-  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_2|259KB/s|B007-260618 [8e...
-  password: '!!str 123456'
-  port: 5555
-  server: 47.91.16.50
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_3|64KB/s|M003-260806 [8f2...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.9.151
-  sub_tag: M003-260806
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   name: 29|日期：12-11
   network: ws
@@ -330,6 +145,21 @@ proxies:
     headers:
       Host: byyzz.pages.dev
     path: /?proxyip=proxyip.oracle.cmliussss.net
+- name: 29|🇯🇵_日本 (2)
+  network: ws
+  port: 443
+  server: 140.83.53.180
+  servername: v1n3.11676767.xyz
+  skip-cert-verify: false
+  sni: v1n3.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+    path: /go.php/products
 - client-fingerprint: chrome
   name: 29|🇯🇵_日本 (3)
   network: ws

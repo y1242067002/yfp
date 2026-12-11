@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19,22|🇪DE德国丨yoyapai.com (10)_2
+  name: 19|🇪DE德国丨yoyapai.com (10)
   port: 443
   reality-opts:
     public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
@@ -15,7 +15,7 @@ proxies:
   udp: true
   uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
 - client-fingerprint: chrome
-  name: 19,22|GB英丨yoyapai.com_2
+  name: 19|GB英丨yoyapai.com
   network: ws
   port: 8443
   server: ad-010.pixel9xdmq.info
@@ -37,107 +37,6 @@ proxies:
   server: 38.114.120.221
   sub_tag: M003-260806
   type: ss
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 22,29|🇪🇸_西班牙 (3)
-  network: ws
-  port: 443
-  server: 217.154.185.87
-  servername: app-base-njw3ky.pages.dev
-  skip-cert-verify: false
-  sni: app-base-njw3ky.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  ws-opts:
-    headers:
-      Host: app-base-njw3ky.pages.dev
-    path: /ws?ip=217.154.185.87:443
-- client-fingerprint: chrome
-  encryption: none
-  name: 22|GB_3|324KB/s|M003-260806 [3ab7...
-  network: ws
-  packet-encoding: xudp
-  port: 52014
-  server: 57.129.130.57
-  servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 82fc8761-470b-4022-89da-ce5412e8bb0a
-  ws-opts:
-    headers:
-      Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- cipher: chacha20-ietf-poly1305
-  name: 22|🇬🇧GB_5|317KB/s|M003-260806 [49...
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 22|🇬🇧GB_1|246KB/s|A004-260618 [65...
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 98.98.207.163
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 22|🇧GB_6|147KB/s|A001-260618 [66d...
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  port: 443
-  server: 89.125.151.127
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- name: 22|🇬🇧GB_2|151KB/s|A004-260618 [87...
-  network: tcp
-  packet-encoding: xudp
-  port: 4443
-  server: 57.129.131.200
-  servername: 57.129.131.200
-  sub_tag: A004-260618
-  type: vless
-  udp: true
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 22|🇬🇧GB_4|82KB/s|M003-260806 [ccb...
-  network: ws
-  packet-encoding: xudp
-  port: 52014
-  server: 57.129.130.57
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5cf5ed7b-6032-44a6-b008-f33fbc82530a
-  ws-opts:
-    headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/44.0.2403.157 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- name: 22|🇧GB_1|321KB/s|R002-260618 [63f...
-  port: 443
-  server: 212.102.63.61
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
   udp: true
 - name: 35,37|GB_speednode_0008
   port: 443

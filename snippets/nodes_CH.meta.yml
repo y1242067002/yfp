@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22|🇨CH丨yoyapai.com_2
+  name: 19|🇭CH丨yoyapai.com
   port: 8443
   reality-opts:
     public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
@@ -16,7 +16,7 @@ proxies:
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22|🇨🇭CH瑞士丨yoyapai.com (2)_2
+  name: 19|🇨🇭CH瑞士丨yoyapai.com (2)
   port: 8443
   reality-opts:
     public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
@@ -32,7 +32,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: vless-grpc-reality
-  name: 19,22|🇨🇭瑞士丨yoyapai.com_2
+  name: 19|🇨🇭瑞士丨yoyapai.com
   network: grpc
   port: 2096
   reality-opts:
@@ -47,7 +47,7 @@ proxies:
   uuid: 3fcec4e4-a674-44d2-8cae-c253cec43b9c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22|🇨🇭CH瑞士丨yoyapai.com (3)_2
+  name: 19|🇨🇭CH瑞士丨yoyapai.com (3)
   port: 8443
   reality-opts:
     public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
@@ -68,42 +68,22 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 22|CH_1|325KB/s|M003-260806 [7233...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.189
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: 22|🇭CH_3|395KB/s|B007-260618 [44a...
-  network: xhttp
-  packet-encoding: xudp
-  port: 8010
-  server: 185.103.164.69
-  servername: ch3.skskks.top
-  sub_tag: B007-260618
+- client-fingerprint: chrome
+  name: 29|🇨🇭_瑞士 (2)
+  network: ws
+  port: 443
+  server: 185.18.250.252
+  servername: edu.ruangguru.com.r3xxe.eu.cc
+  skip-cert-verify: false
+  sni: edu.ruangguru.com.r3xxe.eu.cc
   tls: true
   type: vless
   udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: ch3.skskks.top
-    mode: auto
-    path: /xh
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|🇨🇭CH_2|81KB/s|M003-260806 [9c9...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.104
-  sub_tag: M003-260806
-  type: ss
-  udp: true
+  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
+  ws-opts:
+    headers:
+      Host: edu.ruangguru.com.r3xxe.eu.cc
+    path: /nl-tw
 - client-fingerprint: chrome
   name: 29|🇨🇭_瑞士 (3)
   network: ws
