@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '19,22|🇪EE爱沙尼亚丨yoyapai.com (2) #1'
+  name: 19,22|🇪EE爱沙尼亚丨yoyapai.com (2)_2
   port: 443
   reality-opts:
     public-key: uqLRHVERHP974FJk39ltiV8pkcGAWYKJfOJ1nMALahU
@@ -18,7 +18,7 @@ proxies:
   - http/1.1
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '19,22|🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.c... #1'
+  name: '19,22|🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.c... #2'
   port: 443
   server: 138.124.100.128
   servername: ee4.fast-connect-service.site
@@ -28,7 +28,7 @@ proxies:
   type: vless
   udp: true
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 19|EE_1|105KB/s|K001-260618 [968f...
+- name: 19,22|EE_1|395KB/s|K001-260618 [968f...
   password: None
   port: 9443
   server: 95.153.31.66
@@ -38,40 +38,40 @@ proxies:
   type: http
   udp: true
   username: ''
-- client-fingerprint: chrome
-  name: 22|爱沙尼亚(mibei77.com 米贝节点分享) (2)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 5.101.180.125
-  servername: uuu-2-8uuu.ccc3cosmo.top
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+  name: 22,29|🇪🇪_爱沙尼亚 (5)
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  server: 89.150.40.253
+  servername: c2a3fcg.de27.hopnode.icu
   skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
+  sni: c2a3fcg.de27.hopnode.icu
   tls: true
-  type: trojan
+  type: vless
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: 22|爱沙尼亚(mibei77.com 米贝节点分享) (3)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 46.36.219.229
-  servername: uuu-2-8uuu.ccc3cosmo.top
+  port: 443
+  reality-opts:
+    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
+    short-id: 227f99523234d6c5
+  server: 212.2.36.103
+  servername: aa4de5t.se-p1.hopnode.icu
   skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
+  sni: aa4de5t.se-p1.hopnode.icu
   tls: true
-  type: trojan
+  type: vless
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
 - client-fingerprint: chrome
-  name: 29|🇪🇪_爱沙尼亚
+  name: 29|🇪🇪_爱沙尼亚 (4)
   network: ws
   port: 2053
   server: 153.56.171.219
@@ -87,100 +87,34 @@ proxies:
       Host: tvvtvtv.pages.dev
     path: /
 - client-fingerprint: firefox
-  name: 29|🇪🇪_爱沙尼亚 (2)
-  network: ws
-  port: 8443
-  server: 5.189.254.168
-  servername: senflarelink-node-4ov84o.pages.dev
+  name: 29|🇪🇪_爱沙尼亚
+  port: 443
+  reality-opts:
+    public-key: DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc
+    short-id: 235fd2228a7b1a19
+  server: 6ae0866f.fi23.hopnode.icu
+  servername: 6ae0866f.fi23.hopnode.icu
   skip-cert-verify: false
-  sni: senflarelink-node-4ov84o.pages.dev
+  sni: 6ae0866f.fi23.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-    path: /flow=
-- client-fingerprint: firefox
-  name: 29|🇪🇪_爱沙尼亚 (3)
-  network: ws
-  port: 8443
-  server: 185.36.142.21
-  servername: senflarelink-node-4ov84o.pages.dev
-  skip-cert-verify: false
-  sni: senflarelink-node-4ov84o.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-    path: /flow=
-- client-fingerprint: firefox
-  name: 29|🇪🇪_爱沙尼亚 (4)
-  network: ws
-  port: 8443
-  server: 5.101.116.62
-  servername: senflarelink-node-4ov84o.pages.dev
-  skip-cert-verify: false
-  sni: senflarelink-node-4ov84o.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-    path: /flow=
+  uuid: bb64b41e-e4f8-4ebd-a83d-310fb5543068
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 29|🇪🇪_爱沙尼亚 (6)
   port: 443
   reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-  server: 212.2.36.103
-  servername: e9cc2et.se-p1.hopnode.icu
+    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
+    short-id: ade1cf236f098397
+  server: 77.83.198.35
+  servername: 6a64d6t.pl5.hopnode.icu
   skip-cert-verify: false
-  sni: e9cc2et.se-p1.hopnode.icu
+  sni: 6a64d6t.pl5.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇪🇪_爱沙尼亚 (7)
-  port: 443
-  reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-    short-id: 227f99523234d6c5
-  server: 212.2.36.103
-  servername: aa4de5t.se-p1.hopnode.icu
-  skip-cert-verify: false
-  sni: aa4de5t.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-  name: 29|🇪🇪_爱沙尼亚 (8)
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  server: 89.150.40.253
-  servername: c2a3fcg.de27.hopnode.icu
-  skip-cert-verify: false
-  sni: c2a3fcg.de27.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
 - alpn:
   - h2
   client-fingerprint: firefox

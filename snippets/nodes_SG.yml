@@ -1,6 +1,6 @@
 proxies:
 - cipher: rc4-md5
-  name: 19|🇸🇬SG_1|165KB/s|A004-260618 [7f...
+  name: 19,22|🇬SG_1|226KB/s|A004-260618 [7f1...
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 68.183.235.240
@@ -15,61 +15,13 @@ proxies:
   sub_tag: B007-260618
   type: ss
   udp: true
-- name: '22|SG新加坡(mibei77.com 米贝节点分享) (2) #1'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 209.97.161.7
-  servername: 0o3vr2n5k2.bpuk2026.top
-  skip-cert-verify: false
-  sni: 0o3vr2n5k2.bpuk2026.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- client-fingerprint: chrome
-  name: '22|SG新加坡(mibei77.com 米贝节点分享) (3) #1'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 206.189.146.48
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: 22|SG新加坡(mibei77.com 米贝节点分享) (4)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 178.128.20.158
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
 - alterId: 0
   cipher: auto
-  name: 22|🇬SG_1|254KB/s|A004-260618 [029...
+  name: 22|🇬SG_4|70KB/s|A004-260618 [8828...
   network: tcp
   packet-encoding: xudp
   port: 18000
-  server: 149.88.23.207
-  servername: telegram-leviko_v2ray
+  server: 149.88.23.202
   skip-cert-verify: false
   sub_tag: A004-260618
   tls: false
@@ -77,11 +29,3 @@ proxies:
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
-- cipher: chacha20-ietf-poly1305
-  name: 22|🇸🇬SG_7|309KB/s|M003-260806 [ab...
-  password: mXUlAb2kektPns0ThbCPmA
-  port: 1081
-  server: sg.sth-outline.giize.com
-  sub_tag: M003-260806
-  type: ss
-  udp: true

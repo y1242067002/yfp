@@ -16,7 +16,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇵JP日本丨yoyapai.com (4)
+  name: 22|🇵JP日本丨yoyapai.com (4)_2
   password: '!!str 123456'
   port: 5555
   server: 47.91.15.175
@@ -24,90 +24,19 @@ proxies:
   tls: false
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 22|JP日本(mibei77.com 米贝节点分享) (4)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 45.192.200.133
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: 22|JP日本(mibei77.com 米贝节点分享) (6)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 35.78.169.69
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: safari
-  name: 22|JP日本(mibei77.com 米贝节点分享) (7)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 13.158.71.221
-  servername: hkk-2-8hhh.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- alterId: 0
-  cipher: auto
-  name: 29|🇯🇵_日本 (3)
-  network: ws
-  port: 80
-  server: 172.111.146.64
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  ws-opts:
-    path: /vmess/
-- alterId: 0
-  cipher: auto
-  name: 29|🇯🇵_日本 (4)
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  servername: 168.138.43.75
-  skip-cert-verify: false
-  sni: 168.138.43.75
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: 168.138.43.75
-    path: /cctv13.m3u8
 - cipher: aes-256-gcm
-  name: 29,33|🇯🇵 日本2|@ripaojiedian
+  name: 22|🇯🇵JP_2|259KB/s|B007-260618 [8e...
   password: '!!str 123456'
   port: 5555
-  server: 8.216.8.135
-  skip-cert-verify: false
-  tls: false
+  server: 47.91.16.50
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_3|64KB/s|M003-260806 [8f2...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.9.151
+  sub_tag: M003-260806
   type: ss
   udp: true

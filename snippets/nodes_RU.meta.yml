@@ -1,6 +1,6 @@
 proxies:
 - cipher: aes-256-gcm
-  name: '19,22|🇺_RU俄羅斯丨yoyapai.com #1'
+  name: 19,22|🇺_RU俄羅斯丨yoyapai.com_2
   password: 895b4b796a357570
   port: 10910
   server: 176.32.35.51
@@ -9,7 +9,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '19,22|🇷🇺_RU俄羅斯丨yoyapai.com (2) #1'
+  name: 19,22|🇷🇺_RU俄羅斯丨yoyapai.com (2)_2
   password: 895b4b796a357570
   port: 10916
   server: 176.32.35.51
@@ -18,7 +18,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '19,22|🇷🇺_RU俄羅斯丨yoyapai.com (3) #1'
+  name: 19,22|🇷🇺_RU俄羅斯丨yoyapai.com (3)_2
   password: bdb313adf74c2ede
   port: 20188
   server: 195.133.5.207
@@ -28,7 +28,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '19,22|🇷🇺RU俄斯丨yoyapai.com #1'
+  name: 19,22|🇷🇺RU俄斯丨yoyapai.com_2
   port: 2027
   reality-opts:
     public-key: ISa-DZOI4LRRb9DHMFYm5oFqBXDjYzz0hVWUfWvzLmo
@@ -44,7 +44,7 @@ proxies:
 - client-fingerprint: random
   grpc-opts:
     grpc-service-name: ru-api
-  name: '19,22|🇺RU俄罗斯丨yoyapai.com (2) #1'
+  name: 19,22|🇺RU俄罗斯丨yoyapai.com (2)_2
   network: grpc
   port: 443
   reality-opts:
@@ -58,7 +58,7 @@ proxies:
   udp: true
   uuid: c6e3c24c-ce20-4ad5-8c8c-68cb05890ea8
 - cipher: aes-256-gcm
-  name: '19,22|🇺 RU俄羅斯丨yoyapai.com #1'
+  name: 19,22|🇺 RU俄羅斯丨yoyapai.com_2
   password: 7e1dd4c55bf85da5
   port: 30129
   server: 212.192.13.91
@@ -100,7 +100,7 @@ proxies:
   - h2
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '19,22|塞舌尔(mibei77.com 米贝节点分享) (9) #1'
+  name: 19|塞舌尔(mibei77.com 米贝节点分享) (11)
   port: 8443
   server: nl.alpheratzz.org
   servername: api-v1-6b10251e.vmagnum.win
@@ -176,81 +176,126 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (2) #1'
-  port: 443
-  server: 176.114.83.147
-  servername: okaqyrrjjtgvihuows.fcloudservices.site
-  skip-cert-verify: false
-  sni: okaqyrrjjtgvihuows.fcloudservices.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: 00000000-0000-0001-0000-000000000000
-- name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (3) #1'
-  port: 443
-  server: 176.114.83.145
-  servername: pahocvqbxnqezrxqgy.fcloudservices.site
-  skip-cert-verify: false
-  sni: pahocvqbxnqezrxqgy.fcloudservices.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: 00000000-0000-0001-0000-000000000000
-- name: 22|🇺RU_1|181KB/s|P002-260618 [4f3...
-  password: 'null'
-  port: 1446
-  server: 46.29.166.134
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- client-fingerprint: firefox
-  name: 29|🇷🇺_俄罗斯 (4)
+- name: '22|RU(mibei77.com 米贝节点分享) #1'
   network: ws
   port: 443
-  server: 170.168.5.35
-  servername: ru1g.offzaim.online
+  server: 195.133.65.232
+  servername: vp58.cc.cd
   skip-cert-verify: false
-  sni: ru1g.offzaim.online
+  sni: vp58.cc.cd
   tls: true
   type: vless
   udp: true
-  uuid: 1f43201f-a694-0017-bf02-7403987c198b
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
   ws-opts:
-    path: /cd
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯 (3)
-  port: 443
-  reality-opts:
-    public-key: SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc
-    short-id: 5b555442d5975d6b
-  server: ru1.japancase.site
-  servername: ru1.japancase.site
+    headers:
+      Host: vp58.cc.cd
+    path: /Telegram+@VPNine1
+- name: 22,29|🇸🇪_瑞典 (4)
+  network: ws
+  port: 8443
+  server: 185.230.143.204
+  servername: v1n3.11676767.xyz
   skip-cert-verify: false
-  sni: ru1.japancase.site
+  sni: v1n3.11676767.xyz
   tls: true
   type: vless
   udp: true
-  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+    path: /picture/lessons
+- name: 22,29|🇲🇩_摩尔多瓦
+  network: ws
+  port: 443
+  server: 193.36.38.135
+  servername: v1n3.11676767.xyz
+  skip-cert-verify: false
+  sni: v1n3.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+    path: /go.php/products
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (4) #1'
+  network: ws
+  port: 443
+  server: e4.dd-02.ccwu.cc
+  servername: e4.dd-02.ccwu.cc
+  skip-cert-verify: false
+  sni: e4.dd-02.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  ws-opts:
+    headers:
+      Host: e4.dd-02.ccwu.cc
+    path: /q9WtwvD6zYYH36n
+    v2ray-http-upgrade: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (5) #1'
+  network: ws
+  port: 443
+  server: v6.fi-9.ccwu.cc
+  servername: v6.fi-9.ccwu.cc
+  skip-cert-verify: false
+  sni: v6.fi-9.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  ws-opts:
+    headers:
+      Host: v6.fi-9.ccwu.cc
+    path: /KLERC0A9j2LhhX7
+    v2ray-http-upgrade: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (6) #1'
+  network: ws
+  port: 443
+  server: g7.fi-9.ccwu.cc
+  servername: g7.fi-9.ccwu.cc
+  skip-cert-verify: false
+  sni: g7.fi-9.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  ws-opts:
+    headers:
+      Host: g7.fi-9.ccwu.cc
+    path: /q9WtwvD6zYYH36n
+    v2ray-http-upgrade: true
+- client-fingerprint: chrome
+  name: 29|🇧🇾_白俄罗斯
+  network: ws
+  port: 8443
+  server: 91.149.167.147
+  servername: iok.yunn.me
+  skip-cert-verify: false
+  sni: iok.yunn.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
 - client-fingerprint: chrome
   name: 29|🇷🇺_俄罗斯 (8)
-  port: 443
-  reality-opts:
-    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
-    short-id: 4a6efd81
-  server: 46.8.220.11
-  servername: tvsportslive.fr
-  skip-cert-verify: false
-  sni: tvsportslive.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: ca416814-a49f-4994-8558-b0475df6b217
-- client-fingerprint: chrome
-  name: 29|🇷🇺_俄罗斯 (12)
   port: 443
   reality-opts:
     public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
@@ -264,37 +309,28 @@ proxies:
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇷🇺_俄罗斯 (11)
+  name: 29|🇷🇺_俄罗斯 (4)
   port: 443
   reality-opts:
-    public-key: VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA
-    short-id: caee11cf164c6e6a
-  server: 83.141.70.102
-  servername: ru1.cloudgran.net
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+    short-id: 4a6efd81
+  server: 46.8.220.11
+  servername: tvsportslive.fr
   skip-cert-verify: false
-  sni: ru1.cloudgran.net
+  sni: tvsportslive.fr
   tls: true
   type: vless
   udp: true
-  uuid: d061d0e9-1349-499b-99fa-6ff91d23097d
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  grpc-opts: {}
-  name: 29|🇷🇺_俄罗斯
-  network: grpc
-  port: 2090
-  reality-opts:
-    public-key: khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ
-    short-id: 60cfa5be
-  server: 185.151.241.227
-  servername: studio.lindenmark-studio.de
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+- name: 29|🇷🇺_俄罗斯 (11)
+  password: 41edb44c8e
+  port: 11592
+  server: 103.88.243.142
+  servername: 103.88.243.142
   skip-cert-verify: false
-  sni: studio.lindenmark-studio.de
-  tls: true
-  type: vless
+  sni: 103.88.243.142
+  type: hysteria2
   udp: true
-  uuid: ea3c32ff-8f23-4cde-b6ff-beed320fba82
 - auth: 41edb44c8e
   name: 35|RU_1|3.2MB/s
   password: 41edb44c8e
