@@ -38,6 +38,21 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 29|🇬🇧_英国 (2)
+  port: 443
+  server: 50.7.211.244
+  servername: ozqlfmrivm.psiswldqkbkd.bid
+  skip-cert-verify: false
+  sni: ozqlfmrivm.psiswldqkbkd.bid
+  tls: true
+  type: vless
+  udp: true
+  uuid: 25541ed5-85d9-4b63-a434-ddb95df8c083
 - name: 35,37|GB_speednode_0008
   port: 443
   server: 212.102.63.31

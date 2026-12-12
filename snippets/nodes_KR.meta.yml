@@ -58,62 +58,21 @@ proxies:
   type: vless
   udp: true
   uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
-- name: 28|KR-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.180.202.251
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
-  name: 29|🇰🇷_韩国 (3)
-  network: ws
+  flow: xtls-rprx-vision
+  name: 29|🇰🇷_韩国
   port: 443
-  server: 43.164.132.109
-  servername: tvvtvtv.pages.dev
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  server: 107.149.126.51
+  servername: www.17173.com
   skip-cert-verify: false
-  sni: tvvtvtv.pages.dev
+  sni: www.17173.com
   tls: true
   type: vless
   udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: tvvtvtv.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: 29|🇰🇷_韩国 (4)
-  network: ws
-  port: 443
-  server: 123.111.169.70
-  servername: tvvtvtv.pages.dev
-  skip-cert-verify: false
-  sni: tvvtvtv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: tvvtvtv.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: 29|🇰🇷_韩国 (5)
-  network: ws
-  port: 443
-  server: 140.245.65.122
-  servername: tvvtvtv.pages.dev
-  skip-cert-verify: false
-  sni: tvvtvtv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: tvvtvtv.pages.dev
-    path: /
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 29|🇰🇷_韩国 (2)
@@ -129,21 +88,6 @@ proxies:
   type: vless
   udp: true
   uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇰🇷_韩国 (6)
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.52
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 33,34|韩国|@ripaojiedian

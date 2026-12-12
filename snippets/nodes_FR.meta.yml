@@ -745,85 +745,20 @@ proxies:
         like Gecko) Chrome/55.0.2883.87 Safari/537.36
     path: /
   xudp: true
-- name: 29|🇫🇷_法国 (4)
-  network: ws
-  port: 443
-  server: 62.169.28.4
-  servername: v1n3.11676767.xyz
-  skip-cert-verify: false
-  sni: v1n3.11676767.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n3.11676767.xyz
-    path: /picture/lessons
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 29|🇫🇷_法国 (5)
-  network: ws
-  port: 443
-  server: 147.90.14.132
-  servername: app-base-njw3ky.pages.dev
-  skip-cert-verify: false
-  sni: app-base-njw3ky.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  ws-opts:
-    headers:
-      Host: app-base-njw3ky.pages.dev
-    path: /ws?ip=147.90.14.132:443
-- client-fingerprint: chrome
-  name: 29|🇫🇷_法国 (6)
-  network: ws
-  port: 8443
-  server: 92.222.230.117
-  servername: iok.yunn.me
-  skip-cert-verify: false
-  sni: iok.yunn.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  ws-opts:
-    headers:
-      Host: iok.yunn.me
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
+- flow: xtls-rprx-vision
   name: 29|🇫🇷_法国
-  port: 443
+  port: 2087
   reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-  server: 194.122.84.180
-  servername: fr3.starmy.store
+    public-key: Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc
+    short-id: '42'
+  server: 213.199.57.127
+  servername: blog.api.www.cloudflare.com
   skip-cert-verify: false
-  sni: fr3.starmy.store
+  sni: blog.api.www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇫🇷_法国 (2)
-  port: 443
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-  server: fr3.starmy.store
-  servername: fr3.starmy.store
-  skip-cert-verify: false
-  sni: fr3.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: 0f82d566-1273-43c5-a73c-229997b3b4b0
 - cipher: aes-256-cfb
   name: 36|[SS] 🇫🇷 _FR_法国
   password: asdKkaskJKfnsa

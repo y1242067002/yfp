@@ -1,1 +1,17 @@
-proxies: []
+proxies:
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: trgrpc
+  name: 29|🇸🇪_瑞典 (2)
+  network: grpc
+  password: Y5_fErurskT3YJfadgoznTR3nYfmMzam
+  port: 443
+  server: main.rf-video.shop
+  servername: main.rf-video.shop
+  skip-cert-verify: false
+  sni: main.rf-video.shop
+  tls: true
+  type: trojan
+  udp: true

@@ -88,7 +88,7 @@ proxies:
     path: /195.123.218.174-443
 - alterId: 0
   cipher: auto
-  name: 19,29|🇺🇸_美国 (30)
+  name: 19,29|🇺🇸_美国 (8)
   network: ws
   port: 443
   server: 204.12.225.226
@@ -274,11 +274,38 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
+- client-fingerprint: qq
+  name: 29|🇺🇸_美国 (24)
+  network: ws
+  password: AQnjHrSSU8Lrc1pXsydoVRKAo-fp_04j
+  port: 443
+  server: nltrj2.cryposikel.ru
+  servername: nltrj2.cryposikel.ru
+  skip-cert-verify: false
+  sni: nltrj2.cryposikel.ru
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: nltrj2.cryposikel.ru
+    path: /trojan
 - client-fingerprint: chrome
-  name: 29|🇺🇸_美国 (12)
+  name: 29|🇺🇸_美国 (15)
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  servername: hk.catxstar.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  tls: true
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 29|🇺🇸_美国 (32)
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 157.254.38.210
   servername: hk.catxstar.com
   skip-cert-verify: false
   sni: hk.catxstar.com
