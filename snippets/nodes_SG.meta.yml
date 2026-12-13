@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 19|🇸SG新加坡丨yoyapai.com
+  name: 19,22|🇸SG新加坡丨yoyapai.com (2)_2
   network: ws
   port: 443
   server: 103.25.202.102
@@ -16,7 +16,7 @@ proxies:
       Host: asia.csmaster.site
     path: /
 - client-fingerprint: chrome
-  name: 19|🇬SG新加坡丨yoyapai.com (2)
+  name: 19,22|🇬SG新加坡丨yoyapai.com (3)_2
   network: ws
   port: 443
   server: 104.21.28.176
@@ -30,7 +30,7 @@ proxies:
       Host: sg.lovehk.xyz
     path: /Singapore1
 - client-fingerprint: chrome
-  name: 19|SG新加坡(mibei77.com 米贝节点分享)
+  name: 19,22|JP日本(mibei77.com 米贝节点分享) (2)_2
   network: ws
   port: 8443
   server: 161.118.227.139
@@ -97,7 +97,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - cipher: rc4-md5
-  name: 19|🇸🇬SG_1|165KB/s|A004-260618 [7f...
+  name: 19,22|🇬SG_1|226KB/s|A004-260618 [7f1...
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 68.183.235.240
@@ -129,7 +129,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 19|🇬_SG__IPV4
+  name: '19,22|🇬_SG__IPV4 #1'
   network: ws
   port: 443
   reality-opts:
@@ -146,9 +146,39 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: /ws
+- name: 22|SG(mibei77.com 米贝节点分享)_2
+  network: ws
+  port: 443
+  server: 209.97.163.209
+  servername: v1n3.11676767.xyz
+  skip-cert-verify: false
+  sni: v1n3.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+    path: /picture/lessons
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: '22|SG新加坡(mibei77.com 米贝节点分享) (3) #1'
+  port: 443
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  server: 66.90.116.135
+  servername: www.apple.com
+  skip-cert-verify: false
+  sni: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (2)
+  name: 22|SG新加坡(mibei77.com 米贝节点分享) (2)_...
   port: 443
   reality-opts:
     public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
@@ -161,26 +191,28 @@ proxies:
   type: vless
   udp: true
   uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-- name: 29|🇸🇬_新加坡 (3)
-  password: UX82473651
-  port: 443
-  server: 91.243.81.119
-  servername: keen-mammal.otter826.click
+- alterId: 0
+  cipher: auto
+  name: 22|🇬SG_4|70KB/s|A004-260618 [8828...
+  network: tcp
+  packet-encoding: xudp
+  port: 18000
+  server: 149.88.23.202
   skip-cert-verify: false
-  sni: keen-mammal.otter826.click
-  tls: true
-  type: trojan
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
   udp: true
-- name: 29|🇸🇬_新加坡 (4)
-  password: UX82473651
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- name: 28|SG-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 81.28.13.180
-  servername: precise-bream.otter826.click
-  skip-cert-verify: false
-  sni: precise-bream.otter826.click
-  tls: true
-  type: trojan
-  udp: true
+  server: 54.151.210.160
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 33,34|新加坡|@ripaojiedian

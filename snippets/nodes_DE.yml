@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 19|🇩🇪DE德国 (2)
+  name: 19,22|🇩🇪DE德国 (2)_2
   port: 52080
   server: 23.165.200.150
   skip-cert-verify: false
@@ -61,3 +61,41 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 22|🇩🇪DE_15|447KB/s|M003-260806 [3...
+  password: itzvpn@321
+  port: 8388
+  server: 145.79.177.201
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇩🇪DE_1|422KB/s|M003-260806 [49...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.108.116.98
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 22|🇪DE_4|271KB/s|B007-260618 [f51...
+  password: SWBJ2eOCrLJkAAA
+  port: 443
+  server: leviko-de8881.shopingggg.ir
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: 22|🇩🇪_DE_国_IPV4
+  network: ws
+  password: 46d221fa-e9b4-748c-4eae-019a88e42991
+  port: 443
+  server: 191.44.112.170
+  servername: orbylume.my.to
+  skip-cert-verify: true
+  sni: orbylume.my.to
+  tls: true
+  type: trojan
+  ws-opts:
+    headers:
+      Host: orbylume.my.to
+    path: /tvpn-trojan/bg

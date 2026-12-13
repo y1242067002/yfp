@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 19|🇪DE德国丨yoyapai.com (10)
+  name: 19,22|🇪DE德国丨yoyapai.com (10)_2
   port: 443
   reality-opts:
     public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
@@ -15,7 +15,7 @@ proxies:
   udp: true
   uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
 - client-fingerprint: chrome
-  name: 19|GB英丨yoyapai.com
+  name: 19,22|GB英丨yoyapai.com_2
   network: ws
   port: 8443
   server: ad-010.pixel9xdmq.info
@@ -39,20 +39,112 @@ proxies:
   type: ss
   udp: true
 - alpn:
-  - h2
   - http/1.1
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 29|🇬🇧_英国 (2)
+  client-fingerprint: chrome
+  name: 22|GB英国(mibei77.com 米贝节点分享) (2)_2
+  network: ws
   port: 443
-  server: 50.7.211.244
-  servername: ozqlfmrivm.psiswldqkbkd.bid
+  server: 217.154.185.87
+  servername: app-base-njw3ky.pages.dev
   skip-cert-verify: false
-  sni: ozqlfmrivm.psiswldqkbkd.bid
+  sni: app-base-njw3ky.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 25541ed5-85d9-4b63-a434-ddb95df8c083
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  ws-opts:
+    headers:
+      Host: app-base-njw3ky.pages.dev
+    path: /ws?ip=217.154.185.87:443
+- client-fingerprint: chrome
+  name: 22|GB英国(mibei77.com 米贝节点分享) (3)
+  network: ws
+  port: 443
+  server: 5.39.249.167
+  servername: tvvtvtv.pages.dev
+  skip-cert-verify: false
+  sni: tvvtvtv.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: tvvtvtv.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: 22|GB英国(mibei77.com 米贝节点分享) (4)
+  network: ws
+  port: 8443
+  server: 31.77.219.26
+  servername: iok.yunn.me
+  skip-cert-verify: false
+  sni: iok.yunn.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+- client-fingerprint: chrome
+  name: 22|GB英国(mibei77.com 米贝节点分享) (5)
+  network: ws
+  port: 443
+  server: 141.11.138.167
+  servername: iok.yunn.me
+  skip-cert-verify: false
+  sni: iok.yunn.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+- flow: xtls-rprx-vision
+  name: 22|GB英国(mibei77.com 米贝节点分享) (2)_3
+  port: 2087
+  reality-opts:
+    public-key: Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc
+    short-id: '42'
+  server: 213.199.57.127
+  servername: blog.api.www.cloudflare.com
+  skip-cert-verify: false
+  sni: blog.api.www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0f82d566-1273-43c5-a73c-229997b3b4b0
+- name: 22|GB_1|321KB/s|R002-260618 [63fe...
+  port: 443
+  server: 212.102.63.61
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  name: 22|🇬🇧GB_1|417KB/s|M003-260806 [ce...
+  network: ws
+  packet-encoding: xudp
+  port: 52014
+  server: 57.129.130.34
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: f93c8233-67ad-42d1-bcab-6e16fd9d4ae9
+  ws-opts:
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; CAM-L03 Build/HUAWEICAM-L03) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /@Marisa_kristifp=chrome
+  xudp: true
 - name: 35,37|GB_speednode_0008
   port: 443
   server: 212.102.63.31

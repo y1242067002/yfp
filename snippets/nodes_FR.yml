@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 19|FR法丨yoyapai.com
+  name: 19,22|🇷FR法丨yoyapai.com_2
   network: ws
   password: humanity
   port: 443
@@ -14,7 +14,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 19|🇫🇷FR法丨yoyapai.com
+  name: 19,22|🇫🇷FR法丨yoyapai.com_2
   network: ws
   password: humanity
   port: 443
@@ -28,7 +28,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 19|🇫🇷FR法丨yoyapai.com (2)
+  name: 19,22|🇫🇷FR法國丨yoyapai.com (2)_2
   network: ws
   password: humanity
   port: 443
@@ -42,7 +42,7 @@ proxies:
   ws-opts:
     path: /assignment
 - cipher: aes-256-gcm
-  name: 19|FR_3|91KB/s|M003-260806 [017bc...
+  name: 19,22|FR_2|486KB/s|M003-260806 [017b...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
@@ -55,6 +55,37 @@ proxies:
   port: 19999
   server: 167.17.64.175
   sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 22|FR法国丨yoyapai.com
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.16.174.36
+  servername: www.ignitelimit.com
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- cipher: aes-256-gcm
+  name: 22|🇷FR_3|218KB/s|M003-260806 [84b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 22|🇫🇷FR_1|279KB/s|S004-260618 [c6...
+  password: ySGkGhr2sKHV
+  port: 443
+  server: 23.162.152.245
+  sub_tag: S004-260618
   type: ss
   udp: true
 - cipher: aes-256-cfb
