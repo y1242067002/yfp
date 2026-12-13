@@ -16,7 +16,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇵JP日本丨yoyapai.com (4)_2
+  name: 22|🇵JP日本丨yoyapai.com (4)
   password: '!!str 123456'
   port: 5555
   server: 47.91.15.175
@@ -24,19 +24,27 @@ proxies:
   tls: false
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_2|259KB/s|B007-260618 [8e4...
-  password: '!!str 123456'
-  port: 5555
-  server: 47.91.16.50
-  sub_tag: B007-260618
+- cipher: chacha20-ietf-poly1305
+  name: 22|JP_3|144KB/s|M003-260806 [3d67...
+  password: r711ALsXTIQgmPTvUCqVkw
+  port: 1081
+  server: jp.sth-outline.giize.com
+  sub_tag: M003-260806
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇯🇵JP_3|64KB/s|M003-260806 [8f2...
+  name: 22|🇯🇵JP_1|139KB/s|A004-260618 [72...
   password: '!!str 123456'
   port: 5555
-  server: 8.216.9.151
+  server: 8.209.196.11
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 22|🇵JP_2|108KB/s|M003-260806 [87c...
+  password: fuckfuckxjpgfw
+  port: 8087
+  server: 54.64.16.147
   sub_tag: M003-260806
   type: ss
   udp: true

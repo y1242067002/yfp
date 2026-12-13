@@ -1,18 +1,34 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 19|CH_2|405KB/s|A004-260618 [3f01...
+  name: 19,22|🇨CH_2|139KB/s|A001-260618 [28f...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.75
-  sub_tag: A004-260618
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 22|🇨🇭CH_6|293KB/s|M003-260806 [54...
+  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+  port: 48048
+  server: 184.174.69.147
+  sub_tag: M003-260806
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇭CH_2|81KB/s|M003-260806 [9c91...
+  name: 22|🇨CH_3|117KB/s|A004-260618 [cd1...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.184.104
-  sub_tag: M003-260806
+  server: leviko-ch3479.shopingggg.ir
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 22|🇭CH_1|135KB/s|A004-260618 [f1b...
+  password: ncIkubmoDGslAA
+  port: 443
+  server: leviko-ch6289.shopingggg.ir
+  sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-cfb
