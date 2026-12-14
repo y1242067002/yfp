@@ -1,6 +1,34 @@
 proxies:
+- client-fingerprint: chrome
+  name: 29|🇸🇪_瑞典 (2)
+  network: ws
+  port: 443
+  server: 177.3.209.36
+  servername: se3.mmgse.dynv6.net
+  skip-cert-verify: false
+  sni: se3.mmgse.dynv6.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  ws-opts:
+    path: /ws-direct-se3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇸🇪_瑞典
+  port: 443
+  reality-opts:
+    public-key: g1SW5jxKO4WAu9zOdeQnl2HrrBAQAdnuLeHbOeKtqD8
+  server: sashvedete.xinkali.site
+  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+  skip-cert-verify: false
+  sni: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9345b461-15bb-4df7-b838-39131b97c06c
 - client-fingerprint: firefox
-  name: 29|瑞典
+  name: 29|🇸🇪_瑞典 (4)
   port: 443
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k

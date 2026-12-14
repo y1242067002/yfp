@@ -238,7 +238,7 @@ proxies:
       Host: iok.yunn.me
     path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
 - client-fingerprint: chrome
-  name: '22|RU俄罗斯(mibei77.com 米贝节点分享) (4) #1'
+  name: 22,29|🇳🇱_荷兰 (26)
   network: ws
   port: 443
   server: 91.201.115.156
@@ -304,7 +304,7 @@ proxies:
       Host: iok.yunn.me
     path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
 - client-fingerprint: chrome
-  name: 22,29|俄罗斯 (11)
+  name: 22,29|🇷🇺_俄罗斯 (18)
   port: 443
   reality-opts:
     public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
@@ -318,7 +318,8 @@ proxies:
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: firefox
-  name: 22,29|俄罗斯 (8)
+  flow: xtls-rprx-vision
+  name: 22,29|🇷🇺_俄罗斯 (13)
   port: 443
   reality-opts:
     public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
@@ -346,59 +347,44 @@ proxies:
   type: vless
   udp: true
   uuid: c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e
-- name: 28|RU-@VPNine1
-  password: 0xJ5rAQVkpnQxcwec26DWh
+- alpn:
+  - http/1.1
+  client-fingerprint: safari
+  name: 29|🇷🇺_俄罗斯 (8)
+  network: ws
   port: 443
-  server: 188.225.38.181
-  skip-cert-verify: true
-  sni: www.godotengine.org
-  tls: false
-  type: hysteria2
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 29|俄罗斯 (12)
-  port: 25323
-  reality-opts:
-    public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
-    short-id: 9b4f3c3936a17085
-  server: cdn-usa.peregrine-sub.net
-  servername: cdn-usa.peregrine-sub.net
+  server: 168.113.137.79
+  servername: ridge79.nookandladle.xyz
   skip-cert-verify: false
-  sni: cdn-usa.peregrine-sub.net
+  sni: ridge79.nookandladle.xyz
   tls: true
   type: vless
   udp: true
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 29|俄罗斯 (13)
-  port: 8443
-  reality-opts:
-    public-key: fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg
-    short-id: abcd
-  server: 85.192.30.179
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1f93b2d4-f75b-411a-9142-137601d600f0
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|俄罗斯 (16)
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  ws-opts:
+    headers:
+      Host: ridge79.nookandladle.xyz
+    path: /api/ridge/r79-nl
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 29|🇷🇺_俄罗斯 (9)
+  network: ws
   port: 443
-  reality-opts:
-    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
-    short-id: a9dc98a7dc87a7dc
-  server: 136.234.36.210
-  servername: perdelka.belka.tv
+  server: ridge79.nookandladle.xyz
+  servername: ridge79.nookandladle.xyz
   skip-cert-verify: false
-  sni: perdelka.belka.tv
+  sni: ridge79.nookandladle.xyz
   tls: true
   type: vless
   udp: true
-  uuid: 81d0613c-8ffe-4771-bc1a-0a04224e8fc0
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  ws-opts:
+    headers:
+      Host: ridge79.nookandladle.xyz
+    path: /api/ridge/r79-nl
 - client-fingerprint: safari
-  name: 29|俄罗斯
+  name: 29|🇷🇺_俄罗斯 (11)
   network: ws
   port: 443
   server: ridge79.nookandladle.xyz
@@ -411,6 +397,50 @@ proxies:
   uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   ws-opts:
     path: /api/ridge/r79-nl
+- client-fingerprint: firefox
+  name: 29|🇷🇺_俄罗斯
+  port: 443
+  reality-opts:
+    public-key: UsIT-zjeviusx9Av1bItm6yZiZCW56J1P1zvoQAOpU0
+    short-id: 0123456789abcdef
+  server: 217.19.122.201
+  servername: max.ru
+  skip-cert-verify: false
+  sni: max.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2571510c-2f91-ef08-b5f6-8f03893d1c51
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇷🇺_俄罗斯 (4)
+  port: 443
+  reality-opts:
+    public-key: SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc
+    short-id: 5b555442d5975d6b
+  server: ru1.japancase.site
+  servername: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+  skip-cert-verify: false
+  sni: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+  tls: true
+  type: vless
+  udp: true
+  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇷🇺_俄罗斯 (10)
+  port: 443
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+  server: 136.234.36.210
+  servername: perdelka.belka.tv
+  skip-cert-verify: false
+  sni: perdelka.belka.tv
+  tls: true
+  type: vless
+  udp: true
+  uuid: 81d0613c-8ffe-4771-bc1a-0a04224e8fc0
 - auth: 41edb44c8e
   name: 35|RU_1|3.2MB/s
   password: 41edb44c8e
