@@ -1,50 +1,28 @@
 proxies:
-- client-fingerprint: chrome
-  name: 29|🇸🇪_瑞典 (2)
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  name: 28|瑞典
   network: ws
-  port: 443
-  server: 177.3.209.36
-  servername: se3.mmgse.dynv6.net
+  port: 8443
+  server: 89.22.232.140
+  servername: 1.proxy2.us.ci.
   skip-cert-verify: false
-  sni: se3.mmgse.dynv6.net
+  sni: 1.proxy2.us.ci.
   tls: true
   type: vless
   udp: true
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
   ws-opts:
-    path: /ws-direct-se3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇸🇪_瑞典
-  port: 443
-  reality-opts:
-    public-key: g1SW5jxKO4WAu9zOdeQnl2HrrBAQAdnuLeHbOeKtqD8
-  server: sashvedete.xinkali.site
-  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-  skip-cert-verify: false
-  sni: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9345b461-15bb-4df7-b838-39131b97c06c
-- client-fingerprint: firefox
-  name: 29|🇸🇪_瑞典 (4)
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 136.148.214.36
-  servername: 6d0d3ct.se5.h1clayd.shop
-  skip-cert-verify: false
-  sni: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    headers:
+      Host: 1.proxy2.us.ci.
+    path: /?ed=2560
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: 35|🇪SE_1|1.3MB/s
+  name: 34|🇪SE_1|1.3MB/s
   network: tcp
   packet-encoding: xudp
   port: 443

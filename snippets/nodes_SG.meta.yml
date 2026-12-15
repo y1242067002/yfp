@@ -1,6 +1,20 @@
 proxies:
+- client-fingerprint: firefox
+  name: 21,28|塞舌尔 (15)
+  port: 443
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  server: 196.196.148.85
+  servername: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  sni: 5d0319t.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - client-fingerprint: chrome
-  name: 19,22|🇸SG新加坡丨yoyapai.com (2)
+  name: 21|🇸SG新加坡丨yoyapai.com (2)
   network: ws
   port: 443
   server: 103.25.202.102
@@ -16,7 +30,7 @@ proxies:
       Host: asia.csmaster.site
     path: /
 - client-fingerprint: chrome
-  name: 19,22|🇬SG新加坡丨yoyapai.com (3)
+  name: 21|🇬SG新加坡丨yoyapai.com (3)
   network: ws
   port: 443
   server: 104.21.28.176
@@ -30,155 +44,22 @@ proxies:
       Host: sg.lovehk.xyz
     path: /Singapore1
 - client-fingerprint: chrome
-  name: '19,22|JP日本(mibei77.com 米贝节点分享) (2) #1'
-  network: ws
-  port: 8443
-  server: 161.118.227.139
-  servername: senflarelink-node-m3bfbn.pages.dev
-  skip-cert-verify: false
-  sni: senflarelink-node-m3bfbn.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-    path: /flow=
-- name: 19|SG新加坡(mibei77.com 米贝节点分享) (2)
-  network: ws
-  port: 443
-  server: xray-bzvhnc.cranl.net
-  servername: xray-bzvhnc.cranl.net
-  skip-cert-verify: false
-  sni: xray-bzvhnc.cranl.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
-  ws-opts:
-    headers:
-      Host: xray-bzvhnc.cranl.net
-    path: /vless
-- client-fingerprint: chrome
-  name: 19|SG新加坡(mibei77.com 米贝节点分享) (3)
-  network: ws
-  port: 443
-  server: xray-c02-3pkt1e.cranl.net
-  servername: xray-c02-3pkt1e.cranl.net
-  skip-cert-verify: false
-  sni: xray-c02-3pkt1e.cranl.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
-  ws-opts:
-    headers:
-      Host: xray-c02-3pkt1e.cranl.net
-    path: /vless
-- client-fingerprint: chrome
-  encryption: none
-  name: 19|SG_3|287KB/s|M003-260806 [249c...
-  network: ws
-  packet-encoding: xudp
-  port: 627
-  server: 142.91.101.39
-  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 60895c89-44ea-41ec-bbde-f016f95b7635
-  ws-opts:
-    headers:
-      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.101 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- cipher: rc4-md5
-  name: 19,22|❓Other_5|155KB/s|A004-260618 [...
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.235.240
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 19|🇸🇬SG_2|113KB/s|B007-260618 [9e...
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.4
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- name: 19|🇬SG_4|185KB/s|A004-260618 [d20...
-  network: ws
-  packet-encoding: xudp
-  port: 8080
-  server: 104.18.33.45
-  sub_tag: A004-260618
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.110 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  name: 19|🇬_SG__IPV4
-  network: ws
+  name: 21,28|俄罗斯 (18)
   port: 443
   reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: b29516da
-  server: 172.104.186.185
-  servername: itunes.apple.com
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+  server: 45.92.143.22
+  servername: 95e489t.pl17.hopnode.icu
   skip-cert-verify: false
-  sni: itunes.apple.com
-  tls: true
-  type: vless
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-- name: 22|SG(mibei77.com 米贝节点分享)
-  network: ws
-  port: 443
-  server: 209.97.163.209
-  servername: v1n3.11676767.xyz
-  skip-cert-verify: false
-  sni: v1n3.11676767.xyz
+  sni: 95e489t.pl17.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n3.11676767.xyz
-    path: /picture/lessons
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: '22|SG新加坡(mibei77.com 米贝节点分享) (3) #1'
-  port: 443
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-  server: 66.90.116.135
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 22|SG新加坡(mibei77.com 米贝节点分享) (2)_...
+  name: 21|SG新加坡(mibei77.com 米贝节点分享) (2)
   port: 443
   reality-opts:
     public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
@@ -191,9 +72,54 @@ proxies:
   type: vless
   udp: true
   uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 21|SG新加坡(mibei77.com 米贝节点分享) (3)
+  port: 38709
+  reality-opts:
+    public-key: cv23j5RQKJBa72H9O_Ui-yWvKJ5TeSf08gmqIYJ2JG0
+    short-id: 35e0273c5d256abb
+  server: 18.142.116.139
+  servername: www.tue.nl
+  skip-cert-verify: false
+  sni: www.tue.nl
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4ac6c633-1553-48cd-8638-58ffbb73cb3b
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 21|SG新加坡(mibei77.com 米贝节点分享) (4)
+  port: 443
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  server: 107.149.188.44
+  servername: www.17173.com
+  skip-cert-verify: false
+  sni: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 21|SG新加坡(mibei77.com 米贝节点分享) (5)
+  port: 30814
+  reality-opts:
+    public-key: cv23j5RQKJBa72H9O_Ui-yWvKJ5TeSf08gmqIYJ2JG0
+    short-id: 35e0273c5d256abb
+  server: 18.142.116.139
+  servername: www.tue.nl
+  skip-cert-verify: false
+  sni: www.tue.nl
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4ac6c633-1553-48cd-8638-58ffbb73cb3b
 - alterId: 0
   cipher: auto
-  name: 22|🇬SG_3|99KB/s|A004-260618 [0078...
+  name: 21|SG_3|99KB/s|A004-260618 [0078d...
   network: tcp
   packet-encoding: xudp
   port: 18000
@@ -207,7 +133,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
 - cipher: rc4-md5
-  name: 22|🇸🇬SG_4|129KB/s|A004-260618 [08...
+  name: 21|🇸🇬SG_4|129KB/s|A004-260618 [08...
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 128.1.186.132
@@ -216,7 +142,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 22|🇸🇬SG_8|517KB/s|A004-260618 [e7...
+  name: 21|🇸🇬SG_8|517KB/s|A004-260618 [e7...
   network: tcp
   packet-encoding: xudp
   port: 18000
@@ -230,7 +156,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
 - client-fingerprint: chrome
-  name: 22|🇬SG_11|106KB/s|M003-260806 [86...
+  name: 21|🇬SG_11|106KB/s|M003-260806 [86...
   network: ws
   packet-encoding: xudp
   port: 627
@@ -249,7 +175,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 22|🇸🇬SG_10|84KB/s|M003-260806 [90...
+  name: 21|🇸🇬SG_10|84KB/s|M003-260806 [90...
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -268,7 +194,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - cipher: rc4-md5
-  name: 22|🇬SG_7|122KB/s|A004-260618 [9fe...
+  name: 21|🇬SG_7|122KB/s|A004-260618 [9fe...
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 128.1.186.73
@@ -276,7 +202,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇸🇬SG_5|97KB/s|A004-260618 [b9c...
+  name: 21|🇸🇬SG_5|97KB/s|A004-260618 [b9c...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: leviko-sg9385.shopingggg.ir
@@ -284,7 +210,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 22|🇸🇬SG_1|109KB/s|A004-260618 [c7...
+  name: 21|🇸🇬SG_1|109KB/s|A004-260618 [c7...
   network: tcp
   password: Z5lvhmLqSc
   port: 48994
@@ -295,7 +221,7 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 22|🇸🇬SG_9|88KB/s|M003-260806 [d9f...
+  name: 21|🇸🇬SG_9|88KB/s|M003-260806 [d9f...
   network: tcp
   password: sshs8_6481354771
   port: 2087
@@ -305,23 +231,9 @@ proxies:
   sub_tag: M003-260806
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: 29|🇸🇬_新加坡 (3)
-  network: ws
-  port: 443
-  server: 43.170.8.95
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  sni: jp3.yohototo.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    path: /tyxyws
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (2)
+  name: 28|新加坡 (6)
   port: 443
   reality-opts:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
@@ -334,54 +246,14 @@ proxies:
   type: vless
   udp: true
   uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-- name: 29|🇸🇬_新加坡 (4)
-  password: UX82473651
-  port: 443
-  server: 45.135.228.80
-  servername: faithful-lemming.otter826.click
-  skip-cert-verify: false
-  sni: faithful-lemming.otter826.click
-  tls: true
-  type: trojan
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (5)
-  port: 30814
-  reality-opts:
-    public-key: cv23j5RQKJBa72H9O_Ui-yWvKJ5TeSf08gmqIYJ2JG0
-    short-id: 35e0273c5d256abb
-  server: 18.142.116.139
-  servername: www.tue.nl
-  skip-cert-verify: false
-  sni: www.tue.nl
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4ac6c633-1553-48cd-8638-58ffbb73cb3b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (7)
-  port: 38709
-  reality-opts:
-    public-key: cv23j5RQKJBa72H9O_Ui-yWvKJ5TeSf08gmqIYJ2JG0
-    short-id: 35e0273c5d256abb
-  server: 18.142.116.139
-  servername: www.tue.nl
-  skip-cert-verify: false
-  sni: www.tue.nl
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4ac6c633-1553-48cd-8638-58ffbb73cb3b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇸🇬_新加坡 (8)
+  name: 28|新加坡 (7)
   port: 443
   reality-opts:
     public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
     short-id: d775f62d2182fd20
-  server: 107.149.188.44
+  server: 107.149.188.186
   servername: www.17173.com
   skip-cert-verify: false
   sni: www.17173.com
@@ -389,28 +261,69 @@ proxies:
   type: vless
   udp: true
   uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-- name: 33,34|新加坡|@ripaojiedian
-  network: tcp
-  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
-  port: 27200
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 28|新加坡 (8)
+  port: 1270
+  server: 178.83.114.53
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 33,34|新加坡2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  server: 107.149.188.44
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 28|新加坡 (9)
+  port: 11371
+  server: 178.83.114.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
   udp: true
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 32|🇸🇬 新加坡|@ripaojiedian
+  port: 11371
+  server: 178.83.114.96
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 32|🇸🇬 新加坡2|@ripaojiedian
+  port: 1270
+  server: 178.83.114.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 33|新加坡|@ripaojiedian
+  network: tcp
+  port: '11371'
+  server: 178.83.114.96
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 33|新加坡2|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 178.83.114.62
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
