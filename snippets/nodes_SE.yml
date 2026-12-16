@@ -1,9 +1,18 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 22|SE_2|1.9MB/s|M003-260806 [ed43...
+  name: 21|SE_2|1.9MB/s|M003-260806 [ed43...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
   sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 28|🇸🇪_瑞典
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.9
+  skip-cert-verify: false
+  tls: false
   type: ss
   udp: true

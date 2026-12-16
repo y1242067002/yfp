@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 22|KR国(mibei77.com 米贝节点分享)
+  name: 21|KR国(mibei77.com 米贝节点分享)
   port: 443
   reality-opts:
     public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
@@ -16,7 +16,7 @@ proxies:
   uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
 - alterId: 0
   cipher: auto
-  name: 22|🇷KR_18|357KB/s|M003-260806 [1a...
+  name: 21|🇷KR_18|357KB/s|M003-260806 [1a...
   network: ws
   packet-encoding: xudp
   port: 80
@@ -33,7 +33,7 @@ proxies:
       Host: 132.145.80.230
     path: /cctv13.m3u8
   xudp: true
-- name: 22|🇷KR_5|87KB/s|A001-260618 [6dea...
+- name: 21|🇷KR_5|87KB/s|A001-260618 [6dea...
   network: ws
   packet-encoding: xudp
   port: 25555
@@ -53,7 +53,7 @@ proxies:
   - ''
   alterId: '0'
   cipher: auto
-  name: 22|🇷KR_15|302KB/s|M003-260806 [c2...
+  name: 21|🇷KR_15|302KB/s|M003-260806 [c2...
   network: tcp
   packet-encoding: xudp
   port: 8888
@@ -67,7 +67,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 22|🇷KR_14|312KB/s|M003-260806 [cc...
+  name: 21|🇷KR_14|312KB/s|M003-260806 [cc...
   network: tcp
   packet-encoding: xudp
   port: 800
@@ -82,12 +82,47 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|韩国
+  name: 28|🇰🇷_韩国
   port: 443
   reality-opts:
     public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
     short-id: bd4d01addd9e9d51
   server: 107.149.126.53
+  servername: www.17173.com
+  skip-cert-verify: false
+  sni: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
+- name: 28|🇰🇷_韩国 (2)
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  port: 2050
+  server: 02a.seoulcitygovernment.com.ua
+  servername: 45.32.28.232
+  skip-cert-verify: false
+  sni: 45.32.28.232
+  tls: true
+  type: trojan
+  udp: true
+- name: 28|🇰🇷_韩国 (3)
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  port: 2051
+  server: 01a.seoulcityhall.com.ua
+  servername: 45.32.28.232
+  skip-cert-verify: false
+  sni: 45.32.28.232
+  tls: true
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 28|🇰🇷_韩国 (4)
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  server: 107.149.126.54
   servername: www.17173.com
   skip-cert-verify: false
   sni: www.17173.com

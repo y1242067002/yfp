@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 22,29|俄罗斯 (18)
+  name: 21|SG(mibei77.com 米贝节点分享)
   port: 443
   reality-opts:
     public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
@@ -14,7 +14,7 @@ proxies:
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: firefox
-  name: 22,29|俄罗斯 (19)
+  name: 21,28|🇷🇺_俄罗斯
   port: 443
   reality-opts:
     public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
@@ -27,9 +27,9 @@ proxies:
   type: vless
   udp: true
   uuid: 70dbe40d-1974-49ab-a293-cf6063298321
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 22,29|俄罗斯 (2)
+  name: 21,28|🇷🇺_俄罗斯 (3)
   port: 443
   reality-opts:
     public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
@@ -43,7 +43,7 @@ proxies:
   udp: true
   uuid: 81d0613c-8ffe-4771-bc1a-0a04224e8fc0
 - client-fingerprint: firefox
-  name: 22,29|俄罗斯 (10)
+  name: 21,28|🇷🇺_俄罗斯 (7)
   port: 443
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
@@ -56,7 +56,7 @@ proxies:
   type: vless
   udp: true
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (8)
+- name: 21|RU俄罗斯(mibei77.com 米贝节点分享) (8)
   network: ws
   port: 443
   server: 104.16.10.72
@@ -70,7 +70,7 @@ proxies:
   ws-opts:
     path: /tyxyws
 - client-fingerprint: chrome
-  name: 22,29|荷兰
+  name: 21,28|🇳🇱_荷兰 (17)
   network: ws
   port: 443
   server: 91.201.115.156
@@ -88,7 +88,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: safari
-  name: 22,29|俄罗斯 (12)
+  name: 21|RU俄罗斯(mibei77.com 米贝节点分享) (11)
   network: ws
   port: 443
   server: 168.113.137.79
@@ -106,7 +106,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: 22,29|俄罗斯 (11)
+  name: 21|RU俄罗斯(mibei77.com 米贝节点分享) (12)
   network: ws
   port: 443
   server: ridge79.nookandladle.xyz
@@ -121,69 +121,8 @@ proxies:
     headers:
       Host: ridge79.nookandladle.xyz
     path: /api/ridge/r79-nl
-- name: 28|2@oneclickvpnkeys
-  password: ce72a1ed-d74d-4e2c-9114-9633760a18a8
-  port: 54183
-  server: 189.74.114.201
-  sni: api.willowferry.top
-  tls: false
-  type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|俄罗斯 (6)
-  port: 443
-  reality-opts:
-    public-key: HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE
-  server: ug6luxsp.edgecdn.pro
-  servername: wl3.milas.top
-  skip-cert-verify: false
-  sni: wl3.milas.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: c84c315a-30a1-4080-9db7-9a2bcdaf72b2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 29|俄罗斯 (13)
-  port: 443
-  reality-opts:
-    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
-    short-id: 843f1527bf032568
-  server: 157.22.192.233
-  servername: www.wildberries.ru
-  skip-cert-verify: false
-  sni: www.wildberries.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
-- name: 29|俄罗斯 (20)
-  port: 443
-  server: 136.148.83.71
-  servername: wccfu-ru-79dc.my-fade.cloud
-  skip-cert-verify: false
-  sni: wccfu-ru-79dc.my-fade.cloud
-  tls: true
-  type: vless
-  udp: true
-  uuid: 00000000-0000-0001-0000-000000000000
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 29|俄罗斯 (21)
-  port: 443
-  reality-opts:
-    public-key: ukJb1wFr6WnPwL2PT4eIW93lGE2-O9EKtYbD8ivXDyA
-    short-id: 1ecc12817511df58
-  server: 188.120.250.121
-  servername: www.asus.com
-  skip-cert-verify: false
-  sni: www.asus.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2f50905e-e9a7-4593-93d6-e9c4e8d18f11
 - auth: 41edb44c8e
-  name: 35|RU_1|3.2MB/s
+  name: 34|RU_1|3.2MB/s
   password: 41edb44c8e
   port: 11592
   server: 103.88.243.142
