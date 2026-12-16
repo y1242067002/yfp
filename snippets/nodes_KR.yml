@@ -1,25 +1,51 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 21|🇷KR韩国
+  name: 22|🇷KR_18|357KB/s|M003-260806 [1a...
   network: ws
-  port: 16616
-  server: dp8yk.xiaoyan.io
+  packet-encoding: xudp
+  port: 80
+  server: 132.145.80.230
+  servername: 132.145.80.230
   skip-cert-verify: false
+  sub_tag: M003-260806
   tls: false
   type: vmess
   udp: true
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   ws-opts:
     headers:
-      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-    path: /
-- name: 32,33|韩国2|@ripaojiedian
+      Host: 132.145.80.230
+    path: /cctv13.m3u8
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 22|🇷KR_15|302KB/s|M003-260806 [c2...
   network: tcp
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27190
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  packet-encoding: xudp
+  port: 8888
+  server: 146.56.112.110
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
   udp: true
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR_14|312KB/s|M003-260806 [cc...
+  network: tcp
+  packet-encoding: xudp
+  port: 800
+  server: 129.154.61.196
+  servername: 129.154.61.196
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  xudp: true

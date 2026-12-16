@@ -1,199 +1,8 @@
 proxies:
-- name: 21|JP丨yoyapai.com
-  network: ws
-  port: 443
-  server: 89.125.244.28
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  sni: notls.lukongtou.eu.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- name: 21|🇯🇵JP日本節點丨yoyapai.com (2)
-  network: ws
-  port: 443
-  server: 154.197.88.253
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  sni: notls.lukongtou.eu.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 21|🇵JP日本丨yoyapai.com
-  port: 443
-  reality-opts:
-    public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
-    short-id: 825d392c67e4
-  server: 2.27.27.64
-  servername: jp.musicwave.net
-  skip-cert-verify: false
-  sni: jp.musicwave.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
-- name: 21|🇯🇵JP日本丨yoyapai.com (2)
-  network: ws
-  port: 18122
-  server: 155.248.168.35
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  sni: notls.lukongtou.eu.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- name: 21|🇯🇵JP日本丨yoyapai.com (3)
-  network: ws
-  port: 11424
-  server: 38.47.96.220
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  sni: notls.lukongtou.eu.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 21|JP日本丨yoyapai.com
-  port: 443
-  reality-opts:
-    public-key: d1LjsQHtTCj7kHx2LHFisVDPc_xOtKnugy5YRFKXqUs
-    short-id: '39'
-  server: 64.176.62.54
-  servername: www.amazon.com
-  skip-cert-verify: false
-  sni: www.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 12e35bfe-1e79-4cf1-8a8e-22a242e97408
-- cipher: aes-256-gcm
-  name: 21|🇵JP日本丨yoyapai.com (4)
-  password: '!!str 123456'
-  port: 5555
-  server: 47.91.15.175
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 21|JP日本(mibei77.com 米贝节点分享)_2
-  network: ws
-  port: 443
-  server: 62.106.70.68
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  sni: jp3.yohototo.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- name: 21|JP日本(mibei77.com 米贝节点分享) (2)
-  network: ws
-  port: 443
-  server: 13.196.179.169
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  sni: jp3.yohototo.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: SJbu3BwzPpQdDbMxyRBQmevaj
-  name: 21|JP日本(mibei77.com 米贝节点分享) (3)
-  network: grpc
-  port: 443
-  server: f0.w-2.de5.net
-  servername: f0.w-2.de5.net
-  skip-cert-verify: false
-  sni: f0.w-2.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 21|JP日本(mibei77.com 米贝节点分享) (4)
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  server: 172.81.96.210
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 21|JP日本(mibei77.com 米贝节点分享) (5)
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.2.39
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ac7cf1b1-15bd-415f-b2ad-d89c1dedc6d8
-- name: 21|JP日本(mibei77.com 米贝节点分享) (6)
-  network: ws
-  port: 443
-  server: 5.104.83.202
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  sni: jp3.yohototo.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 27275890f08a
-  name: 21,28|塞舌尔 (20)
+  name: 22,29|塞舌尔 (20)
   network: grpc
   port: 443
   reality-opts:
@@ -208,7 +17,7 @@ proxies:
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - client-fingerprint: firefox
-  name: 21,28|瑞典 (4)
+  name: 22,29|瑞典 (4)
   port: 443
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
@@ -221,9 +30,38 @@ proxies:
   type: vless
   udp: true
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- client-fingerprint: firefox
+  name: 22,29|塞舌尔 (15)
+  port: 443
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  server: 196.196.148.85
+  servername: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  sni: 5d0319t.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 22|JP(mibei77.com 米贝节点分享)
+  network: ws
+  port: 443
+  server: 62.106.70.68
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  sni: jp3.yohototo.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 21|JP日本(mibei77.com 米贝节点分享) (2)_2
+  name: 22|JP日本(mibei77.com 米贝节点分享) (2)
   port: 443
   reality-opts:
     public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
@@ -237,7 +75,7 @@ proxies:
   udp: true
   uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
 - cipher: chacha20-ietf-poly1305
-  name: 21|JP_3|144KB/s|M003-260806 [3d67...
+  name: 22|JP_3|144KB/s|M003-260806 [3d67...
   password: r711ALsXTIQgmPTvUCqVkw
   port: 1081
   server: jp.sth-outline.giize.com
@@ -245,7 +83,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 21|🇯🇵JP_1|139KB/s|A004-260618 [72...
+  name: 22|🇯🇵JP_1|139KB/s|A004-260618 [72...
   password: '!!str 123456'
   port: 5555
   server: 8.209.196.11
@@ -253,14 +91,14 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 21|🇵JP_2|108KB/s|M003-260806 [87c...
+  name: 22|🇵JP_2|108KB/s|M003-260806 [87c...
   password: fuckfuckxjpgfw
   port: 8087
   server: 54.64.16.147
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 21|🇵JP_4|83KB/s|M003-260806 [ecde...
+- name: 22|🇵JP_4|83KB/s|M003-260806 [ecde...
   network: ws
   packet-encoding: xudp
   port: 443
@@ -278,23 +116,300 @@ proxies:
         Gecko) Chrome/51.0.2704.106 Safari/537.36
     path: /tyxyws
   xudp: true
-- name: 26|🇯🇵 13@exclavevpn
+- cipher: aes-256-gcm
+  name: 22|🇵JP_32|344KB/s|M003-260806 [06...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.9.41
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_10|355KB/s|A004-260618 [21...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.197.190
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_49|361KB/s|A004-260618 [2...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.4.158
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_37|225KB/s|M003-260806 [2...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.9.142
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: 22|🇯🇵JP_34|337KB/s|A004-260618 [2...
+  password: amazonskr05
+  port: 443
+  server: 13.114.133.3
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_4|192KB/s|B007-260618 [302...
+  password: 3eOFeNssde7PYYMv
+  port: 443
+  server: 84.247.155.196
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_15|74KB/s|B007-260618 [43...
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_47|330KB/s|M003-260806 [4...
+  password: '!!str 123456'
+  port: 5555
+  server: 47.91.18.202
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_24|254KB/s|A001-260618 [58...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.18.167
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_52|351KB/s|M003-260806 [58...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.3.83
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 22|🇵JP_17|162KB/s|K001-260618 [59...
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  udp: true
+  username: tB4vN7qP
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_29|315KB/s|B007-260618 [5...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.8.185
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_33|316KB/s|A001-260618 [6...
+  password: '!!str 123456'
+  port: 5555
+  server: 47.74.18.249
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_30|357KB/s|M003-260806 [6...
+  password: '!!str 123456'
+  port: 5555
+  server: 47.245.54.15
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 22|🇯🇵JP_40|206KB/s|M003-260806 [7...
+  network: ws
+  packet-encoding: xudp
+  port: 26418
+  server: 154.31.112.237
+  servername: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4a98013d-7ccb-477b-b613-39a3cff12144
+  ws-opts:
+    headers:
+      Host: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- name: 22|🇯🇵JP_21|199KB/s|R002-260618 [7...
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  sni: jpgmo102-cdn-route.couldflare-cdn.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_25|148KB/s|A001-260618 [7...
+  password: '!!str 123456'
+  port: 6666
+  server: 8.216.7.10
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_51|374KB/s|B007-260618 [8...
+  password: '!!str 123456'
+  port: 6666
+  server: 8.216.17.86
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_11|319KB/s|A004-260618 [9...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.198.176
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 22|🇵JP_16|288KB/s|B007-260618 [af...
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  skip-cert-verify: true
+  sni: logical-kodiak.otter826.click
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+- name: 22|🇵JP_22|126KB/s|R002-260618 [bf...
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: x0dM1dTw
+- cipher: aes-256-gcm
+  name: 22|🇵JP_36|194KB/s|M003-260806 [c1...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.211.129.80
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 22|🇵JP_53|113KB/s|R002-260618 [c8...
+  password: 'null'
+  port: 443
+  server: fan.571589.xyz
+  sni: fan.571589.xyz
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- client-fingerprint: chrome
+  encryption: none
+  name: 22|🇯🇵JP_41|144KB/s|M003-260806 [d...
+  network: ws
+  packet-encoding: xudp
+  port: 28863
+  server: 129.153.71.28
+  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4f1f5604-a256-4432-a477-52c3dce7dded
+  ws-opts:
+    headers:
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  name: 22|🇯🇵JP_43|205KB/s|M003-260806 [d...
+  network: ws
+  packet-encoding: xudp
+  port: 57554
+  server: 203.137.165.164
+  servername: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: fb4c1c39-2204-43bb-853c-f8579a77feb4
+  ws-opts:
+    headers:
+      Host: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/66.0.3359.117 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_5|315KB/s|M003-260806 [de...
+  password: '!!str 123456'
+  port: 5555
+  server: 47.74.27.11
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_31|335KB/s|M003-260806 [f7...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.249.205
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 22|🇵JP_44|202KB/s|R002-260618 [fb...
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: paZFN3JA
+- encryption: none
+  name: 22|🇯🇵JP_50|111KB/s|B004-260618 [f...
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 43.170.8.95
+  servername: jp3.yohototo.top
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/49.0.2623.110 Safari/537.36
+    path: /tyxyws
+  xudp: true
+- name: 27|🇯🇵 13@exclavevpn
   password: Qgzr9bt3Mk1I7JBPePZa1Q==
   port: 16888
   server: 8.209.253.145
   sni: 8.209.253.145
   tls: false
   type: hysteria2
-- name: 26|🇯🇵 10@exclavevpn
-  password: ae0bdd0d-4269-40df-a263-d3bbebb21ab0
-  port: 3488
-  server: 135.149.36.252
-  skip-cert-verify: true
-  sni: admin.blob.core.windows.net
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
-  name: 28|日期：12-15
+  name: 29|日期：12-15
   network: ws
   port: 443
   server: 103.107.53.42
@@ -311,7 +426,7 @@ proxies:
     path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 28|日本
+  name: 29|日本
   port: 443
   reality-opts:
     public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
@@ -326,7 +441,7 @@ proxies:
   uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 28|日本 (2)
+  name: 29|日本 (2)
   port: 443
   reality-opts:
     public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
@@ -341,7 +456,7 @@ proxies:
   uuid: d965e537-4647-4861-8e1e-186c8361c78d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 28|日本 (3)
+  name: 29|日本 (3)
   port: 25680
   reality-opts:
     public-key: hARhHGV09mnEUWA1a7pG6_K4lztUhKCK3iGeboGGP2g
@@ -355,7 +470,7 @@ proxies:
   udp: true
   uuid: 1352e8ba-4a1f-4aa2-ad31-47d43bd38a36
 - client-fingerprint: chrome
-  name: 32|🇯🇵 日本3|@ripaojiedian
+  name: 33|🇯🇵 日本3|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -375,7 +490,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: 32|🇯🇵 日本4|@ripaojiedian
+  name: 33|🇯🇵 日本4|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -395,7 +510,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: 32|🇯🇵 日本1|@ripaojiedian
+  name: 33|🇯🇵 日本1|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -415,7 +530,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: 32|🇯🇵 日本2|@ripaojiedian
+  name: 33|🇯🇵 日本2|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -435,23 +550,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 32,33|日本|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.1.36
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: d965e537-4647-4861-8e1e-186c8361c78d
-- client-fingerprint: chrome
-  name: 32|🇯🇵 日本5|@ripaojiedian
+  name: 33|🇯🇵 日本5|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -471,8 +570,28 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
+  name: 33|🇯🇵 日本|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  server: 139.162.91.235
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
   flow: ''
-  name: 33|日本3|@ripaojiedian
+  name: 34|日本3|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -489,7 +608,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 33|日本4|@ripaojiedian
+  name: 34|日本4|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -506,7 +625,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 33|日本1|@ripaojiedian
+  name: 34|日本1|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -523,7 +642,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 33|日本2|@ripaojiedian
+  name: 34|日本2|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -540,7 +659,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 33|日本5|@ripaojiedian
+  name: 34|日本5|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -551,6 +670,23 @@ proxies:
   tls: false
   type: vless
   uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- client-fingerprint: chrome
+  flow: ''
+  name: 34|日本|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  server: 139.162.91.235
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
   ws-opts:
     headers:
       Host: itunes.apple.com
