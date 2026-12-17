@@ -1,49 +1,65 @@
 proxies:
-- cipher: aes-256-gcm
-  name: 21|🇭CH_1|2.4MB/s|A001-260618 [28f...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.75
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 21|🇨🇭CH_4|77KB/s|M003-260806 [54e...
-  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
-  port: 48048
-  server: 184.174.69.147
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 21|🇨CH_3|117KB/s|A004-260618 [cd1...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-ch3479.shopingggg.ir
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 21,34|🇭CH_2|2.3MB/s|K001-260618
-  password: ''
-  port: 9443
-  server: 149.88.27.33
-  skip-cert-verify: true
-  sub_tag: K001-260618
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 22|🇭CH丨yoyapai.com
+  port: 8443
+  reality-opts:
+    public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
+    short-id: e3d38cee79d4f94c
+  server: 45.195.137.219
+  servername: storage.yandex.net
+  skip-cert-verify: false
+  sni: storage.yandex.net
   tls: true
-  type: http
+  type: vless
   udp: true
-  username: ''
-  x-toolall-mihomo: true
-- cipher: chacha20-ietf-poly1305
-  name: 21|🇭CH_1|135KB/s|A004-260618 [f1b...
-  password: ncIkubmoDGslAA
+  uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 22|🇨🇭CH瑞士丨yoyapai.com (2)
+  port: 8443
+  reality-opts:
+    public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
+    short-id: e3d38cee79d4f94c
+  server: 45.195.137.119
+  servername: storage.yandex.net
+  skip-cert-verify: false
+  sni: storage.yandex.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 22|🇨CH瑞士丨yoyapai.com (3)
+  port: 8443
+  reality-opts:
+    public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
+    short-id: e3d38cee79d4f94c
+  server: 45.195.137.109
+  servername: storage.yandex.net
+  skip-cert-verify: false
+  sni: storage.yandex.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
+- client-fingerprint: firefox
+  name: 22|瑞士(mibei77.com 米贝节点分享)
   port: 443
-  server: leviko-ch6289.shopingggg.ir
-  sub_tag: A004-260618
-  type: ss
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  server: 71b840t.de40.hopnode.icu
+  servername: 71b840t.de40.hopnode.icu
+  skip-cert-verify: false
+  sni: 71b840t.de40.hopnode.icu
+  tls: true
+  type: vless
   udp: true
+  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
 - cipher: aes-256-gcm
-  name: 21|🇨CH_17|761KB/s|A004-260618 [08...
+  name: 22|🇨CH_17|761KB/s|A004-260618 [08...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: leviko-ch3523.shopingggg.ir
@@ -51,18 +67,26 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 21|🇭CH_16|110KB/s|M003-260806 [12...
+  name: 22|🇨CH_16|110KB/s|M003-260806 [12...
   password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
   port: 48048
   server: 184.174.69.147
   sub_tag: M003-260806
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 22|🇭CH_1|2.4MB/s|A001-260618 [28f...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.75
+  sub_tag: A001-260618
+  type: ss
+  udp: true
 - alpn:
   - h2
   client-fingerprint: chrome
   encryption: none
-  name: 21|🇭CH_15|352KB/s|B007-260618 [44...
+  name: 22|🇭CH_15|352KB/s|B007-260618 [44...
   network: xhttp
   packet-encoding: xudp
   port: 8010
@@ -79,7 +103,7 @@ proxies:
     path: /xh
   xudp: true
 - cipher: aes-256-gcm
-  name: 21|🇨🇭CH_6|1.6MB/s|B007-260618 [4c...
+  name: 22|🇨🇭CH_6|1.6MB/s|B007-260618 [4c...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.189
@@ -87,7 +111,15 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 21|🇨CH_12|151KB/s|M003-260806 [75...
+  name: 22|🇨🇭CH_4|77KB/s|M003-260806 [54e...
+  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+  port: 48048
+  server: 184.174.69.147
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 22|🇨CH_6|74KB/s|M003-260806 [7584...
   password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
   port: 48048
   server: lists.damnsanket.link
@@ -95,7 +127,7 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 21|CH_5|263KB/s|B007-260618 [a686...
+  name: 22|CH_5|263KB/s|B007-260618 [a686...
   password: ncIkubmoDGslAA
   port: 443
   server: 208.69.78.133
@@ -103,15 +135,42 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 21|CH_18|143KB/s|A004-260618 [d33...
+  name: 22|CH_18|143KB/s|A004-260618 [d33...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: leviko-ch3835.shopingggg.ir
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 22,35|🇭CH_2|2.3MB/s|K001-260618
+  password: ''
+  port: 9443
+  server: 149.88.27.33
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (3)
+  name: 22|🇭CH_2|201KB/s|A001-260618 [999...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.104
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 22|CH_5|209KB/s|M003-260806 [e048...
+  password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
+  port: 48048
+  server: lists.damnsanket.link
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 29|🇨🇭_瑞士 (3)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.110
@@ -120,7 +179,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (4)
+  name: 29|🇨🇭_瑞士 (4)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.76
@@ -129,7 +188,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (5)
+  name: 29|🇨🇭_瑞士 (5)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.90
@@ -138,7 +197,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (6)
+  name: 29|🇨🇭_瑞士 (6)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.117
@@ -147,7 +206,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (7)
+  name: 29|🇨🇭_瑞士 (7)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.50.214.2
@@ -156,7 +215,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (8)
+  name: 29|🇨🇭_瑞士 (8)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.78
@@ -165,7 +224,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (9)
+  name: 29|🇨🇭_瑞士 (9)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.82
@@ -174,7 +233,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (10)
+  name: 29|🇨🇭_瑞士 (10)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.50.214.4
@@ -183,7 +242,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (11)
+  name: 29|🇨🇭_瑞士 (11)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.3
@@ -192,7 +251,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (12)
+  name: 29|🇨🇭_瑞士 (12)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.134
@@ -201,7 +260,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (13)
+  name: 29|🇨🇭_瑞士 (13)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.89
@@ -210,7 +269,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (14)
+  name: 29|🇨🇭_瑞士 (14)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.50.214.5
@@ -219,7 +278,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇨🇭_瑞士 (15)
+  name: 29|🇨🇭_瑞士 (15)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.116
@@ -228,7 +287,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: firefox
-  name: 34|CH_1|1.3MB/s
+  name: 35|CH_1|1.3MB/s
   network: tcp
   port: 443
   reality-opts:
@@ -241,7 +300,7 @@ proxies:
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - cipher: aes-256-cfb
-  name: 35|[SS] 🇨🇭 _CH_瑞士
+  name: 36|[SS] 🇨🇭 _CH_瑞士
   password: asdKkaskJKfnsa
   port: 80
   server: 84.17.53.163

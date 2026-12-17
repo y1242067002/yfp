@@ -1,73 +1,63 @@
 proxies:
-- alpn:
-  - h3
-  name: 21|🇫🇷FR_17|731KB/s|M003-260806 [1...
+- client-fingerprint: chrome
+  name: 22|FR法丨yoyapai.com
   network: ws
-  password: bpb-trojan
+  password: humanity
   port: 443
-  server: singapore.com
+  server: 104.18.152.152
+  servername: www.ignitelimit.com
   skip-cert-verify: false
-  sni: kargar001.pages.dev
-  sub_tag: M003-260806
+  sni: www.ignitelimit.com
+  tls: true
   type: trojan
   udp: true
   ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.106 Safari/537.36
-    max-early-data: 2560
-    path: /tr
-- cipher: aes-256-gcm
-  name: 21|🇫🇷FR_5|277KB/s|A001-260618 [34...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 21|🇫🇷FR_18|922KB/s|M003-260806 [4...
+    path: /assignment
+- client-fingerprint: chrome
+  name: 22|🇫🇷FR法丨yoyapai.com
   network: ws
-  password: f808e7f9-ec34-43df-8ef1-e6945a0cd61a
-  port: 2096
-  server: 188.114.97.0
-  skip-cert-verify: false
-  sni: x-ui.proton13851377.workers.dev
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.75 Safari/537.36
-    max-early-data: 2560
-    path: /files/readme/proxyip=188.166.27.250
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 21|🇫🇷FR_8|484KB/s|M003-260806 [e7...
-  network: ws
-  password: bpb-trojan
+  password: humanity
   port: 443
-  server: 104.26.4.57
+  server: 104.18.152.50
+  servername: www.ignitelimit.com
   skip-cert-verify: false
-  sni: kargar001.pages.dev
-  sub_tag: M003-260806
+  sni: www.ignitelimit.com
+  tls: true
   type: trojan
   udp: true
   ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
+    path: /assignment
+- client-fingerprint: chrome
+  name: 22|🇫🇷FR法丨yoyapai.com (2)
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.18.152.77
+  servername: www.ignitelimit.com
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /assignment
+- name: 22|FR法国丨yoyapai.com
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.16.174.36
+  servername: www.ignitelimit.com
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
     headers:
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    max-early-data: 2560
-    path: /tr
+      Host: www.ignitelimit.com
+    path: /assignment
 - cipher: aes-256-gcm
-  name: 21|🇫🇷FR_15|2.2MB/s|M003-260806 [0...
+  name: 22|🇫🇷FR_4|119KB/s|M003-260806 [01...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
@@ -76,7 +66,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 21|🇫🇷FR_52|3.0MB/s|A004-260618 [3...
+  name: 22|🇫🇷FR_52|3.0MB/s|A004-260618 [3...
   network: raw
   packet-encoding: xudp
   port: 1270
@@ -90,16 +80,24 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
-  name: 21|🇷FR_24|529KB/s|B007-260618 [33...
+  name: 22|🇷FR_24|529KB/s|B007-260618 [33...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.137.99.183
   sub_tag: B007-260618
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 22|🇫🇷FR_1|123KB/s|A001-260618 [34...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  sub_tag: A001-260618
+  type: ss
+  udp: true
 - alpn:
   - http/1.1
-  name: 21|🇫🇷FR_63|295KB/s|M003-260806 [3...
+  name: 22|🇫🇷FR_63|295KB/s|M003-260806 [3...
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 443
@@ -116,7 +114,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 21|🇫🇷FR_40|331KB/s|A004-260618 [3...
+  name: 22|🇫🇷FR_40|331KB/s|A004-260618 [3...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -130,7 +128,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
-  name: 21|🇷FR_110|2.3MB/s|A004-260618 [4...
+  name: 22|🇷FR_110|2.3MB/s|A004-260618 [4...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: leviko-fr1451.shopingggg.ir
@@ -139,7 +137,7 @@ proxies:
   udp: true
 - alterId: '0'
   cipher: auto
-  name: 21|🇷FR_31|3.2MB/s|B007-260618 [55...
+  name: 22|🇷FR_31|3.2MB/s|B007-260618 [55...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -154,7 +152,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 21|🇫🇷FR_35|1.5MB/s|A004-260618 [7...
+  name: 22|🇫🇷FR_35|1.5MB/s|A004-260618 [7...
   network: raw
   packet-encoding: xudp
   port: 1270
@@ -170,7 +168,7 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 21|🇷FR_62|886KB/s|M003-260806 [7d...
+  name: 22|🇷FR_36|257KB/s|M003-260806 [7d...
   network: ws
   password: bpb-trojan
   port: 443
@@ -188,7 +186,7 @@ proxies:
     max-early-data: 2560
     path: /tr
 - cipher: aes-256-gcm
-  name: 21|🇷FR_28|2.2MB/s|M003-260806 [84...
+  name: 22|🇷FR_3|569KB/s|M003-260806 [84b...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.142
@@ -196,7 +194,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 21|🇫🇷FR_19|696KB/s|M003-260806 [8...
+  name: 22|🇫🇷FR_19|696KB/s|M003-260806 [8...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.175
@@ -205,7 +203,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 21|🇫🇷FR_53|2.1MB/s|A004-260618 [b...
+  name: 22|🇫🇷FR_53|2.1MB/s|A004-260618 [b...
   network: raw
   packet-encoding: xudp
   port: 1270
@@ -221,7 +219,7 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 21|🇷FR_61|237KB/s|M003-260806 [b5...
+  name: 22|🇷FR_61|237KB/s|M003-260806 [b5...
   network: ws
   password: bpb-trojan
   port: 443
@@ -239,7 +237,7 @@ proxies:
     max-early-data: 2560
     path: /tr
 - cipher: chacha20-ietf-poly1305
-  name: 21|🇫🇷FR_27|176KB/s|S004-260618 [c...
+  name: 22|🇫🇷FR_27|176KB/s|S004-260618 [c...
   password: ySGkGhr2sKHV
   port: 443
   server: 23.162.152.245
@@ -248,7 +246,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 21|🇫🇷FR_36|1.5MB/s|A004-260618 [d...
+  name: 22|🇫🇷FR_36|1.5MB/s|A004-260618 [d...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -262,15 +260,85 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
-  name: 21|🇫🇷FR_30|2.3MB/s|A001-260618 [e...
+  name: 22|🇫🇷FR_30|2.3MB/s|A001-260618 [e...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
   sub_tag: A001-260618
   type: ss
   udp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 22|🇫🇷FR_8|484KB/s|M003-260806 [e7...
+  network: ws
+  password: bpb-trojan
+  port: 443
+  server: 104.26.4.57
+  skip-cert-verify: false
+  sni: kargar001.pages.dev
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3)
+        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    max-early-data: 2560
+    path: /tr
+- alterId: 0
+  cipher: auto
+  name: 22|🇫🇷FR_11|1.8MB/s|A004-260618 [a...
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 46.105.222.155
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: 22|🇫🇷FR_26|801KB/s|M003-260806 [d...
+  network: ws
+  password: xhl549341
+  port: 443
+  server: cf.090227.xyz
+  skip-cert-verify: false
+  sni: tro.baiyi.cloudns.org
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.103 Safari/537.36
+    path: /
+- alpn:
+  - h3
+  name: 22|🇷FR_46|718KB/s|B004-260618 [fb...
+  network: ws
+  password: bpb-trojan
+  port: 443
+  server: singapore.com
+  skip-cert-verify: false
+  sni: kargar001.pages.dev
+  sub_tag: B004-260618
+  type: trojan
+  udp: true
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.89 Safari/537.36
+    max-early-data: 2560
+    path: /tr
 - cipher: aes-256-gcm
-  name: 28|🇫🇷_法国 (3)
+  name: 29|🇫🇷_法国 (3)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.55
@@ -279,7 +347,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇫🇷_法国 (4)
+  name: 29|🇫🇷_法国 (4)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.134.244
@@ -288,7 +356,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇫🇷_法国 (5)
+  name: 29|🇫🇷_法国 (5)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.191
@@ -297,7 +365,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇫🇷_法国 (6)
+  name: 29|🇫🇷_法国 (6)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.121
@@ -306,7 +374,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇫🇷_法国 (7)
+  name: 29|🇫🇷_法国 (7)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.201
@@ -315,7 +383,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇫🇷_法国 (8)
+  name: 29|🇫🇷_法国 (8)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 162.19.28.118
@@ -324,7 +392,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇫🇷_法国 (9)
+  name: 29|🇫🇷_法国 (9)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.142
@@ -333,7 +401,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇫🇷_法国 (10)
+  name: 29|🇫🇷_法国 (10)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.65
@@ -342,7 +410,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇫🇷_法国 (11)
+  name: 29|🇫🇷_法国 (11)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.46
@@ -351,7 +419,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 28|🇫🇷_法国 (12)
+  name: 29|🇫🇷_法国 (12)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.250
@@ -360,7 +428,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-cfb
-  name: 35|[SS] 🇫🇷 _FR_法国
+  name: 36|[SS] 🇫🇷 _FR_法国
   password: asdKkaskJKfnsa
   port: 443
   server: 51.158.54.209

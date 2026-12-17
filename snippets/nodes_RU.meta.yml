@@ -1,6 +1,88 @@
 proxies:
+- cipher: aes-256-gcm
+  name: 22|🇺_RU俄羅斯丨yoyapai.com
+  password: 895b4b796a357570
+  port: 10910
+  server: 176.32.35.51
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇷🇺_RU俄羅斯丨yoyapai.com (2)
+  password: 895b4b796a357570
+  port: 10916
+  server: 176.32.35.51
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇷🇺_RU俄羅斯丨yoyapai.com (3)
+  password: bdb313adf74c2ede
+  port: 20188
+  server: 195.133.5.207
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 22|🇷🇺 RU俄斯丨yoyapai.com
+  port: 443
+  reality-opts:
+    public-key: y9hgkaFKFTgKL5PHsksGNKuSrd7jBysJ6rBHktu2k1o
+    short-id: 6ba85179e30d4fc2
+  server: 213.226.112.19
+  servername: id.pervye.ru
+  skip-cert-verify: false
+  sni: id.pervye.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: de34642f-21d7-49d2-a8ff-aad30750a929
 - client-fingerprint: chrome
-  name: 21|SG(mibei77.com 米贝节点分享)
+  flow: xtls-rprx-vision
+  name: 22|🇺RU俄罗斯丨yoyapai.com
+  port: 2027
+  reality-opts:
+    public-key: ISa-DZOI4LRRb9DHMFYm5oFqBXDjYzz0hVWUfWvzLmo
+    short-id: dc8109baf0f607ea
+  server: 78.159.247.253
+  servername: storage.yandex.net
+  skip-cert-verify: false
+  sni: storage.yandex.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 851ed0d8-a37b-452d-8ef2-5b6c2d28a060
+- client-fingerprint: random
+  grpc-opts:
+    grpc-service-name: ru-api
+  name: 22|🇺RU俄罗斯丨yoyapai.com (2)
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: aYz4_13W8gtAXGBrWeqJXtExahAJ9kUPDapqeyAlYCk
+  server: 93.188.184.150
+  servername: ru-1-2.unturned-rust-dead.lol
+  skip-cert-verify: false
+  sni: ru-1-2.unturned-rust-dead.lol
+  tls: true
+  type: vless
+  udp: true
+  uuid: c6e3c24c-ce20-4ad5-8c8c-68cb05890ea8
+- cipher: aes-256-gcm
+  name: 22|🇺 RU俄斯丨yoyapai.com
+  password: 7e1dd4c55bf85da5
+  port: 30129
+  server: 212.192.13.91
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 22|SG新加坡(mibei77.com 米贝节点分享)
   port: 443
   reality-opts:
     public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
@@ -14,7 +96,7 @@ proxies:
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: firefox
-  name: 21|RU俄罗斯(mibei77.com 米贝节点分享) (3)
+  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (3)
   port: 443
   reality-opts:
     public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
@@ -29,7 +111,7 @@ proxies:
   uuid: 70dbe40d-1974-49ab-a293-cf6063298321
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 21|RU俄罗斯(mibei77.com 米贝节点分享) (9)
+  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (9)
   port: 443
   reality-opts:
     public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
@@ -43,7 +125,7 @@ proxies:
   udp: true
   uuid: 81d0613c-8ffe-4771-bc1a-0a04224e8fc0
 - client-fingerprint: chrome
-  name: 21|US美国(mibei77.com 米贝节点分享) (9)
+  name: 22|US美国(mibei77.com 米贝节点分享) (9)
   port: 443
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
@@ -56,7 +138,7 @@ proxies:
   type: vless
   udp: true
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- name: 21|RU俄罗斯(mibei77.com 米贝节点分享) (8)
+- name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (8)
   network: ws
   port: 443
   server: 104.16.10.72
@@ -70,7 +152,7 @@ proxies:
   ws-opts:
     path: /tyxyws
 - client-fingerprint: chrome
-  name: 21,28|🇳🇱_荷兰 (12)
+  name: 22,29|🇳🇱_荷兰 (12)
   network: ws
   port: 443
   server: 91.201.115.156
@@ -88,7 +170,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: safari
-  name: 21|RU俄罗斯(mibei77.com 米贝节点分享) (11)
+  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (11)
   network: ws
   port: 443
   server: 168.113.137.79
@@ -106,7 +188,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: 21|RU俄罗斯(mibei77.com 米贝节点分享) (12)
+  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (12)
   network: ws
   port: 443
   server: ridge79.nookandladle.xyz
@@ -123,7 +205,7 @@ proxies:
     path: /api/ridge/r79-nl
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 28|🇷🇺_俄罗斯
+  name: 29|🇷🇺_俄罗斯
   port: 443
   reality-opts:
     public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
@@ -137,7 +219,7 @@ proxies:
   udp: true
   uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
 - auth: 41edb44c8e
-  name: 34|RU_1|3.2MB/s
+  name: 35|RU_1|3.2MB/s
   password: 41edb44c8e
   port: 11592
   server: 103.88.243.142
