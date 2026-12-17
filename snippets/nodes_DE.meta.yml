@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 21,28|🇩🇪_德国 (4)
+  name: 21|DE(mibei77.com 米贝节点分享)
   port: 443
   reality-opts:
     public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
@@ -17,7 +17,7 @@ proxies:
 - client-fingerprint: edge
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-  name: 21,28|🇩🇪_德国 (6)
+  name: 21|DE德国(mibei77.com 米贝节点分享) (3)
   network: grpc
   port: 443
   reality-opts:
@@ -856,52 +856,68 @@ proxies:
     headers:
       Host: orbylume.my.to
     path: /tvpn-trojan/bg
-- client-fingerprint: chrome
-  name: 28|🇩🇪_德国 (3)
-  network: ws
-  port: 443
-  server: 5.75.159.159
-  servername: testas.hspro.xyz
-  skip-cert-verify: false
-  sni: testas.hspro.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 27f173b9-dccb-4f67-858a-a728bc26f1b1
-  ws-opts:
-    headers:
-      Host: testas.hspro.xyz
-    path: /vless-ws
-- client-fingerprint: chrome
-  name: 28|🇩🇪_德国 (10)
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  name: 28|🇩🇪_德国 (6)
   network: ws
   port: 8443
-  server: 31.77.219.26
-  servername: iok.yunn.me
+  server: 51.195.60.99
+  servername: 1.proxy2.us.ci.
   skip-cert-verify: false
-  sni: iok.yunn.me
+  sni: 1.proxy2.us.ci.
   tls: true
   type: vless
   udp: true
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
   ws-opts:
     headers:
-      Host: iok.yunn.me
-    path: /
+      Host: 1.proxy2.us.ci.
+    path: /?ed=2560
 - client-fingerprint: chrome
-  name: 28|🇩🇪_德国 (7)
-  port: 9053
+  flow: xtls-rprx-vision
+  name: 28|🇩🇪_德国
+  port: 52014
   reality-opts:
-    public-key: sx3DoHxeStGE2ZaYTUMU2FVqk7X1wmTMYqNTgqqHliY
-    short-id: 9ef61e7bb420a318
-  server: xn-free.onlinernet.ir
-  servername: www.hetzner.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 64.204.147.124
+  servername: cloudflare.com
   skip-cert-verify: false
-  sni: www.hetzner.com
+  sni: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 16079c57-b94d-4e4a-b974-538acdb8f23a
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 28|🇩🇪_德国 (2)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.141.106
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 28|🇩🇪_德国 (3)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.216.242.9
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 28|🇩🇪_德国 (4)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.177.109.37
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - name: 36|DE_speednode_0003
   password: None
   port: 443
