@@ -98,84 +98,8 @@ proxies:
   tls: false
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22,29|🇸🇨_塞舌尔
-  port: 443
-  reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: 217d9020b82aa769
-  server: 196.196.148.187
-  servername: 33999at.de22.hopnode.icu
-  skip-cert-verify: false
-  sni: 33999at.de22.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 27275890f08a
-  name: 22|尼日尔(mibei77.com 米贝节点分享) (2)
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
-    short-id: 28b99a1914c6d218
-  server: 196.196.148.234
-  servername: a67a39g.us12.safetunn.shop
-  skip-cert-verify: false
-  sni: a67a39g.us12.safetunn.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- client-fingerprint: firefox
-  name: 22|GB英国(mibei77.com 米贝节点分享) (3)
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 136.148.214.36
-  servername: 6d0d3ct.se5.h1clayd.shop
-  skip-cert-verify: false
-  sni: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 22|JP日本(mibei77.com 米贝节点分享)
-  network: ws
-  port: 443
-  server: 62.106.70.68
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  sni: jp3.yohototo.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22|JP日本(mibei77.com 米贝节点分享) (2)
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  server: 172.81.96.218
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
 - cipher: aes-256-gcm
-  name: 22|JP_32|344KB/s|M003-260806 [060...
+  name: 22|🇵JP_32|344KB/s|M003-260806 [06...
   password: '!!str 123456'
   port: 5555
   server: 8.216.9.41
@@ -333,7 +257,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇯🇵JP_11|319KB/s|A004-260618 [9...
+  name: 22|❓Other_19|104KB/s|A004-260618 ...
   password: '!!str 123456'
   port: 5555
   server: 8.209.198.176
@@ -381,7 +305,7 @@ proxies:
   username: 'null'
 - client-fingerprint: chrome
   encryption: none
-  name: 22|🇯🇵JP_41|144KB/s|M003-260806 [d...
+  name: 22|🇺🇸US_32|164KB/s|M003-260806 [d...
   network: ws
   packet-encoding: xudp
   port: 28863
@@ -628,6 +552,100 @@ proxies:
       User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/62.0.3202.94 Safari/537.36
     path: /@Marisa_kristi
+  xudp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_8|158KB/s|B007-260618 [18...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.7.248
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_9|104KB/s|M003-260806 [19f...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.15.55
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_7|82KB/s|B007-260618 [2ebf...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.15.46
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_6|123KB/s|B007-260618 [42...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.1.127
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: 22|🇵JP_2|89KB/s|A004-260618 [4da6...
+  password: amazonskr05
+  port: 443
+  server: 52.199.54.15
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 22|🇵JP_4|118KB/s|B004-260618 [770...
+  network: ws
+  packet-encoding: xudp
+  port: 4798
+  server: 107.191.53.86
+  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: d179de72-acc9-4a72-836e-d0632a78fde7
+  ws-opts:
+    headers:
+      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_5|148KB/s|B007-260618 [c0f...
+  password: '!!str 123456'
+  port: 5555
+  server: 47.74.24.29
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_1|106KB/s|B007-260618 [e8d...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.211.131.30
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 22|🇯🇵JP_3|68KB/s|B004-260618 [eb8...
+  network: ws
+  packet-encoding: xudp
+  port: 26418
+  server: 154.31.112.237
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: c6132790-8a67-42e7-94fc-7a3fe651bb04
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/50.0.2661.102 Safari/537.36
+    path: /@Marisa_kristifp=chrome
   xudp: true
 - client-fingerprint: chrome
   name: 29|日期：12-18

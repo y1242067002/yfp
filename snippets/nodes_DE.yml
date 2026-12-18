@@ -26,7 +26,7 @@ proxies:
         like Gecko) Chrome/63.0.3239.132 Safari/537.36
     path: /
 - cipher: aes-256-gcm
-  name: 22|🇩🇪DE_15|4.7MB/s|B007-260618 [1...
+  name: 22|🇩🇪DE_3|158KB/s|B007-260618 [1e...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
@@ -95,7 +95,7 @@ proxies:
   udp: true
   x-toolall-mihomo: true
 - cipher: chacha20-ietf-poly1305
-  name: 22|🇪DE_25|124KB/s|B007-260618 [3f...
+  name: 22|🇩🇪DE_5|144KB/s|B007-260618 [3f...
   password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
   port: 1080
   server: 80.253.251.2
@@ -103,7 +103,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 22|🇪DE_5|1.1MB/s|A004-260618 [6f1...
+  name: 22|🇩🇪DE_16|205KB/s|A004-260618 [6...
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
@@ -146,6 +146,19 @@ proxies:
   sub_tag: A004-260618
   type: trojan
   udp: true
+- client-fingerprint: chrome
+  name: 22|🇩🇪DE_18|338KB/s|A001-260618 [d...
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  servername: hk.catxstar.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  sub_tag: A001-260618
+  type: trojan
+  udp: true
+  x-toolall-mihomo: true
 - cipher: chacha20-ietf-poly1305
   name: 22|🇩🇪DE_81|259KB/s|B007-260618 [c...
   password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
@@ -176,7 +189,7 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 22|🇩🇪DE_60|88KB/s|A004-260618 [ce...
+  name: 22|❓Other_66|82KB/s|A004-260618 [...
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
@@ -207,7 +220,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 22|🇪DE_40|178KB/s|A004-260618 [47...
+  name: 22|🇩🇪DE_27|107KB/s|A004-260618 [4...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -250,11 +263,94 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 22|🇪DE_39|114KB/s|A004-260618 [f6...
+  name: 22|🇩🇪DE_26|479KB/s|A004-260618 [f...
   network: tcp
   packet-encoding: xudp
   port: 1270
   server: 82.153.62.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: 22|🇩🇪DE_7|124KB/s|M003-260806 [1e...
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 157.254.38.210
+  skip-cert-verify: true
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇩🇪DE_24|375KB/s|C001-260618 [4...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.196.73
+  sub_tag: C001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇩🇪DE_35|468KB/s|A001-260618 [4...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.140.209
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇪DE_36|182KB/s|A001-260618 [c2...
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 82.153.62.35
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: rc4-md5
+  name: 22|🇩🇪DE_25|258KB/s|M003-260806 [8...
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 146.70.20.147
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 22|🇩🇪DE_6|117KB/s|M003-260806 [8a...
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 157.254.38.210
+  skip-cert-verify: true
+  sni: 157.254.38.210
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇩🇪DE_30|472KB/s|A004-260618 [c...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-eg7467.shopingggg.ir
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇩🇪DE_23|401KB/s|A004-260618 [f...
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 193.108.117.61
   servername: xmfhlpy.com
   skip-cert-verify: false
   sub_tag: A004-260618
