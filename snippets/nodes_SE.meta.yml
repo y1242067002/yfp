@@ -1,5 +1,5 @@
 proxies:
-- name: 21|SE_6|241KB/s|R002-260618 [28f0...
+- name: 22|SE_6|241KB/s|R002-260618 [28f0...
   password: x
   port: 7167
   server: fireside.bringyour.com
@@ -9,7 +9,7 @@ proxies:
   type: http
   udp: true
   username: 06H2R4OOLSHOVDSV8Q3LSCK4JBG6IKB7P6220JTVLMP9N7JQ4JHIBORMCG
-- name: 21|SE_3|308KB/s|R002-260618 [7922...
+- name: 22|SE_3|308KB/s|R002-260618 [7922...
   port: 443
   server: 146.70.242.130
   skip-cert-verify: true
@@ -18,7 +18,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 21|🇸🇪SE_12|634KB/s|B007-260618 [7...
+- name: 22|🇸🇪SE_12|634KB/s|B007-260618 [7...
   network: ws
   packet-encoding: xudp
   port: 443
@@ -36,7 +36,7 @@ proxies:
         like Gecko) Chrome/70.0.3538.67 Safari/537.36
     path: /stream/PANEL_ZEUS/548f3d923efa/loc-1
   xudp: true
-- name: 21|🇸SE_5|587KB/s|M003-260806 [927...
+- name: 22|🇸SE_5|587KB/s|M003-260806 [927...
   network: ws
   packet-encoding: xudp
   port: 443
@@ -55,35 +55,33 @@ proxies:
     path: /stream/PANEL_ZEUS/64fa4cf9e334/loc-1
   xudp: true
 - cipher: aes-256-gcm
-  name: 21|SE_2|1.9MB/s|M003-260806 [ed43...
+  name: 22|SE_2|1.9MB/s|M003-260806 [ed43...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
   sub_tag: M003-260806
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 28|🇸🇪_瑞典
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.9
+- client-fingerprint: chrome
+  name: 29|🇸🇪_瑞典
+  network: ws
+  port: 8443
+  server: 129.151.198.3
+  servername: alphefedo7865.pages.dev
   skip-cert-verify: false
-  tls: false
-  type: ss
+  sni: alphefedo7865.pages.dev
+  tls: true
+  type: vless
   udp: true
-- cipher: aes-256-gcm
-  name: 28|🇸🇪_瑞典 (2)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.18
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: alphefedo7865.pages.dev
+    path: /
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: 34|🇪SE_1|1.3MB/s
+  name: 35|🇪SE_1|1.3MB/s
   network: tcp
   packet-encoding: xudp
   port: 443
