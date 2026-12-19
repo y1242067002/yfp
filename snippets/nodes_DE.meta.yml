@@ -1351,12 +1351,12 @@ proxies:
     headers:
       Host: orbylume.my.to
     path: /tvpn-trojan/bg
-- name: 29|🇩🇪_德国 (20)
+- name: 29|🇩🇪_德国 (29)
   network: ws
   port: 443
   server: 31.76.127.59
   servername: v9-eim.pages.dev
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: v9-eim.pages.dev
   tls: true
   type: vless
@@ -1364,26 +1364,6 @@ proxies:
   uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   ws-opts:
     path: /
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  name: 29|🇩🇪_德国 (22)
-  network: ws
-  port: 8443
-  server: 51.195.60.99
-  servername: 1.proxy2.us.ci.
-  skip-cert-verify: false
-  sni: 1.proxy2.us.ci.
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  ws-opts:
-    headers:
-      Host: 1.proxy2.us.ci.
-    path: /?ed=2560
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 29|🇩🇪_德国 (3)
@@ -1393,7 +1373,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   server: 64.204.147.79
   servername: cloudflare.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: cloudflare.com
   tls: true
   type: vless
@@ -1401,14 +1381,14 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (23)
+  name: 29|🇩🇪_德国 (5)
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   server: 64.204.147.187
   servername: cloudflare.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: cloudflare.com
   tls: true
   type: vless
@@ -1416,59 +1396,14 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (6)
+  name: 29|🇩🇪_德国 (10)
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   server: 64.204.147.241
   servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (12)
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 64.204.147.70
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (13)
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 64.204.147.106
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (14)
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 64.204.147.250
-  servername: cloudflare.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: cloudflare.com
   tls: true
   type: vless
@@ -1481,9 +1416,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 64.204.147.124
+  server: 64.204.147.70
   servername: cloudflare.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: cloudflare.com
   tls: true
   type: vless
@@ -1491,79 +1426,84 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (19)
+  name: 29|🇩🇪_德国 (20)
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 64.204.147.106
+  servername: cloudflare.com
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (21)
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 64.204.147.250
+  servername: cloudflare.com
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (25)
+  port: 8443
+  reality-opts:
+    public-key: PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA
+    short-id: 3a6b5256
+  server: 43.165.5.26
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 745ea82b-6b0b-4e43-9647-1e395cfe7b52
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 29|🇩🇪_德国 (27)
   port: 8443
   reality-opts:
     public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
     short-id: 3cbc3d737fb9c4af
   server: 92.118.206.218
   servername: dur.sky-vault.top
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: dur.sky-vault.top
   tls: true
   type: vless
   udp: true
   uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
 - flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (24)
+  name: 29|🇩🇪_德国 (28)
   port: 443
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
   server: 170.62.194.104
   servername: anytype.io
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: anytype.io
   tls: true
   type: vless
   udp: true
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-- flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (29)
-  port: 443
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  server: 170.62.194.101
-  servername: anytype.io
-  skip-cert-verify: false
-  sni: anytype.io
-  tls: true
-  type: vless
-  udp: true
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-- alterId: 0
-  cipher: auto
-  name: 29|🇩🇪_德国 (32)
-  port: 1270
-  server: 64.204.147.125
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- flow: xtls-rprx-vision
-  name: 29|🇩🇪_德国 (33)
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 64.204.147.16
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
   name: 29|🇩🇪_德国
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.153
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
@@ -1572,7 +1512,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.63
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
@@ -1581,7 +1521,16 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.140.9
-  skip-cert-verify: false
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 29|🇩🇪_德国 (6)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.99
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
@@ -1589,8 +1538,8 @@ proxies:
   name: 29|🇩🇪_德国 (7)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.9
-  skip-cert-verify: false
+  server: 64.204.147.108
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
@@ -1598,17 +1547,17 @@ proxies:
   name: 29|🇩🇪_德国 (8)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.144
-  skip-cert-verify: false
+  server: 64.204.147.225
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 29|🇩🇪_德国 (10)
+  name: 29|🇩🇪_德国 (9)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.144
-  skip-cert-verify: false
+  server: 64.204.147.81
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
@@ -1616,8 +1565,35 @@ proxies:
   name: 29|🇩🇪_德国 (11)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.45
-  skip-cert-verify: false
+  server: 64.204.147.252
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 29|🇩🇪_德国 (12)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.207
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 29|🇩🇪_德国 (13)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.9
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 29|🇩🇪_德国 (14)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.144
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
@@ -1626,7 +1602,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.72
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
@@ -1634,8 +1610,8 @@ proxies:
   name: 29|🇩🇪_德国 (16)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.81
-  skip-cert-verify: false
+  server: 151.242.31.144
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
@@ -1643,62 +1619,17 @@ proxies:
   name: 29|🇩🇪_德国 (17)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.225
-  skip-cert-verify: false
+  server: 64.204.147.45
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 29|🇩🇪_德国 (25)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.108
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 29|🇩🇪_德国 (26)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.207
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 29|🇩🇪_德国 (27)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.99
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 29|🇩🇪_德国 (28)
+  name: 29|🇩🇪_德国 (19)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.234
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 29|🇩🇪_德国 (30)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.252
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 29|🇩🇪_德国 (31)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.126
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
