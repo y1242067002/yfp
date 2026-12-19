@@ -452,7 +452,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 29|🇬🇧_英国 (13)
+  name: 29,35|🇩🇪DE_4|1005KB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.9
@@ -461,7 +461,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 29|🇬🇧_英国 (14)
+  name: 29,35|🇩🇪DE_3|1.9MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.190
@@ -506,7 +506,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 29|🇬🇧_英国 (19)
+  name: 29,35|🇩🇪DE_9|1.2MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.36
@@ -542,20 +542,13 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 29|🇬🇧_英国 (33)
+  name: 29,35|🇩🇪DE_2|1.4MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.136
   skip-cert-verify: true
   tls: false
   type: ss
-  udp: true
-- name: 35,37|GB_speednode_0008
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
   udp: true
 - alterId: 0
   cipher: auto
@@ -590,4 +583,11 @@ proxies:
   skip-cert-verify: true
   sni: fra32.chasem2026sud.com
   type: trojan
+  udp: true
+- name: 37|GB_speednode_0008
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
