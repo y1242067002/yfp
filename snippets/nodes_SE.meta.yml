@@ -1,15 +1,14 @@
 proxies:
-- name: 22|SE_6|241KB/s|R002-260618 [28f0...
-  password: x
-  port: 7167
-  server: fireside.bringyour.com
-  sni: fireside.bringyour.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
+- cipher: aes-256-gcm
+  name: 19|SE(mibei77.com 米贝节点分享)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.18
+  skip-cert-verify: false
+  tls: false
+  type: ss
   udp: true
-  username: 06H2R4OOLSHOVDSV8Q3LSCK4JBG6IKB7P6220JTVLMP9N7JQ4JHIBORMCG
-- name: 22|🇸SE_2|327KB/s|R002-260618 [792...
+- name: 19|🇸SE_2|327KB/s|R002-260618 [792...
   port: 443
   server: 146.70.242.130
   skip-cert-verify: true
@@ -18,7 +17,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 22|🇸SE_3|295KB/s|B007-260618 [79c...
+- name: 19|🇸SE_3|295KB/s|B007-260618 [79c...
   network: ws
   packet-encoding: xudp
   port: 443
@@ -36,34 +35,8 @@ proxies:
         like Gecko) Chrome/70.0.3538.67 Safari/537.36
     path: /stream/PANEL_ZEUS/548f3d923efa/loc-1
   xudp: true
-- name: 22|🇸SE_5|587KB/s|M003-260806 [927...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 104.17.116.71
-  servername: ztzo10e1uczs.pasargad7.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-64fa4cf9e334
-  ws-opts:
-    headers:
-      Host: ztzo10e1uczs.pasargad7.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/61.0.3163.79 Safari/537.36
-    path: /stream/PANEL_ZEUS/64fa4cf9e334/loc-1
-  xudp: true
 - cipher: aes-256-gcm
-  name: 22|SE_2|1.9MB/s|M003-260806 [ed43...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|SE_4|216KB/s|C001-260618 [ee8d...
+  name: 19|SE_4|216KB/s|C001-260618 [ee8d...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 45.159.13.9

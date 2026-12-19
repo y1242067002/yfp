@@ -1,18 +1,28 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 29|🇹🇼_台湾
+  name: 19,29|🇮🇹_意大利 (16)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 136.176.200.9
+  server: 202.50.253.63
+  skip-cert-verify: true
+  sub_tag: A001-260618
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19,29|🇹🇼_台湾 (2)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.18
   skip-cert-verify: true
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 29|🇹🇼_台湾 (2)
+  name: 29|🇹🇼_台湾
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 136.176.200.18
+  server: 136.176.200.9
   skip-cert-verify: true
   tls: false
   type: ss

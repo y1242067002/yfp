@@ -1,560 +1,22 @@
 proxies:
-- name: 22|JP丨yoyapai.com
+- client-fingerprint: chrome
+  name: 19|JP(mibei77.com 米贝节点分享)
   network: ws
   port: 443
-  server: 89.125.244.28
-  servername: notls.lukongtou.eu.org
+  server: 172.67.232.109
+  servername: cfapex-tvbs747.pages.dev
   skip-cert-verify: false
-  sni: notls.lukongtou.eu.org
+  sni: cfapex-tvbs747.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  uuid: 50c8d28c-bf5b-4c25-ae75-27cd4b40a92c
   ws-opts:
     headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- name: 22|🇵JP日本節點丨yoyapai.com (2)
-  network: ws
-  port: 443
-  server: 154.197.88.253
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  sni: notls.lukongtou.eu.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22|🇵JP日本丨yoyapai.com
-  port: 443
-  reality-opts:
-    public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
-    short-id: 825d392c67e4
-  server: 2.27.27.64
-  servername: jp.musicwave.net
-  skip-cert-verify: false
-  sni: jp.musicwave.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
-- name: 22|🇯🇵JP日本丨yoyapai.com (2)
-  network: ws
-  port: 18122
-  server: 155.248.168.35
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  sni: notls.lukongtou.eu.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- name: 22|🇯🇵JP日本丨yoyapai.com (3)
-  network: ws
-  port: 11424
-  server: 38.47.96.220
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  sni: notls.lukongtou.eu.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22|JP日本丨yoyapai.com
-  port: 443
-  reality-opts:
-    public-key: d1LjsQHtTCj7kHx2LHFisVDPc_xOtKnugy5YRFKXqUs
-    short-id: '39'
-  server: 64.176.62.54
-  servername: www.amazon.com
-  skip-cert-verify: false
-  sni: www.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 12e35bfe-1e79-4cf1-8a8e-22a242e97408
+      Host: cfapex-tvbs747.pages.dev
+    path: /?ed=2048
 - cipher: aes-256-gcm
-  name: 22|🇵JP日本丨yoyapai.com (4)
-  password: '!!str 123456'
-  port: 5555
-  server: 47.91.15.175
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_32|344KB/s|M003-260806 [06...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.9.41
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_10|355KB/s|A004-260618 [21...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.197.190
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_49|361KB/s|A004-260618 [2...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.4.158
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_37|225KB/s|M003-260806 [2...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.9.142
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-cfb
-  name: 22|🇯🇵JP_34|337KB/s|A004-260618 [2...
-  password: amazonskr05
-  port: 443
-  server: 13.114.133.3
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_4|192KB/s|B007-260618 [302...
-  password: 3eOFeNssde7PYYMv
-  port: 443
-  server: 84.247.155.196
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_15|74KB/s|B007-260618 [43...
-  password: 3eOFeNssde7PYYMv
-  port: 80
-  server: 84.247.155.196
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_47|330KB/s|M003-260806 [4...
-  password: '!!str 123456'
-  port: 5555
-  server: 47.91.18.202
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_24|254KB/s|A001-260618 [58...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.18.167
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_52|351KB/s|M003-260806 [58...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.3.83
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 22|🇵JP_17|162KB/s|K001-260618 [59...
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  udp: true
-  username: tB4vN7qP
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_29|315KB/s|B007-260618 [5...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.8.185
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|❓Other_72|112KB/s|A001-260618 ...
-  password: '!!str 123456'
-  port: 5555
-  server: 47.74.18.249
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_9|119KB/s|M003-260806 [6bc...
-  password: '!!str 123456'
-  port: 5555
-  server: 47.245.54.15
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 22|🇵JP_2|228KB/s|M003-260806 [756...
-  network: ws
-  packet-encoding: xudp
-  port: 26418
-  server: 154.31.112.237
-  servername: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4a98013d-7ccb-477b-b613-39a3cff12144
-  ws-opts:
-    headers:
-      Host: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.67 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- name: 22|🇯🇵JP_21|199KB/s|R002-260618 [7...
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  sni: jpgmo102-cdn-route.couldflare-cdn.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_25|148KB/s|A001-260618 [7...
-  password: '!!str 123456'
-  port: 6666
-  server: 8.216.7.10
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_51|374KB/s|B007-260618 [8...
-  password: '!!str 123456'
-  port: 6666
-  server: 8.216.17.86
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|❓Other_19|104KB/s|A004-260618 ...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.198.176
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 22,29|🇯🇵_日本 (2)
-  network: tcp
-  password: UX82473651
-  port: 443
-  server: logical-kodiak.otter826.click
-  servername: logical-kodiak.otter826.click
-  skip-cert-verify: true
-  sni: logical-kodiak.otter826.click
-  sub_tag: B007-260618
-  tls: true
-  type: trojan
-  udp: true
-- name: 22|🇵JP_22|126KB/s|R002-260618 [bf...
-  password: ZWCdC3C1
-  port: 42000
-  server: 103.248.150.166
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: x0dM1dTw
-- cipher: aes-256-gcm
-  name: 22|🇵JP_36|194KB/s|M003-260806 [c1...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.211.129.80
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 22|🇵JP_53|113KB/s|R002-260618 [c8...
-  password: 'null'
-  port: 443
-  server: fan.571589.xyz
-  sni: fan.571589.xyz
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- client-fingerprint: chrome
-  encryption: none
-  name: 22|🇺🇸US_32|164KB/s|M003-260806 [d...
-  network: ws
-  packet-encoding: xudp
-  port: 28863
-  server: 129.153.71.28
-  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4f1f5604-a256-4432-a477-52c3dce7dded
-  ws-opts:
-    headers:
-      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- client-fingerprint: chrome
-  name: 22|🇯🇵JP_43|205KB/s|M003-260806 [d...
-  network: ws
-  packet-encoding: xudp
-  port: 57554
-  server: 203.137.165.164
-  servername: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: fb4c1c39-2204-43bb-853c-f8579a77feb4
-  ws-opts:
-    headers:
-      Host: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.117 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_5|315KB/s|M003-260806 [de...
-  password: '!!str 123456'
-  port: 5555
-  server: 47.74.27.11
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_31|335KB/s|M003-260806 [f7...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.249.205
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 22|🇵JP_44|202KB/s|R002-260618 [fb...
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: paZFN3JA
-- encryption: none
-  name: 22|🇯🇵JP_50|111KB/s|B004-260618 [f...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 43.170.8.95
-  servername: jp3.yohototo.top
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/49.0.2623.110 Safari/537.36
-    path: /tyxyws
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_6|146KB/s|B007-260618 [04d...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.4.146
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_5|106KB/s|A001-260618 [35e...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.18.170
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 22|🇵JP_12|93KB/s|M003-260806 [394...
-  network: ws
-  packet-encoding: xudp
-  port: 26418
-  server: 154.31.112.237
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6e2d24ab-a0c7-4913-88f3-34d4ef83adc2
-  ws-opts:
-    headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/46.0.2490.86 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 22|🇯🇵JP_7|218KB/s|M003-260806 [4f...
-  network: ws
-  packet-encoding: xudp
-  port: 26418
-  server: 154.31.112.237
-  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 06aaca30-c533-40e2-b4d2-159587f74b09
-  ws-opts:
-    headers:
-      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/46.0.2490.80 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- client-fingerprint: chrome
-  name: 22|🇵JP_13|140KB/s|B004-260618 [86...
-  network: ws
-  packet-encoding: xudp
-  port: 4798
-  server: 107.191.53.86
-  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 16a5e4f6-246f-406d-9787-1b5686a97cbc
-  ws-opts:
-    headers:
-      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/56.0.2924.87 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_11|80KB/s|B007-260618 [8d...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.11.25
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 22|🇯🇵JP_16|94KB/s|M003-260806 [aa...
-  network: ws
-  packet-encoding: xudp
-  port: 4798
-  server: 107.191.53.86
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0d4b9895-d763-4ceb-90d0-9f32fde48f93
-  ws-opts:
-    headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/47.0.2526.111 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 22|🇵JP_15|180KB/s|M003-260806 [d4...
-  network: ws
-  packet-encoding: xudp
-  port: 57554
-  server: 203.137.165.164
-  servername: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0985e268-5c1c-4141-9d96-139f8046c47c
-  ws-opts:
-    headers:
-      Host: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
-      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/534.24 (KHTML, like
-        Gecko) Chrome/11.0.696.3 Safari/534.24
-    path: /@Marisa_kristi
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 22|🇯🇵JP_4|74KB/s|A004-260618 [d82...
-  network: ws
-  packet-encoding: xudp
-  port: 80
-  server: 168.138.43.75
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: jp01.a0a.xyz
-    path: /cctv13.m3u8
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|🇵JP_8|137KB/s|B007-260618 [eb9...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.199.75
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 22|🇵JP_14|231KB/s|B004-260618 [f6...
-  network: ws
-  packet-encoding: xudp
-  port: 26418
-  server: 154.31.112.237
-  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 22947ea0-b253-4f94-9d55-886472c31b20
-  ws-opts:
-    headers:
-      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.94 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|🇯🇵JP_8|158KB/s|B007-260618 [18...
+  name: 19|🇵JP_8|158KB/s|B007-260618 [18d...
   password: '!!str 123456'
   port: 5555
   server: 8.216.7.248
@@ -562,7 +24,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇵JP_9|104KB/s|M003-260806 [19f...
+  name: 19|🇵JP_9|104KB/s|M003-260806 [19f...
   password: '!!str 123456'
   port: 5555
   server: 8.216.15.55
@@ -570,7 +32,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇵JP_7|82KB/s|B007-260618 [2ebf...
+  name: 19|🇵JP_7|82KB/s|B007-260618 [2ebf...
   password: '!!str 123456'
   port: 5555
   server: 8.216.15.46
@@ -578,7 +40,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇯🇵JP_6|123KB/s|B007-260618 [42...
+  name: 19|🇯🇵JP_6|123KB/s|B007-260618 [42...
   password: '!!str 123456'
   port: 5555
   server: 8.216.1.127
@@ -586,7 +48,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-cfb
-  name: 22|🇵JP_2|89KB/s|A004-260618 [4da6...
+  name: 19|🇵JP_2|89KB/s|A004-260618 [4da6...
   password: amazonskr05
   port: 443
   server: 52.199.54.15
@@ -594,7 +56,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 22|🇵JP_4|118KB/s|B004-260618 [770...
+  name: 19|🇵JP_4|118KB/s|B004-260618 [770...
   network: ws
   packet-encoding: xudp
   port: 4798
@@ -613,7 +75,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - cipher: aes-256-gcm
-  name: 22|🇵JP_5|148KB/s|B007-260618 [c0f...
+  name: 19|🇵JP_5|148KB/s|B007-260618 [c0f...
   password: '!!str 123456'
   port: 5555
   server: 47.74.24.29
@@ -621,7 +83,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇵JP_1|106KB/s|B007-260618 [e8d...
+  name: 19|🇵JP_1|106KB/s|B007-260618 [e8d...
   password: '!!str 123456'
   port: 5555
   server: 8.211.131.30
@@ -629,7 +91,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 22|🇯🇵JP_3|68KB/s|B004-260618 [eb8...
+  name: 19|🇯🇵JP_3|68KB/s|B004-260618 [eb8...
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -703,6 +165,17 @@ proxies:
   password: UX82473651
   port: 443
   server: 94.177.131.173
+  servername: logical-kodiak.otter826.click
+  skip-cert-verify: true
+  sni: logical-kodiak.otter826.click
+  tls: true
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 29|🇯🇵_日本 (2)
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
   servername: logical-kodiak.otter826.click
   skip-cert-verify: true
   sni: logical-kodiak.otter826.click
