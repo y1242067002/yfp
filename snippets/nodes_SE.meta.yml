@@ -1,227 +1,25 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 22|瑞典(mibei77.com 米贝节点分享)_2
+  name: 35|🇪SE_1|1.8MB/s
+  network: tcp
   port: 11371
-  server: 151.247.88.69
+  server: 151.247.88.42
   servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- flow: xtls-rprx-vision
-  name: 22|瑞典(mibei77.com 米贝节点分享) (2)
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.88.43
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 22|🇸🇪SE_3|322KB/s|R002-260618 [79...
-  port: 443
-  server: 146.70.242.130
   skip-cert-verify: true
-  sni: 146.70.242.130
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 22|🇨🇦CA_38|353KB/s|B007-260618 [7...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 92.53.189.245
-  servername: j8zyajexutxs.gdzliieyu01s.workers.dev
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-548f3d923efa
-  ws-opts:
-    headers:
-      Host: j8zyajexutxs.gdzliieyu01s.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.67 Safari/537.36
-    path: /stream/PANEL_ZEUS/548f3d923efa/loc-1
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|🇪SE_11|489KB/s|C001-260618 [ee...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.9
-  sub_tag: C001-260618
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 22|SE_16|477KB/s|B004-260618 [03d...
-  network: raw
-  packet-encoding: xudp
-  port: 1270
-  server: 138.199.55.230
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: B004-260618
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 22|🇸SE_22|81KB/s|M003-260806 [068...
-  network: ws
-  packet-encoding: xudp
-  port: 8443
-  server: 74m6p37e.easyiran.org
-  servername: 74m6p37e.easyiran.org
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 849b0eac-dbdb-42a5-9812-d6e8f8e142f7
-  ws-opts:
-    headers:
-      Host: 74m6p37e.easyiran.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
-    path: /
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 22|🇪SE_15|450KB/s|B004-260618 [24...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 138.199.55.230
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: B004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: 22|🇸SE_6|452KB/s|R002-260618 [28f...
-  password: x
-  port: 7167
-  server: fireside.bringyour.com
-  sni: fireside.bringyour.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 06H2R4OOLSHOVDSV8Q3LSCK4JBG6IKB7P6220JTVLMP9N7JQ4JHIBORMCG
-- alterId: 0
-  cipher: auto
-  name: 22|SE_10|458KB/s|A004-260618 [646...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 62.93.166.184
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 22|🇸🇪SE_13|447KB/s|A004-260618 [6...
-  network: tcp
-  packet-encoding: xudp
-  port: 11371
-  server: 151.247.88.87
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: 22|SE_5|520KB/s|A001-260618 [7615...
-  network: grpc
-  packet-encoding: xudp
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  sub_tag: A001-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  xudp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 22|SE_17|459KB/s|B007-260618 [9ff...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 45.159.13.8
-  servername: xmfhlpy.com
-  sub_tag: B007-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|SE_18|556KB/s|F003-260618 [bb7...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.18
-  sub_tag: F003-260618
-  type: ss
-  udp: true
 - alterId: '0'
   cipher: auto
-  name: 22|SE_19|441KB/s|M003-260806 [c87...
-  network: tcp
-  packet-encoding: xudp
-  port: 11371
-  server: 62.93.166.180
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|SE_2|505KB/s|M003-260806 [ed43...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 22|SE_37|473KB/s|B007-260618 [1a0...
+  name: 35|🇪SE_2|1.3MB/s
   network: tcp
   packet-encoding: xudp
   port: 1270
-  server: 62.93.166.148
+  server: 151.247.88.35
   servername: xmfhlpy.com
-  sub_tag: B007-260618
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
@@ -229,96 +27,7 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 22|🇸🇪SE_33|486KB/s|M003-260806 [4...
-  network: tcp
-  packet-encoding: xudp
-  port: 11371
-  server: 151.247.88.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|🇪SE_25|530KB/s|F003-260618 [2a...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.45
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 22|🇸SE_21|449KB/s|C001-260618 [82...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 151.247.88.62
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sub_tag: C001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 22|🇪SE_36|450KB/s|B007-260618 [80...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 151.247.88.80
-  servername: xmfhlpy.com
-  sub_tag: B007-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 22|SE_42|479KB/s|C001-260618 [968...
-  network: tcp
-  port: 11371
-  server: 151.247.88.69
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sub_tag: C001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 22,35|🇪SE_4|1.8MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 151.247.88.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sub_tag: B007-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- cipher: aes-256-gcm
-  name: 35|SE_1|2.2MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.81
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 35|🇪SE_2|1.7MB/s
+  name: 35|🇸🇪SE_3|1.7MB/s
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -330,14 +39,77 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 35|🇪SE_3|1.4MB/s
+  name: 35|🇸🇪SE_4|1.2MB/s
   network: tcp
-  port: 11371
-  server: 151.247.88.60
-  skip-cert-verify: true
+  packet-encoding: xudp
+  port: 1270
+  server: 151.247.88.89
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: aes-256-gcm
+  name: 35|🇪SE_5|2.4MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.9
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 35|🇸🇪SE_6|1.6MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 151.247.88.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 35|🇪SE_7|1.1MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.88.88
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- client-fingerprint: safari
+  encryption: none
+  name: 35|🇸🇪SE_8|1008KB/s
+  network: xhttp
+  packet-encoding: xudp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  server: r7.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
