@@ -1,59 +1,15 @@
 proxies:
-- cipher: aes-256-gcm
-  name: 19|SE(mibei77.com 米贝节点分享)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.18
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 19|🇸SE_2|327KB/s|R002-260618 [792...
-  port: 443
-  server: 146.70.242.130
-  skip-cert-verify: true
-  sni: 146.70.242.130
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 19|🇸SE_3|295KB/s|B007-260618 [79c...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 92.53.189.245
-  servername: j8zyajexutxs.gdzliieyu01s.workers.dev
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-548f3d923efa
-  ws-opts:
-    headers:
-      Host: j8zyajexutxs.gdzliieyu01s.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.67 Safari/537.36
-    path: /stream/PANEL_ZEUS/548f3d923efa/loc-1
-  xudp: true
-- cipher: aes-256-gcm
-  name: 19|SE_4|216KB/s|C001-260618 [ee8d...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.9
-  sub_tag: C001-260618
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 35|🇪SE_1|2.2MB/s
+  name: 35|🇪SE_1|1.4MB/s
   network: tcp
   packet-encoding: xudp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.88.25
+  server: 151.247.88.88
   servername: cloudflare.com
   tls: true
   type: vless
@@ -62,11 +18,11 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 35|🇪SE_2|1.4MB/s
+  name: 35|🇪SE_2|2.7MB/s
   network: tcp
   packet-encoding: xudp
   port: 11371
-  server: 151.247.88.69
+  server: 151.247.88.33
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -74,3 +30,14 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- alterId: 0
+  cipher: auto
+  name: 35|🇪SE_3|1.1MB/s
+  network: tcp
+  port: 11371
+  server: 151.247.88.60
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

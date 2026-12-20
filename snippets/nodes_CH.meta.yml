@@ -1,74 +1,4 @@
 proxies:
-- cipher: aes-256-gcm
-  name: 19|CH瑞(mibei77.com 米贝节点分享)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.3
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|CH瑞士(mibei77.com 米贝节点分享) (2)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.134
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇨CH_8|672KB/s|A001-260618 [178...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.65
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇨🇭CH_7|184KB/s|A004-260618 [2a...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.147
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: 19|🇨🇭CH_2|86KB/s|B007-260618 [44a...
-  network: xhttp
-  packet-encoding: xudp
-  port: 8010
-  server: 185.103.164.69
-  servername: ch3.skskks.top
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: ch3.skskks.top
-    mode: auto
-    path: /xh
-  xudp: true
-- cipher: aes-256-gcm
-  name: 19|CH_4|812KB/s|M003-260806 [7d69...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.127
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇭CH_1|635KB/s|A001-260618 [999...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.104
-  sub_tag: A001-260618
-  type: ss
-  udp: true
 - client-fingerprint: firefox
   name: 29|🇨🇭_瑞士
   network: ws
@@ -83,53 +13,41 @@ proxies:
   uuid: 5c9e3f77-5bde-4732-af3c-6a5d3ecee37a
   ws-opts:
     path: /
-- alterId: 0
-  cipher: auto
-  name: 35|CH_1|1.6MB/s
-  network: tcp
-  port: 1270
-  server: 82.153.233.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 35|🇨🇭CH_2|2.2MB/s
+  name: 35|CH_1|2.0MB/s
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.153.233.43
+  server: 82.153.233.79
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: '0'
-  cipher: auto
-  name: 35|🇭CH_3|1.6MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 11371
-  server: 82.153.233.15
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: 35|🇭CH_2|1.2MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.81
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+- cipher: aes-256-gcm
+  name: 35|🇨🇭CH_3|1.1MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.63
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 35|🇭CH_12|2.0MB/s
+  name: 35|🇭CH_8|1.0MB/s
   network: tcp
   packet-encoding: xudp
   port: 1270
-  server: 82.153.233.35
+  server: 82.153.233.17
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -139,25 +57,11 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 35|🇨🇭CH_5|3.6MB/s
+  name: 35|🇭CH_5|1.6MB/s
   network: tcp
   packet-encoding: xudp
-  port: 11371
-  server: 82.153.233.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 35|🇨🇭CH_6|1.4MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 11371
-  server: 82.153.233.51
+  port: 1270
+  server: 82.153.233.80
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -167,55 +71,62 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 35|🇭CH_11|2.7MB/s
+  name: 35|🇭CH_6|1018KB/s
   network: tcp
-  packet-encoding: xudp
-  port: 11371
-  server: 82.153.233.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 35|🇨🇭CH_8|1.0MB/s
-  network: tcp
-  packet-encoding: xudp
   port: 11371
   server: 82.153.233.6
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 35|🇨🇭CH_10|2.6MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 11371
-  server: 82.153.233.60
-  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 35|🇭CH_7|2.1MB/s
+  network: tcp
+  port: 11371
+  server: 82.153.233.33
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 35|🇭CH_9|1.8MB/s
+  network: tcp
+  port: 1270
+  server: 82.153.233.35
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 35|🇨🇭CH_13|2.1MB/s
+  name: 35|🇭CH_10|1.6MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.153.233.61
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 35|🇭CH_11|1.7MB/s
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.153.233.70
+  server: 82.153.233.25
   servername: cloudflare.com
   tls: true
   type: vless
