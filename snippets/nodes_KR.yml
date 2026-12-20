@@ -1,24 +1,201 @@
 proxies:
+- cipher: aes-256-gcm
+  name: 22|🇹IT_37|525KB/s|B007-260618 [10...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.36
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: 22|🇷KR_5|103KB/s|A004-260618 [7f8...
+  password: amazonskr05
+  port: 443
+  server: 43.203.214.65
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇷KR_13|360KB/s|A001-260618 [d5...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.34.105
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: 22|🇷KR_31|518KB/s|B007-260618 [23...
+  password: 1234!@#$
+  port: 1774
+  server: 49.254.204.134
+  sub_tag: B007-260618
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇰🇷_韩国
+  name: 22|🇷KR_26|308KB/s|A004-260618 [26...
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 158.247.225.206
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: aes-256-gcm
+  name: 22|🇷KR_20|363KB/s|F003-260618 [3c...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.37.134
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR_25|311KB/s|A004-260618 [4c...
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 141.164.37.134
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR_27|309KB/s|A004-260618 [5c...
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 141.164.54.56
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR_2|573KB/s|A004-260618 [b15...
+  network: raw
+  packet-encoding: xudp
+  port: 800
+  server: 129.154.61.196
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR_5|465KB/s|M003-260806 [cce...
+  network: tcp
+  packet-encoding: xudp
+  port: 800
+  server: 129.154.61.196
+  servername: 129.154.61.196
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  xudp: true
+- cipher: aes-256-cfb
+  name: 22|🇰🇷KR_30|551KB/s|B007-260618 [b...
+  password: 1234!@#$
+  port: 1774
+  server: 49.254.204.133
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR_29|523KB/s|M003-260806 [ca...
   network: ws
+  packet-encoding: xudp
   port: 80
   server: 132.145.80.230
-  skip-cert-verify: true
+  servername: 'null'
+  skip-cert-verify: false
+  sub_tag: M003-260806
   tls: false
   type: vmess
   udp: true
   uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   ws-opts:
+    headers:
+      Host: 'null'
     path: /cctv13.m3u8
+  xudp: true
+- cipher: aes-256-gcm
+  name: 22|🇷KR_21|356KB/s|F003-260618 [de...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.247.233.85
+  sub_tag: F003-260618
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 29|🇰🇷_韩国 (2)
+  name: 22|🇷KR_15|304KB/s|A004-260618 [ea...
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 141.164.34.105
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR_24|314KB/s|A004-260618 [f4...
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 158.247.233.85
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR_39|360KB/s|M003-260806 [1a...
+  network: ws
+  packet-encoding: xudp
   port: 80
-  server: 217.142.138.61
-  skip-cert-verify: true
+  server: 132.145.80.230
+  servername: 132.145.80.230
+  skip-cert-verify: false
+  sub_tag: M003-260806
   tls: false
   type: vmess
   udp: true
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: 132.145.80.230
+    path: /cctv13.m3u8
+  xudp: true
