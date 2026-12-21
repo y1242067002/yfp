@@ -1,4 +1,36 @@
 proxies:
+- cipher: aes-256-gcm
+  name: 22|🇮🇹_IT_意大利_IPV4 (7)_2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 22|TW_47|431KB/s|A004-260618 [b12...
+  network: tcp
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  port: 9444
+  server: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+  sni: iikk.j7qe.47mb.a.rros.cc
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 22|🇹TW_50|420KB/s|A004-260618 [a8...
+  network: tcp
+  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
+  port: 2053
+  server: pqhinet.lajichang.xyz
+  skip-cert-verify: true
+  sni: bing.com
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
 - name: 33,34|台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
