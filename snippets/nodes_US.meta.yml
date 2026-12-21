@@ -803,7 +803,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22,35|🇪DE_8|1.1MB/s
+  name: 22|🇪DE_285|563KB/s|M003-260806 [1...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.81
@@ -854,7 +854,7 @@ proxies:
   udp: true
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
 - cipher: aes-256-gcm
-  name: 22,35|🇩🇪DE_7|1.5MB/s
+  name: 22|🇪DE_244|567KB/s|B007-260618 [0...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.225
@@ -1193,7 +1193,7 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
-  name: 22,35|🇮🇹IT_3|1.9MB/s
+  name: 22|🇹IT_29|531KB/s|A001-260618 [2e...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 2999
   server: 202.50.253.45
@@ -4131,7 +4131,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 22,35|🇺🇸US_13|1.4MB/s
+  name: 22|🇺🇸US_772|1.7MB/s|R002-260618 [...
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -7083,9 +7083,8 @@ proxies:
   udp: true
 - alpn:
   - h3
-  client-fingerprint: unsafe
   encryption: none
-  name: 22,35|🇺🇸US_18|2.0MB/s
+  name: 22|🇺🇸US_1105|230KB/s|B006-260618 ...
   network: xhttp
   packet-encoding: xudp
   port: 443
@@ -7897,13 +7896,13 @@ proxies:
   username: 'null'
 - alterId: 0
   cipher: auto
-  name: 22,35|🇺🇸US_19|3.0MB/s
+  name: 22|🇺🇸US_905|1.9MB/s|A004-260618 [...
   network: tcp
   packet-encoding: xudp
   port: 11371
   server: 173.232.182.33
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   sub_tag: A004-260618
   tls: true
   type: vmess
@@ -9534,9 +9533,9 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 22,35|🇸US_8|1.1MB/s
+  name: 22|🇺🇸US_1066|2.1MB/s|A004-260618 ...
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -13159,15 +13158,15 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 22,35|🇺🇸US_6|1.7MB/s
+  name: 22|🇺🇸US_1680|2.7MB/s|C001-260618 ...
   network: tcp
   packet-encoding: xudp
   port: 1270
   server: 176.126.194.26
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sub_tag: C001-260618
   tls: true
   type: vmess
@@ -13314,7 +13313,7 @@ proxies:
         like Gecko) Chrome/69.0.3497.100 Safari/537.36
     path: /
   xudp: true
-- name: 22,35|🇩🇪DE_27|3.2MB/s
+- name: 22,35|🇪DE_3|1.7MB/s
   password: ''
   port: 443
   server: 172.64.68.89
@@ -14555,9 +14554,9 @@ proxies:
     max-early-data: 2560
     path: /Telegram-WangCai2
   xudp: true
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 22,35|🇺🇸US_7|2.0MB/s
+  name: 22|🇺🇸US_1064|2.6MB/s|A004-260618 ...
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -18435,13 +18434,13 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 22,35|🇸US_2|1.2MB/s
+  name: 22|🇸US_1602|1.7MB/s|A004-260618 [...
   network: tcp
   packet-encoding: xudp
   port: 1270
   server: 173.232.182.116
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   sub_tag: A004-260618
   tls: true
   type: vmess
@@ -19009,9 +19008,9 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 22,35|🇸US_5|1.2MB/s
+  name: 22|🇺🇸US_1496|2.6MB/s|A004-260618 ...
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -21748,58 +21747,13 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 35|US_1|2.3MB/s
-  network: tcp
-  port: 1270
-  server: 185.155.103.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 35|🇸US_3|1.1MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.169
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 35|🇸US_14|1.8MB/s
-  network: raw
-  packet-encoding: xudp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 35|🇺🇸US_9|2.0MB/s
+  name: 35|🇸US_7|3.2MB/s
   network: tcp
   packet-encoding: xudp
   port: 1270
-  server: 40.27.216.71
+  server: 173.232.182.44
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -21807,39 +21761,12 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- client-fingerprint: chrome
-  name: 35|🇺🇸US_10|1.1MB/s
-  network: ws
-  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
-  port: 443
-  server: 185.18.250.252
-  skip-cert-verify: false
-  sni: unnes.ac.id.r3xxe.eu.cc
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/49.0.2623.87 Safari/537.36
-    path: /au-mt
 - alterId: 0
   cipher: auto
-  name: 35|🇺🇸US_11|1.4MB/s
+  name: 35|🇺🇸US_2|1.1MB/s
   network: tcp
   port: 1270
-  server: 173.232.182.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 35|🇸US_12|1.5MB/s
-  network: tcp
-  port: 1270
-  server: 173.232.182.98
+  server: 173.232.182.53
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -21849,73 +21776,55 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: '100'
-  name: 35|🇸US_15|1.4MB/s
-  obfs: ''
-  port: 35678
-  protocol: ''
-  server: 204.202.24.20
+  down: 55 Mbps
+  name: 35|🇸US_3|1.3MB/s
+  port: 25673
+  protocol: udp
+  server: 137.175.82.41
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: bing.com
   type: hysteria
   udp: true
-  up: '100'
+  up: 11 Mbps
 - alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: 35|🇺🇸US_16|1.2MB/s
-  network: xhttp
-  packet-encoding: xudp
-  port: 443
-  server: u6.000000805.kdns.fr
-  servername: u6.000000805.kdns.fr
-  tls: true
-  type: vless
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 35|🇺🇸US_4|1.3MB/s
+  port: 25672
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
   udp: true
-  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
-  xhttp-opts:
-    host: u6.000000805.kdns.fr
-    mode: auto
-    path: /ZDHKVKJ11njw4WRzm
-  xudp: true
-- client-fingerprint: chrome
-  name: 35|🇺🇸US_20|1.0MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 181.36.229.212
-  servername: 1.proxy2.us.ci.
-  tls: true
-  type: vless
+  up: 11 Mbps
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 35|🇺🇸US_5|1.2MB/s
+  port: 45678
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
   udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: 1.proxy2.us.ci.
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.139 Safari/537.36
-    max-early-data: 2560
-    path: /
-  xudp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 35|🇺🇸US_21|1.4MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 76.9.109.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
+  up: 11 Mbps
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 35|🇺🇸US_6|1.6MB/s
+  port: 25671
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  up: 11 Mbps
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇺🇸 _US_美国_1

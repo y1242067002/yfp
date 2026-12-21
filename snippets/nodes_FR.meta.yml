@@ -2537,31 +2537,34 @@ proxies:
   type: ss
   udp: true
 - alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: 35|🇷FR_1|1.0MB/s
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 35|FR_1|2.7MB/s
+  network: xhttp
+  port: 30001
+  server: 213.152.171.12
+  servername: mama7a.baklajann.ru
+  tls: true
+  type: vless
   udp: true
-  up: '20'
-  x-toolall-mihomo: true
+  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
+  xhttp-opts:
+    mode: auto
+    path: /
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 35|🇫🇷FR_2|1.3MB/s
-  password: dongtaiwang.com
-  port: 36699
-  server: 163.172.117.163
-  servername: bing.com
+  name: 35|🇫🇷FR_2|1.4MB/s
+  port: 24667
+  server: 62.210.124.132
   skip-cert-verify: true
   sni: bing.com
   type: hysteria
   udp: true
   up: '11'
+  x-toolall-mihomo: true
 - cipher: aes-256-cfb
   name: 36|[SS] 🇫🇷 _FR_法国
   password: asdKkaskJKfnsa
