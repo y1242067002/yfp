@@ -1,4 +1,101 @@
 proxies:
+- cipher: aes-256-gcm
+  name: '19,22|🇺_RU俄羅斯丨yoyapai.com #1'
+  password: 895b4b796a357570
+  port: 10910
+  server: 176.32.35.51
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '19,22|🇷🇺_RU俄羅斯丨yoyapai.com (2) #1'
+  password: 895b4b796a357570
+  port: 10916
+  server: 176.32.35.51
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '19,22|🇷🇺_RU俄羅斯丨yoyapai.com (3) #1'
+  password: bdb313adf74c2ede
+  port: 20188
+  server: 195.133.5.207
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '19,22|🇷🇺 RU俄斯丨yoyapai.com #2'
+  port: 443
+  reality-opts:
+    public-key: y9hgkaFKFTgKL5PHsksGNKuSrd7jBysJ6rBHktu2k1o
+    short-id: 6ba85179e30d4fc2
+  server: 213.226.112.19
+  servername: id.pervye.ru
+  skip-cert-verify: false
+  sni: id.pervye.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: de34642f-21d7-49d2-a8ff-aad30750a929
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '19,22|🇺俄斯丨yoyapai.com #1'
+  port: 443
+  reality-opts:
+    public-key: xSvlclDt9Oz7WKqoCCyuT3mEGnLwyp5ciOUClsZADH8
+    short-id: d4331052
+  server: 217.177.74.229
+  servername: yandex.ru
+  skip-cert-verify: false
+  sni: yandex.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 23e18cb4-9db3-4eb1-93d3-26c62095159d
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '19,22|🇷🇺RU俄罗斯丨yoyapai.com #1'
+  port: 2027
+  reality-opts:
+    public-key: ISa-DZOI4LRRb9DHMFYm5oFqBXDjYzz0hVWUfWvzLmo
+    short-id: dc8109baf0f607ea
+  server: 78.159.247.253
+  servername: storage.yandex.net
+  skip-cert-verify: false
+  sni: storage.yandex.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 851ed0d8-a37b-452d-8ef2-5b6c2d28a060
+- client-fingerprint: random
+  grpc-opts:
+    grpc-service-name: ru-api
+  name: '19,22|🇺RU俄罗斯丨yoyapai.com (2) #1'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: aYz4_13W8gtAXGBrWeqJXtExahAJ9kUPDapqeyAlYCk
+  server: 93.188.184.150
+  servername: ru-1-2.unturned-rust-dead.lol
+  skip-cert-verify: false
+  sni: ru-1-2.unturned-rust-dead.lol
+  tls: true
+  type: vless
+  udp: true
+  uuid: c6e3c24c-ce20-4ad5-8c8c-68cb05890ea8
+- cipher: aes-256-gcm
+  name: '19,22|🇷🇺 RU俄斯丨yoyapai.com #3'
+  password: 7e1dd4c55bf85da5
+  port: 30129
+  server: 212.192.13.91
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - alpn:
   - h2
   client-fingerprint: chrome
