@@ -1828,7 +1828,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 19,37|US_speednode_0027
+- name: 19,35,37|US_speednode_0027
   password: ''
   port: 443
   server: 172.64.69.89
@@ -16289,7 +16289,7 @@ proxies:
         like Gecko) Chrome/69.0.3497.100 Safari/537.36
     path: /
   xudp: true
-- name: 19|🇺🇸US_374|5.3MB/s|K001-260618 [...
+- name: 19,35|🇩🇪DE_5|1.3MB/s|K001-260618
   password: ''
   port: 443
   server: 172.64.68.89
@@ -16299,6 +16299,7 @@ proxies:
   type: http
   udp: true
   username: ''
+  x-toolall-mihomo: true
 - client-fingerprint: chrome
   encryption: none
   name: 19|🇺🇸US_233|1.1MB/s|M003-260806 [...
@@ -22468,27 +22469,58 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20 Mbps
-  name: 35|🇺🇸US_3|1009KB/s
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
+- alterId: 0
+  cipher: auto
+  name: 35|US_1|2.5MB/s
+  network: tcp
+  port: 1270
+  server: 185.215.132.8
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
+  tls: true
+  type: vmess
   udp: true
-  up: 20 Mbps
-  x-toolall-mihomo: true
-- name: 35|🇸US_2|1.5MB/s
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 35|🇺🇸US_2|1.4MB/s
   port: 443
   server: 68.235.56.59
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 35|🇺🇸US_3|1.2MB/s
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.21
+  servername: www.bing.com
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria
+  udp: true
+  up: '20'
+  x-toolall-mihomo: true
+- name: 35|🇺🇸US_4|1.6MB/s|R002-260618
+  port: 443
+  server: 149.22.88.65
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 35|🇺🇸US_5|1.1MB/s
+  password: ''
+  port: 443
+  server: 45.33.55.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇺🇸 _US_美国_1

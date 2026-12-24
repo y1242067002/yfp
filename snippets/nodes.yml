@@ -18565,20 +18565,60 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 35|MX_1|1.2MB/s
+  name: 35|🇩🇪DE_2|1.2MB/s
   network: tcp
-  packet-encoding: xudp
   port: 1270
-  server: 151.242.20.8
+  server: 95.177.109.35
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 35|US_1|2.5MB/s
+  network: tcp
+  port: 1270
+  server: 185.215.132.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: 35|FI_1|1.1MB/s
+  password: oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w
+  port: 3036
+  server: 65.109.214.14
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 35|NL_1|1.0MB/s
+  network: tcp
+  port: 11371
+  server: 217.217.212.51
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- country: 🇬SG
+  name: 35|🇩🇪DE_6|2.8MB/s
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: sclass-c2.catcat321.com
+  type: trojan
+  udp: true
+  x-toolall-mihomo: true
 - name: 36|[Trojan] 🇧🇬 保加利亚 V2CROSS.COM
   password: MeaDiUmPlkWbZJ2BON8tz
   port: 28259
