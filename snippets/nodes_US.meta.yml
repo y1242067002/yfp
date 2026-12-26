@@ -1828,7 +1828,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 19,37|US_speednode_0170
+- name: 19,35,37|US_speednode_0170
   password: ''
   port: 443
   server: 172.64.69.89
@@ -22482,15 +22482,45 @@ proxies:
   tls: false
   type: vless
   uuid: b21ad2f4-9e4e-4258-80de-5c862cd612c5
-- name: 35|US_1|1000KB/s
-  password: ''
-  port: 443
-  server: 45.33.55.200
+- alterId: 0
+  cipher: auto
+  name: 35|US_1|1.1MB/s
+  network: tcp
+  port: 1270
+  server: 38.86.135.39
+  servername: xmfhlpy.com
   skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 35|🇸US_2|1.5MB/s
+  port: 443
+  server: 149.34.248.65
+  skip-cert-verify: true
+  sni: 149.34.248.65
   tls: true
   type: http
   udp: true
-  username: ''
+- client-fingerprint: chrome
+  encryption: none
+  name: 35|🇸US_3|1.0MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 18.160.218.56
+  servername: d76eob7wpy03j.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 17199980-6251-4e11-9e61-878a238b43d7
+  ws-opts:
+    headers:
+      Host: d76eob7wpy03j.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/63.0.3239.132 Safari/537.36
+    path: /vless
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇺🇸 _US_美国_1
