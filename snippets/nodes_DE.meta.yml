@@ -1722,13 +1722,235 @@ proxies:
   type: vless
   udp: true
   uuid: c5694dc5-39fd-4a92-8430-3837baa522a3
-- name: 37|DE_speednode_0003
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 34|德国|@ripaojiedian
+  network: tcp
   port: 443
-  server: 159.69.94.125
+  reality-opts:
+    public-key: u2PdzKen_5-t9FgXTEMyNTWEEjbVYDeBsWCTJxrZjhs
+    short-id: 4258ff6011769b10
+  server: 46.28.69.209
+  servername: www.ubuntu.com
+  tls: false
+  type: vless
+  uuid: f129b529-b45c-4c42-887f-9c311e157b5d
+- cipher: aes-256-gcm
+  name: 35|DE_1|3.8MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.145
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 35|🇪DE_2|2.6MB/s
+  network: tcp
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 35|🇪DE_3|2.1MB/s
+  network: tcp
+  port: 443
+  server: yjs5pg9hf929.dop16.com
+  servername: yjs5pg9hf929.dop16.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 74930c97-95d3-49f3-bec4-95537d57b44d
+- alterId: 0
+  cipher: auto
+  name: 35|🇩🇪DE_8|1.4MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 82.153.62.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 35|🇩🇪DE_6|2.6MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 8080
+  reality-opts:
+    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+    short-id: eb11f7630faaaf60
+  server: fdn2.code-academy.ir
+  servername: tgju.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: fe876520-8b52-4e60-b7be-3b41fb2e4c9f
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 35|🇩🇪DE_7|2.3MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 8080
+  reality-opts:
+    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+    short-id: eb11f7630faaaf60
+  server: fdn7.code-academy.ir
+  servername: tgju.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: fe876520-8b52-4e60-b7be-3b41fb2e4c9f
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  - h3
+  alterId: '0'
+  cipher: auto
+  name: 35|🇩🇪DE_9|3.5MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 2083
+  server: yjs5pg9hf929.dop16.com
+  servername: yjs5pg9hf929.dop16.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 74930c97-95d3-49f3-bec4-95537d57b44d
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 35|🇩🇪DE_10|2.1MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 64.204.147.53
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 35|🇩🇪DE_11|2.2MB/s
+  network: tcp
+  port: 1270
+  server: 64.204.147.251
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 35,37|DK_speednode_0010
+  port: 9002
+  server: 158.173.154.3
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: 35,37|DK_speednode_0014
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 35|🇩🇪DE_15|1.1MB/s
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: sclass-c2.catcat321.com
+  type: trojan
+  udp: true
+- name: 35,37|DE_speednode_0003
+  port: 443
+  server: 159.69.94.125
+  skip-cert-verify: true
+  sni: 159.69.94.125
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 35|🇪DE_17|1.2MB/s
+  network: xhttp
+  packet-encoding: xudp
+  port: 443
+  server: 45.147.159.56
+  servername: mama1a.baklajann.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: bfa64ad8-5318-405f-a715-06d5b3479681
+  xhttp-opts:
+    host: mama1a.baklajann.ru
+    mode: auto
+    path: /
+    reuse-settings:
+      h-keep-alive-period: 30
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-connections: '4'
+    sc-max-each-post-bytes: 524288
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 35|🇪DE_18|1.4MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: quiz.int.vidio.com.ex33r.eu.cc
+  servername: quiz.int.vidio.com.ex33r.eu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
+  ws-opts:
+    headers:
+      Host: quiz.int.vidio.com.ex33r.eu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /id-pusat
+  xudp: true
+- client-fingerprint: chrome
+  name: 35|🇪DE_19|3.1MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 2053
+  server: 104.26.15.138
+  servername: vp21.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp21.cc.cd
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/36.0.1985.125 Safari/537.36
+    path: /
+  xudp: true
 - name: 37|DE_speednode_0004
   port: 443
   server: 193.233.75.115

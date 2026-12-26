@@ -508,7 +508,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 19,22|🇬🇧GB_31|540KB/s|P002-260618 [d...
+  name: 19,22,35|🇧GB_1|3.7MB/s
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -1113,6 +1113,30 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- name: 35,37|SE_speednode_0124
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 35|🇧GB_3|2.2MB/s
+  network: raw
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
+    short-id: ''
+  server: 82.202.176.139
+  servername: smart-api28.maxcdn.cx
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2407da5e-ab70-47d2-89f6-faf2fc285d00
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇬🇧 英国 V2CROSS.COM
