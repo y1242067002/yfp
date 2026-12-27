@@ -935,7 +935,7 @@ proxies:
   sub_tag: M003-260806
   type: trojan
   udp: true
-- name: 22,35|🇵JP_1|2.9MB/s
+- name: 22|🇵JP_87|546KB/s|B004-260618 [48...
   password: ZWCdC3C1
   port: 42000
   server: 103.248.150.166
@@ -960,7 +960,7 @@ proxies:
   sub_tag: B007-260618
   type: ss
   udp: true
-- name: 22,35|🇯🇵JP_2|4.0MB/s|R002-260618
+- name: 22|🇯🇵JP_72|529KB/s|R002-260618 [f...
   password: EGJDy5Kg
   port: 42000
   server: 103.248.150.66
@@ -968,7 +968,6 @@ proxies:
   type: socks5
   udp: true
   username: paZFN3JA
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   name: 22|🇯🇵_JP_日本_3
   network: ws
@@ -1214,20 +1213,12 @@ proxies:
   tls: false
   type: vless
   uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
-- name: 35|🇵JP_3|1.8MB/s
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
-  type: socks5
-  udp: true
-  username: tB4vN7qP
-- name: 37|JP_speednode_0046
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
+- name: 35|🇵JP_1|3.6MB/s
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
 - name: 37|JP_speednode_0047
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246

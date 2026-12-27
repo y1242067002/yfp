@@ -1268,10 +1268,10 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- client-fingerprint: chrome
+- client-fingerprint: edge
   encryption: none
   flow: xtls-rprx-vision
-  name: 35|🇷FR_1|1.6MB/s
+  name: 35|🇷FR_2|1.5MB/s
   network: tcp
   packet-encoding: xudp
   port: 8443
@@ -1285,26 +1285,42 @@ proxies:
   udp: true
   uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
   xudp: true
-- name: 35,37|FR_speednode_0020
-  port: 443
-  server: 82.66.235.221
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
+- client-fingerprint: firefox
   name: 35|🇷FR_3|1.3MB/s
-  port: 36699
-  server: 163.172.117.163
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
+  network: xhttp
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: OhQq-WITYawGEDsNMCJRKyEtJSydJQwu17_uicW5D0c
+    short-id: 789c12ff18bc7991
+  server: 138.124.78.116
+  servername: 138.124.78.116
+  tls: true
+  type: vless
   udp: true
-  up: '11'
-  x-toolall-mihomo: true
+  uuid: c3b671ab-3673-4ec9-9a98-e027401c8e08
+  xhttp-opts:
+    mode: auto
+    path: /a664e4bc59299ff73a51
+  xudp: true
+- client-fingerprint: firefox
+  name: 35|🇫🇷FR_4|1.7MB/s
+  network: xhttp
+  packet-encoding: xudp
+  port: 8445
+  reality-opts:
+    public-key: 00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo
+    short-id: ''
+  server: 138.124.78.116
+  servername: fra.crovani.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c3b671ab-3673-4ec9-9a98-e027401c8e08
+  xhttp-opts:
+    mode: auto
+    path: /fef0ec0b
+  xudp: true
 - cipher: aes-256-cfb
   name: 36|[SS] 🇫🇷 _FR_法国
   password: asdKkaskJKfnsa
@@ -1312,9 +1328,32 @@ proxies:
   server: 51.158.54.209
   type: ss
   udp: true
+- name: 37|FR_speednode_0016
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 37|FR_speednode_0018
+  password: 'null'
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: 37|FR_speednode_0019
   port: 19362
   server: 51.159.225.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 37|FR_speednode_0020
+  port: 443
+  server: 82.66.235.221
   skip-cert-verify: true
   tls: true
   type: http
