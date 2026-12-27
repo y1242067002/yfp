@@ -1769,3 +1769,18 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 36|[VMess] 🇨🇦 _CA_加拿大
+  network: ws
+  port: 80
+  server: 108.181.10.17
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 474e8680-701f-11ee-b436-205c6d5f5d78
+  ws-opts:
+    headers:
+      Host: teams.microsoft.com
+    path: /
