@@ -274,14 +274,7 @@ proxies:
   tls: false
   type: vless
   uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
-- name: 35,37|SG_speednode_0149
-  port: 443
-  server: 154.26.138.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 35|🇬SG_2|1.1MB/s
+- name: 35|SG_1|2.1MB/s
   password: ''
   port: 9443
   server: 149.88.99.209
@@ -291,19 +284,42 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- down: ''
-  fingerprint: ''
-  name: 35|🇬SG_3|3.3MB/s
-  obfs: salamander
-  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
-  port: 443
-  server: 66.42.62.253
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
+- client-fingerprint: chrome
+  name: 35|🇬SG_3|2.2MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: 172.64.150.13
+  servername: mohammad38526.pages.dev
+  tls: true
+  type: vless
   udp: true
-  up: ''
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: mohammad38526.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  name: 35|🇸🇬SG_4|3.1MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: cf.090227.xyz
+  servername: liusuyan.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: 889fa37f-6bce-4674-8a49-1cc435e11de7
+  ws-opts:
+    headers:
+      Host: liusuyan.cc.cd
+      User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /proxyip=ProxyIP.SG.CMLiussss.Net
+  xudp: true
 - name: 37|SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -461,6 +477,13 @@ proxies:
 - name: 37|SG_speednode_0147
   port: 443
   server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 37|SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http

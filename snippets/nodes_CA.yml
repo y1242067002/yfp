@@ -1769,6 +1769,26 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 35|CA_1|1.9MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: florida-secret-amazing-roll.trycloudflare.com
+  servername: florida-secret-amazing-roll.trycloudflare.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  ws-opts:
+    headers:
+      Host: florida-secret-amazing-roll.trycloudflare.com
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 36|[VMess] 🇨🇦 _CA_加拿大
