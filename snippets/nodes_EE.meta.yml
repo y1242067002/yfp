@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19,22|🇪🇪EE爱沙尼亚丨yoyapai.com (2)_2
+  name: 19|🇪EE爱沙尼亚丨yoyapai.com (2)
   port: 443
   reality-opts:
     public-key: uqLRHVERHP974FJk39ltiV8pkcGAWYKJfOJ1nMALahU
@@ -18,7 +18,7 @@ proxies:
   - http/1.1
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '19,22|🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.c... #2'
+  name: 19|🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.c...
   port: 443
   server: 138.124.100.128
   servername: ee4.fast-connect-service.site
@@ -28,26 +28,10 @@ proxies:
   type: vless
   udp: true
   uuid: 88888888-8888-8888-8888-888888888888
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 35|🇪EE_1|1.0MB/s
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 35|🇪EE_2|1.2MB/s
+  name: 35|🇪EE_1|1.3MB/s
   network: tcp
   packet-encoding: xudp
   port: 443
