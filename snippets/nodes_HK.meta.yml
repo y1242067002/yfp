@@ -245,23 +245,11 @@ proxies:
   type: vless
   udp: true
   uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 35|HK_1|2.1MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: gdp-permalink-miscellaneous-canal.trycloudflare.com
-  servername: gdp-permalink-miscellaneous-canal.trycloudflare.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
+- name: 35|HK_1|1.3MB/s
+  password: admin
+  port: 8899
+  server: 47.242.19.215
+  skip-cert-verify: true
+  type: socks5
   udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: gdp-permalink-miscellaneous-canal.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-  xudp: true
+  username: admin

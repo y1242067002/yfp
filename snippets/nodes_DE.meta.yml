@@ -981,45 +981,24 @@ proxies:
   server: 82.153.62.145
   type: ss
   udp: true
-- client-fingerprint: qq
-  name: 35|DE_1|2.4MB/s
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: cRcMHBINYhopxGeYOT1E4LPSyrsdLCd7DM3Gvns1PCU
-    short-id: ae4e275e5d113779
-  server: 27septgerm.site
-  servername: 27septgerm.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: 095b6e01-7358-4704-b3fe-8602840d03fb
-  xhttp-opts:
-    host: 27septgerm.site
-    mode: auto
-    path: /475773b5b7fa/a8c60ea7
-- client-fingerprint: qq
-  name: 35|🇩🇪DE_2|2.5MB/s
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: cRcMHBINYhopxGeYOT1E4LPSyrsdLCd7DM3Gvns1PCU
-    short-id: ae4e275e5d113779
-  server: 27septgerm.site
-  servername: 27septgerm.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: bb544be2-276d-4b82-8a2a-a07dd811d8e6
-  xhttp-opts:
-    host: 27septgerm.site
-    mode: auto
-    path: /475773b5b7fa/a8c60ea7
 - alterId: 0
   cipher: auto
-  name: 35|🇩🇪DE_5|1.4MB/s
+  name: 35|🇩🇪DE_4|1.8MB/s
   network: tcp
   packet-encoding: xudp
+  port: 1270
+  server: 64.204.147.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 35|🇩🇪DE_2|2.5MB/s
+  network: tcp
   port: 1270
   server: 82.153.62.171
   servername: xmfhlpy.com
@@ -1028,104 +1007,92 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: 35|🇪DE_7|1.4MB/s
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 35|🇩🇪DE_9|1.6MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 35|🇩🇪DE_11|3.9MB/s
-  obfs: salamander
-  obfs-password: 3EVwb0oCVHdstdqF
-  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
-  port: 8444
-  server: 89.163.239.238
-  skip-cert-verify: true
-  sni: vpn.local
-  type: hysteria2
-  udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  name: 35|🇩🇪DE_12|1.4MB/s
+  name: 35|🇩🇪DE_3|3.0MB/s
   network: tcp
+  packet-encoding: xudp
   port: 1270
-  server: 136.176.124.8
+  server: 64.204.147.98
   servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 35,37|DE_speednode_0005
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 35,37|DE_speednode_0006
+  password: None
+  port: 443
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 35,37|DK_speednode_0009
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 35,37|DK_speednode_0010
+  port: 9002
+  server: 158.173.154.3
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  http-opts:
+    headers:
+      Host:
+      - /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path:
+    - /
+  name: 35|🇪DE_9|1.6MB/s
+  network: http
+  packet-encoding: xudp
+  port: 8080
+  server: inexall.cloudvipgamefall.ir
+  servername: newnexip1.nexvpnfun.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6fcb2fa4-daf7-42d0-ba5b-9158dc06646d
+  xudp: true
 - alpn:
   - h2
-  client-fingerprint: firefox
-  encryption: none
-  name: 35|🇪DE_13|1.7MB/s
+  client-fingerprint: ios
+  encryption: mlkem768x25519plus.native.0rtt.nFN0tR3H3nIOnnWJapWAc3PolHPJ3Jfj7vQJGBhy9Hw
+  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+  name: 35|🇩🇪DE_10|2.4MB/s
   network: xhttp
   packet-encoding: xudp
   port: 443
-  server: nz.bot.nu
-  servername: nz.bot.nu
+  server: 167.82.66.22
+  servername: cdn.akamai.steamstatic.com
   tls: true
   type: vless
   udp: true
-  uuid: 789b6cbf-9b4a-4a89-826e-f341b1b83542
+  uuid: 56b7e775-9797-4b72-b89c-f3dbf9db8c81
   xhttp-opts:
-    host: nz.bot.nu
+    host: gage.global.ssl.fastly.net
     mode: auto
-    path: /media/stream/chunk/v2/
-    reuse-settings:
-      c-max-reuse-times: 128-256
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-    seq-key: id
-    seq-placement: query
-    session-key: session
-    session-length: '12'
-    session-placement: path
-    session-table: Base62
-    x-padding-bytes: 5-15
-    x-padding-header: api-v2
-    x-padding-key: sideKey
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: query
+    path: /
   xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: cookies-reality-grpc
-  name: 35|🇩🇪DE_14|1.3MB/s
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: lrSZxWMNzoCQDK5SbPHy0Iy_P3zZFfb88VHNQyhhbSc
-    short-id: 5e4f8578761d2974
-  server: 144.31.34.176
-  servername: e2.cookiesvpn.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: da2eb7cb-3d82-597a-80de-ddde254f8b0e
-  xudp: true
-- name: 35|🇩🇪DE_15|3.1MB/s
+- name: 35|🇩🇪DE_11|2.4MB/s
   password: 'null'
-  port: 443
-  server: 172.64.69.89
+  port: 9002
+  server: 158.173.154.3
   skip-cert-verify: true
   tls: true
   type: http
@@ -1139,21 +1106,6 @@ proxies:
   type: http
   udp: true
 - name: 37|DE_speednode_0004
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 37|DE_speednode_0005
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 37|DE_speednode_0006
-  password: None
   port: 443
   server: 193.233.75.115
   skip-cert-verify: true
