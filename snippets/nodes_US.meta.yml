@@ -6249,7 +6249,7 @@ proxies:
     max-early-data: 2560
     path: /1WWzkWgNslKTcceU
   xudp: true
-- name: 19,35,37|US_speednode_0195
+- name: 19,37|US_speednode_0195
   password: ''
   port: 9002
   server: 138.199.35.197
@@ -22457,57 +22457,7 @@ proxies:
     headers:
       Host: anecdotal-part.video-streams.org
     path: '%2Fws'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 35|🇸US_2|1002KB/s
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.20
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  udp: true
-  up: '100'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 35|🇺🇸US_3|1.1MB/s
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  udp: true
-  up: '20'
-  x-toolall-mihomo: true
-- name: 35,37|US_speednode_0226
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sni: 138.199.35.198
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 35,37|US_speednode_0223
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  sni: 138.199.35.209
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 35|🇺🇸US_6|1.2MB/s|K001-260618
-  password: ''
+- name: 35|🇸US_1|1.2MB/s|K001-260618
   port: 443
   server: 167.88.60.242
   skip-cert-verify: true
@@ -22515,7 +22465,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  username: ''
   x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
@@ -22795,6 +22744,22 @@ proxies:
 - name: 37|US_speednode_0219
   port: 9002
   server: 138.199.35.202
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 37|US_speednode_0223
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 37|US_speednode_0226
+  port: 9002
+  server: 138.199.35.198
   skip-cert-verify: true
   tls: true
   type: http
