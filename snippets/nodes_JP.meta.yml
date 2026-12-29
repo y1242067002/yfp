@@ -627,7 +627,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 33,34,35|🇵JP_2|4.3MB/s
+  name: 33,34|日本2|@ripaojiedian
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -738,13 +738,13 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 35|🇵JP_1|1009KB/s
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  type: socks5
+- name: 35|🇵JP_1|5.3MB/s
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-  username: paZFN3JA
 - name: 37|JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
