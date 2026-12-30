@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 19|🇸SG新加坡丨yoyapai.com
+  name: '19,22|🇸SG新加坡丨yoyapai.com #1'
   network: ws
   port: 443
   server: 103.25.202.102
@@ -16,7 +16,7 @@ proxies:
       Host: asia.csmaster.site
     path: /
 - client-fingerprint: chrome
-  name: 19|🇬SG新加坡丨yoyapai.com (2)
+  name: '19,22|🇬SG新加坡丨yoyapai.com (2) #1'
   network: ws
   port: 443
   server: 104.21.28.176
@@ -30,57 +30,185 @@ proxies:
       Host: sg.lovehk.xyz
     path: /Singapore1
 - cipher: aes-256-gcm
-  name: 19|SG(mibei77.com 米贝节点分享)
+  name: 19,22|🇬SG_12|525KB/s|M003-260806 [01...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.142.9
-  skip-cert-verify: false
-  tls: false
+  server: 82.110.49.18
+  sub_tag: M003-260806
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19|SG新加坡(mibei77.com 米贝节点分享) (2)
+  name: 19,22|🇬SG_10|521KB/s|Z001-260618 [0b...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.142.209
-  skip-cert-verify: false
-  tls: false
+  server: 91.124.168.18
+  sub_tag: Z001-260618
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 19|SG新加坡(mibei77.com 米贝节点分享) (4)
-  port: 1270
-  server: 158.173.142.208
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: unsafe
-  name: 19,29|请加电报群防止失联
-  network: ws
-  port: 443
-  server: 43.170.8.95
-  servername: jp3.yohototo.top
-  skip-cert-verify: true
-  sni: jp3.yohototo.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
 - cipher: aes-256-gcm
-  name: 19|SG_10|524KB/s|F003-260618 [325...
+  name: 19,22|🇬SG_13|519KB/s|A004-260618 [1f...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.83.114.108
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19|🇬SG_14|517KB/s|A004-260618 [30...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.119.143.20
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '19,22|🇬SG_6|518KB/s|F003-260618 [325... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 164.37.216.9
   sub_tag: F003-260618
+  type: ss
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 19|🇬SG_16|1.2MB/s|M003-260806 [33...
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.16.117.219
+  servername: xx.jimobenpao.com
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /
+  xudp: true
+- cipher: aes-256-gcm
+  name: 19|🇬SG_7|523KB/s|A004-260618 [366...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 147.136.86.18
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19,22|🇬SG_3|514KB/s|F003-260618 [486...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 155.117.215.18
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19,22|SG_7|515KB/s|A004-260618 [52f1...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 147.136.86.9
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19,22|🇸🇬SG_8|522KB/s|A004-260618 [5b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.119.143.11
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19,22|🇸SG_9|529KB/s|C001-260618 [768...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  sub_tag: C001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19,22|🇬SG_5|522KB/s|A004-260618 [940...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 164.37.216.18
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19|🇸🇬SG_18|520KB/s|F003-260618 [9...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19,22|🇬SG_1|526KB/s|F003-260618 [e5b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 155.117.215.9
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19,22|🇬SG_4|515KB/s|C001-260618 [ece...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.134.118.18
+  sub_tag: C001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇬SG_20|513KB/s|A004-260618 [28...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.49
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇬SG_16|518KB/s|M003-260806 [59...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.229.48.9
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇬SG_18|516KB/s|M003-260806 [67...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.83
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇸SG_22|526KB/s|M003-260806 [ad...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.50
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇸🇬SG_23|521KB/s|M003-260806 [b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.53
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|SG_14|515KB/s|A004-260618 [f91...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.209
+  sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305

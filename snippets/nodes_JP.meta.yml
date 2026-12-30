@@ -1,5 +1,5 @@
 proxies:
-- name: 19|JP丨yoyapai.com
+- name: '19,22|JP丨yoyapai.com #1'
   network: ws
   port: 443
   server: 89.125.244.28
@@ -14,7 +14,7 @@ proxies:
     headers:
       Host: notls.lukongtou.eu.org
     path: Telegram-WangCai2🇨🇳
-- name: 19|🇵JP日本節點丨yoyapai.com (2)
+- name: '19,22|🇵JP日本節點丨yoyapai.com (2) #1'
   network: ws
   port: 443
   server: 154.197.88.253
@@ -31,7 +31,7 @@ proxies:
     path: Telegram-WangCai2🇨🇳
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|🇵JP日本丨yoyapai.com
+  name: '19,22|🇵JP日本丨yoyapai.com #1'
   port: 443
   reality-opts:
     public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
@@ -44,7 +44,39 @@ proxies:
   type: vless
   udp: true
   uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
-- name: 19|🇯🇵JP日本丨yoyapai.com (2)
+- client-fingerprint: chrome
+  name: '19,22|🇯🇵日本丨yoyapai.com #1'
+  network: ws
+  port: 8443
+  server: 82.40.42.204
+  servername: rubifen.adaspoloandco.com
+  skip-cert-verify: false
+  sni: rubifen.adaspoloandco.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
+  ws-opts:
+    headers:
+      Host: rubifen.adaspoloandco.com
+    path: /GOrbEh
+- client-fingerprint: chrome
+  name: '19,22|🇵日本丨yoyapai.com (2) #1'
+  network: ws
+  port: 8443
+  server: 45.192.200.66
+  servername: rubifen.adaspoloandco.com
+  skip-cert-verify: false
+  sni: rubifen.adaspoloandco.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
+  ws-opts:
+    headers:
+      Host: rubifen.adaspoloandco.com
+    path: /GOrbEh
+- name: '19,22|JP丨yoyapai.com (2) #1'
   network: ws
   port: 18122
   server: 155.248.168.35
@@ -59,7 +91,7 @@ proxies:
     headers:
       Host: notls.lukongtou.eu.org
     path: Telegram-WangCai2🇨🇳
-- name: 19|🇯🇵JP日本丨yoyapai.com (3)
+- name: '19,22|🇯🇵JP日本丨yoyapai.com (3) #1'
   network: ws
   port: 11424
   server: 38.47.96.220
@@ -76,7 +108,7 @@ proxies:
     path: Telegram-WangCai2🇨🇳
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 19|JP日本丨yoyapai.com
+  name: '19,22|JP日本丨yoyapai.com #1'
   port: 443
   reality-opts:
     public-key: d1LjsQHtTCj7kHx2LHFisVDPc_xOtKnugy5YRFKXqUs
@@ -90,28 +122,95 @@ proxies:
   udp: true
   uuid: 12e35bfe-1e79-4cf1-8a8e-22a242e97408
 - cipher: aes-256-gcm
-  name: 19|🇵JP日本丨yoyapai.com (4)
+  name: '19,22|🇵JP日本丨yoyapai.com (4) #1'
   password: '!!str 123456'
   port: 5555
   server: 47.91.15.175
   skip-cert-verify: false
+  sub_tag: B004-260618
   tls: false
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 19|🇵JP_31|681KB/s|A004-260618 [f2...
-  network: tcp
-  password: UX82473651
+  flow: xtls-rprx-vision
+  name: 19,22|DE德国(mibei77.com 米贝节点分享) (4)_3
   port: 443
-  server: logical-kodiak.otter826.click
-  skip-cert-verify: true
-  sni: logical-kodiak.otter826.click
-  sub_tag: A004-260618
-  type: trojan
+  reality-opts:
+    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
+    short-id: a42edba9fd083572
+  server: 176.12.79.55
+  servername: kz2.s812331.shop
+  skip-cert-verify: false
+  sni: kz2.s812331.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
+- client-fingerprint: chrome
+  name: '19,22|JP日本(mibei77.com 米贝节点分享) (2) #1'
+  network: ws
+  port: 26418
+  server: 154.31.112.237
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  skip-cert-verify: false
+  sni: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: ab2a5cc0-11d1-4bc4-a9d4-b5654ad18dc4
+  ws-opts:
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+    path: /@Marisa_kristi
+- name: 19,22|JP日本(mibei77.com 米贝节点分享) (2)_2
+  network: ws
+  port: 443
+  server: 207.65.189.9
+  servername: spsudu.pages.dev
+  skip-cert-verify: false
+  sni: spsudu.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
+  ws-opts:
+    headers:
+      Host: spsudu.pages.dev
+    path: /
+- cipher: aes-256-gcm
+  name: 19|JP_101|750KB/s|A001-260618 [00...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.16.102
+  sub_tag: A001-260618
+  type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 19|JP_46|647KB/s|A004-260618 [1f7...
+  name: 19,22|JP_66|637KB/s|A004-260618 [15e...
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 136.176.200.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: aes-256-gcm
+  name: 19|🇯🇵JP_105|696KB/s|M003-260806 [...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.15.55
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 19,22|🇵JP_30|648KB/s|A004-260618 [1f...
   network: raw
   packet-encoding: xudp
   port: 11371
@@ -125,15 +224,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
-  name: 19|🇵JP_91|728KB/s|B006-260618 [24...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.249.205
-  sub_tag: B006-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇯🇵JP_55|742KB/s|F003-260618 [2...
+  name: 19,22|JP_38|700KB/s|F003-260618 [269...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.18
@@ -141,32 +232,24 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19|🇵JP_88|756KB/s|M003-260806 [2e...
-  password: '!!str 123456'
-  port: 5555
-  server: 47.74.9.21
-  sub_tag: M003-260806
+  name: 19,22|🇵JP_70|884KB/s|A004-260618 [2d...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.148.27
+  sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19|🇯🇵JP_86|717KB/s|A001-260618 [3...
+  name: 19,22|JP_77|777KB/s|A004-260618 [35d...
   password: '!!str 123456'
   port: 5555
-  server: 8.216.9.42
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇵JP_79|673KB/s|A001-260618 [39...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.6.223
-  sub_tag: A001-260618
+  server: 8.216.8.185
+  sub_tag: A004-260618
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇵JP_84|687KB/s|A004-260618 [3a...
+  name: 19,22|🇵JP_53|681KB/s|A004-260618 [3a...
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -180,7 +263,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
-  name: 19|🇵JP_34|636KB/s|C001-260618 [40...
+  name: 19,22|🇵JP_6|741KB/s|C001-260618 [40a...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.9
@@ -188,7 +271,15 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 19|🇵JP_61|677KB/s|A004-260618 [42...
+  name: 19|🇵JP_90|739KB/s|M003-260806 [41...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.222.150
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19,22|🇵JP_42|657KB/s|A004-260618 [42...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 163.8.44.18
@@ -198,7 +289,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 19|🇵JP_13|632KB/s|C001-260618 [bc...
+  name: 19,22|JP_15|642KB/s|C001-260618 [bc8...
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -214,7 +305,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 19|JP_53|714KB/s|C001-260618 [862...
+  name: 19,22|JP_36|682KB/s|C001-260618 [862...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -227,17 +318,9 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- cipher: aes-256-gcm
-  name: 19|JP_93|670KB/s|A001-260618 [583...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.18.167
-  sub_tag: A001-260618
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇵JP_85|600KB/s|A004-260618 [58...
+  name: 19,22|🇵JP_54|615KB/s|A004-260618 [58...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -252,7 +335,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇵JP_32|663KB/s|A004-260618 [9b...
+  name: 19,22|🇵JP_3|693KB/s|A004-260618 [9b9...
   network: ws
   packet-encoding: xudp
   port: 8880
@@ -270,16 +353,16 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
   xudp: true
 - cipher: aes-256-gcm
-  name: 19|🇯🇵JP_94|759KB/s|B007-260618 [5...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.211.128.146
-  sub_tag: B007-260618
+  name: 19,22|🇵JP_71|712KB/s|A004-260618 [62...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.148.9
+  sub_tag: A004-260618
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇵JP_81|737KB/s|A004-260618 [68...
+  name: 19,22|JP_50|677KB/s|A004-260618 [688...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -294,7 +377,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇯🇵JP_47|651KB/s|A004-260618 [6...
+  name: 19,22|🇵JP_31|638KB/s|A004-260618 [68...
   network: raw
   packet-encoding: xudp
   port: 11371
@@ -309,7 +392,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇯🇵JP_73|713KB/s|A004-260618 [a...
+  name: 19,22|JP_68|709KB/s|A004-260618 [a4a...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -324,7 +407,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇵JP_60|647KB/s|A004-260618 [71...
+  name: 19,22|🇵JP_40|611KB/s|A004-260618 [71...
   network: raw
   packet-encoding: xudp
   port: 1270
@@ -339,7 +422,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇯🇵JP_8|590KB/s|A004-260618 [71...
+  name: 19,22|🇯🇵JP_75|531KB/s|A004-260618 [7...
   network: ws
   packet-encoding: xudp
   port: 80
@@ -359,7 +442,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 19|🇯🇵JP_35|645KB/s|A001-260618 [d...
+  name: 19,22|🇵JP_22|630KB/s|A001-260618 [d3...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -372,17 +455,9 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- cipher: aes-256-gcm
-  name: 19|🇯🇵JP_89|788KB/s|A004-260618 [7...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.5.230
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇵JP_43|630KB/s|A004-260618 [78...
+  name: 19,22|🇵JP_27|645KB/s|A004-260618 [78...
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -395,9 +470,17 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- cipher: aes-256-gcm
+  name: 19|🇵JP_104|774KB/s|M003-260806 [7...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.1.127
+  sub_tag: M003-260806
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇵JP_37|699KB/s|A001-260618 [e6...
+  name: 19,22|JP_63|714KB/s|A001-260618 [e60...
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -410,9 +493,17 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- cipher: aes-256-gcm
+  name: 19,22|🇵JP_64|765KB/s|A004-260618 [87...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.103.207
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇯🇵JP_80|634KB/s|A004-260618 [8...
+  name: 19,22|🇵JP_49|593KB/s|A004-260618 [87...
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -426,24 +517,27 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
-  name: 19|🇵JP_56|721KB/s|A004-260618 [87...
+  name: 19|🇵JP_85|772KB/s|A004-260618 [87...
   password: '!!str 123456'
   port: 5555
   server: 8.216.9.15
   sub_tag: A004-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 19|JP_78|760KB/s|A004-260618 [94f...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.198.176
-  sub_tag: A004-260618
-  type: ss
+- client-fingerprint: chrome
+  name: 19|🇵JP_82|669KB/s|M003-260806 [8a...
+  network: tcp
+  password: F3NzMNuYnG7akU2mSlBY
+  port: 8443
+  server: 193.123.160.109
+  skip-cert-verify: true
+  sni: 193.123.160.109
+  sub_tag: M003-260806
+  type: trojan
   udp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇵JP_82|622KB/s|A004-260618 [95...
+  name: 19,22|JP_51|577KB/s|A004-260618 [95a...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -458,7 +552,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇵JP_67|620KB/s|R001-260618 [a7...
+  name: 19,22|🇵JP_45|638KB/s|R001-260618 [a7...
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -472,40 +566,16 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
-  name: 19|🇵JP_95|682KB/s|M003-260806 [b6...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.3.160
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇵JP_92|764KB/s|B006-260618 [bb...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.211.129.80
-  sub_tag: B006-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇵JP_65|759KB/s|B007-260618 [c7...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.19.169
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇵JP_90|717KB/s|B007-260618 [c8...
-  password: '!!str 123456'
-  port: 5555
-  server: 47.74.41.139
-  sub_tag: B007-260618
+  name: 19,22|🇵JP_72|670KB/s|A004-260618 [cc...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.148.18
+  sub_tag: A004-260618
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇯🇵JP_83|628KB/s|A004-260618 [d...
+  name: 19,22|🇯🇵JP_52|751KB/s|A004-260618 [d...
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -518,9 +588,131 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 19,22|🇵JP_79|616KB/s|M003-260806 [d8...
+  network: ws
+  packet-encoding: xudp
+  port: 2082
+  server: 126.25.69.241
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+  xudp: true
 - alterId: 0
   cipher: auto
-  name: 19|🇵JP_3|663KB/s|A004-260618 [d82...
+  name: 19,22|🇯🇵JP_62|643KB/s|A004-260618 [d...
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 136.176.200.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: chacha20-ietf-poly1305
+  name: 19|JP_99|576KB/s|A004-260618 [e3b...
+  password: rTAXUE1Txj2TDUAV6OCwWw
+  port: 1081
+  server: jp.sth-outline.giize.com
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 19,22|JP_13|815KB/s|A001-260618 [f41...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.9
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 19,22|🇯🇵_JP_日本_2
+  network: ws
+  port: 443
+  server: 35.72.179.15
+  servername: shuma.ccwu.cc
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+  ws-opts:
+    headers:
+      Host: shuma.ccwu.cc
+    path: /
+- cipher: aes-256-gcm
+  name: 22|JP_91|779KB/s|B004-260618 [1ee...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.211.131.30
+  sub_tag: B004-260618
+  type: ss
+  udp: true
+- name: 22|JP_96|659KB/s|A004-260618 [573...
+  network: ws
+  packet-encoding: xudp
+  port: 52923
+  server: 140.245.91.236
+  sub_tag: A004-260618
+  type: vless
+  udp: true
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/65.0.3325.181 Safari/537.36
+    path: /
+  xudp: true
+- cipher: aes-256-gcm
+  name: 22|🇯🇵JP_105|725KB/s|M003-260806 [...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.3.83
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_104|732KB/s|M003-260806 [7...
+  password: '!!str 123456'
+  port: 5555
+  server: 47.91.16.50
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇵JP_102|766KB/s|B006-260618 [c...
+  password: '!!str 123456'
+  port: 5555
+  server: 47.91.18.202
+  sub_tag: B006-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|JP_83|757KB/s|M003-260806 [c90...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.0.168
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇵JP_84|683KB/s|A004-260618 [d8...
   network: ws
   packet-encoding: xudp
   port: 80
@@ -537,54 +729,21 @@ proxies:
     path: /cctv13.m3u8
   xudp: true
 - cipher: aes-256-gcm
-  name: 19|🇵JP_69|715KB/s|M003-260806 [de...
+  name: 22|🇵JP_86|777KB/s|A001-260618 [da...
   password: '!!str 123456'
   port: 5555
-  server: 47.74.27.11
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 19|🇵JP_59|726KB/s|M003-260806 [f7...
-  network: tcp
-  password: UX82473651
-  port: 443
-  server: 94.177.131.173
-  skip-cert-verify: false
-  sni: logical-kodiak.otter826.click
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇯🇵JP_68|713KB/s|B007-260618 [e...
-  password: '!!str 123456'
-  port: 5555
-  server: 8.211.131.30
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 19|🇵JP_11|701KB/s|A001-260618 [f4...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.9
+  server: 8.209.221.90
   sub_tag: A001-260618
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 19|🇯🇵JP_64|639KB/s|A004-260618 [f...
-  network: tcp
-  packet-encoding: xudp
-  port: 32515
-  server: 141.11.139.102
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
+- cipher: aes-256-gcm
+  name: 22|🇵JP_92|769KB/s|A001-260618 [eb...
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.18.189
+  sub_tag: A001-260618
+  type: ss
   udp: true
-  uuid: 081dbf5a-d8b6-40c8-96f8-3c4ca9f50442
-  xudp: true
 - client-fingerprint: chrome
   name: 33|🇯🇵 日本4|@ripaojiedian
   network: ws
@@ -823,19 +982,6 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- alterId: 0
-  cipher: auto
-  name: 35|JP_1|4.7MB/s
-  network: ws
-  port: 16617
-  server: u11ou.xiaoyan.io
-  type: vmess
-  udp: true
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      Host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
 - name: 37|JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
