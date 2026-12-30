@@ -1675,20 +1675,20 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 33,34|加拿大|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
+- alterId: 0
+  cipher: auto
+  name: 35|CA_1|3.0MB/s
+  network: ws
+  port: 16641
+  server: t6c4u.xiaoyan.io
+  type: vmess
   udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
-- name: 35|CA_1|2.9MB/s
+  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
+  ws-opts:
+    headers:
+      Host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
+    path: /
+- name: 35|🇦CA_2|1.4MB/s
   obfs: salamander
   obfs-password: KCxd7iT2uwrrWvLM
   password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
@@ -1699,7 +1699,7 @@ proxies:
   type: hysteria2
   udp: true
   x-toolall-mihomo: true
-- name: 35|🇦CA_2|1.5MB/s
+- name: 35|🇨🇦CA_3|1.1MB/s
   password: ''
   port: 443
   server: 206.223.183.16

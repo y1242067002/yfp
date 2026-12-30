@@ -958,83 +958,41 @@ proxies:
     headers:
       Host: orbylume.my.to
     path: /tvpn-trojan/bg
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 33,34|德国2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc
-    short-id: ed01ae834922b965
-  server: 47.254.173.61
-  servername: www.ubuntu.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 33,34|德国|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: 35|DE_1|3.2MB/s
-  network: http
-  port: 80
-  server: grs2.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- alterId: '0'
-  cipher: auto
-  name: 35|🇪DE_4|1.4MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 64.204.147.62
-  servername: xmfhlpy.com
+- name: 27,28|vpnbaz
+  obfs: salamander
+  obfs-password: 141bykif4148rtll
+  password: 5wnfo81jw35128k0
+  port: 48295
+  server: 31.76.27.151
   skip-cert-verify: false
-  tls: true
-  type: vmess
+  sni: 31.76.27.151
+  tls: false
+  type: hysteria2
+- cipher: chacha20-ietf-poly1305
+  name: 33,35|🇱NL_3|2.8MB/s
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- encryption: none
-  name: 35|🇪DE_5|3.7MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 80
-  server: 104.27.110.37
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 35|DE_1|1.6MB/s
+  network: xhttp
+  port: 443
+  server: img.lumenassets.top
+  servername: img.lumenassets.top
+  tls: true
   type: vless
   udp: true
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
-  ws-opts:
-    headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/65.0.3325.181 Safari/537.36
-    path: /api/ws
-  xudp: true
-- name: 35|🇩🇪DE_6|2.8MB/s
+  uuid: ce93f248-c943-497e-800d-670bdaf40366
+  xhttp-opts:
+    host: img.lumenassets.top
+    mode: auto
+    path: /assets/e23e6cf04eeeefcc
+- name: 35|🇩🇪DE_3|1.0MB/s
   password: None
   port: 443
   server: 149.36.50.1
@@ -1043,85 +1001,35 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 35,37|DE_speednode_0004
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 35,37|DK_speednode_0010
-  port: 9002
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 35,37|DK_speednode_0013
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
   encryption: none
-  name: 35|🇩🇪DE_12|1.8MB/s
-  network: ws
+  name: 35|🇪DE_4|1.8MB/s
+  network: xhttp
   packet-encoding: xudp
   port: 443
-  server: 66.151.43.131
-  servername: xinlove.pages.dev
+  server: media.lumenassets.top
+  servername: media.lumenassets.top
   tls: true
   type: vless
   udp: true
-  uuid: 62b94836-6a13-433f-958c-f40362e9c272
-  ws-opts:
-    headers:
-      Host: xinlove.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.89 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  name: 35|🇩🇪DE_13|2.9MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: columbia.edu
-  servername: wallweb-4ez.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  ws-opts:
-    headers:
-      Host: wallweb-4ez.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.106 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  name: 35|🇩🇪DE_15|2.0MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 2053
-  server: 104.26.14.111
-  servername: pilot4f8f.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: pilot4f8f.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/63.0.3239.84 Safari/537.36
-    path: /
+  uuid: ce93f248-c943-497e-800d-670bdaf40366
+  xhttp-opts:
+    mode: auto
+    path: /assets/2d7fabfa0608cc00
   xudp: true
 - name: 37|DE_speednode_0003
   port: 443
   server: 159.69.94.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 37|DE_speednode_0004
+  port: 443
+  server: 193.233.75.115
   skip-cert-verify: true
   tls: true
   type: http
