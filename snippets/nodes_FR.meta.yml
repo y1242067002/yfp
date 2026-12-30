@@ -932,7 +932,20 @@ proxies:
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 35|FR_1|1.5MB/s
+  name: 35|FR_1|1.2MB/s
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 35|🇫🇷FR_2|2.3MB/s
   port: 24667
   protocol: udp
   server: 62.210.70.191
@@ -944,7 +957,7 @@ proxies:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
   down: '20'
-  name: 35|🇫🇷FR_2|1.3MB/s
+  name: 35|🇫🇷FR_3|1.2MB/s
   port: 55668
   server: 195.154.44.227
   skip-cert-verify: true
@@ -960,14 +973,6 @@ proxies:
   type: ss
   udp: true
 - name: 37|FR_speednode_0016
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 37|FR_speednode_0017
-  password: None
   port: 23856
   server: 51.159.225.196
   skip-cert-verify: true
