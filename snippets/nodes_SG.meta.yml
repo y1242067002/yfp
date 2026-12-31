@@ -211,24 +211,9 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 28|🇸SG-@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 46.137.197.140
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- cipher: chacha20-ietf-poly1305
-  name: 33|🇸🇬 新加坡|@ripaojiedian
-  password: '!!str 428873705822'
-  port: 30341
-  server: 172.104.52.204
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 33,34|新加坡2|@ripaojiedian
+  name: 33,34|新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -241,43 +226,7 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
-- name: 35,37|SG_speednode_0129
-  port: 443
-  server: 185.250.38.135
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 35,37|SG_speednode_0138
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 35,37|SG_speednode_0143
-  port: 443
-  server: 154.26.138.246
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 35,37|SG_speednode_0149
-  port: 443
-  server: 154.26.138.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 35|🇸🇬SG_5|1.7MB/s
-  port: 9443
-  server: 149.88.99.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
+  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
 - name: 37|SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -302,6 +251,13 @@ proxies:
 - name: 37|SG_speednode_0128
   port: 443
   server: 154.26.138.241
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 37|SG_speednode_0129
+  port: 443
+  server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http
@@ -362,6 +318,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 37|SG_speednode_0138
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: 37|SG_speednode_0139
   port: 443
   server: 154.26.138.186
@@ -390,6 +353,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 37|SG_speednode_0143
+  port: 443
+  server: 154.26.138.246
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: 37|SG_speednode_0144
   port: 443
   server: 154.26.138.229
@@ -414,6 +384,13 @@ proxies:
 - name: 37|SG_speednode_0147
   port: 443
   server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 37|SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http
