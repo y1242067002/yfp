@@ -1,174 +1,40 @@
 proxies:
 - client-fingerprint: chrome
-  name: 22|瑞典(mibei77.com 米贝节点分享) (2)
-  network: ws
-  port: 443
-  server: anecdotal-part.video-streams.org
-  servername: anecdotal-part.video-streams.org
-  skip-cert-verify: false
-  sni: anecdotal-part.video-streams.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: anecdotal-part.video-streams.org
-    path: /ws
-- client-fingerprint: chrome
-  name: 22|瑞典(mibei77.com 米贝节点分享) (3)
-  network: ws
-  port: 443
-  server: guessable-turnpikes.cdn-content.com
-  servername: guessable-turnpikes.cdn-content.com
-  skip-cert-verify: false
-  sni: guessable-turnpikes.cdn-content.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-    path: /ws
-- client-fingerprint: chrome
-  name: 22|瑞典(mibei77.com 米贝节点分享) (4)
-  network: ws
-  port: 443
-  server: sparkling-gadabout.quick-cdn.net
-  servername: sparkling-gadabout.quick-cdn.net
-  skip-cert-verify: false
-  sni: sparkling-gadabout.quick-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: sparkling-gadabout.quick-cdn.net
-    path: /ws
-- client-fingerprint: chrome
-  name: 22|瑞典(mibei77.com 米贝节点分享) (5)
-  network: ws
-  port: 443
-  server: barbered-mattocks.video-streams.org
-  servername: barbered-mattocks.video-streams.org
-  skip-cert-verify: false
-  sni: barbered-mattocks.video-streams.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: barbered-mattocks.video-streams.org
-    path: /ws
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 22|瑞典(mibei77.com 米贝节点分享)_2
-  port: 8448
-  reality-opts:
-    public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI
-    short-id: 497b9fa9b6050f45
-  server: 143.246.195.157
-  servername: www.loopia.se
-  skip-cert-verify: false
-  sni: www.loopia.se
-  tls: true
-  type: vless
-  udp: true
-  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
-- cipher: aes-256-gcm
-  name: 22|SE_8|524KB/s|F003-260618 [2a34...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.45
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇪SE_2|535KB/s|M003-260806 [39b...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 62.93.166.143
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|SE_7|531KB/s|M003-260806 [4c3e...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.72
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: 22|🇪SE_11|525KB/s|A001-260618 [76...
-  network: grpc
+  name: 35|SE_1|2.4MB/s
+  network: tcp
   packet-encoding: xudp
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  sub_tag: A001-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  xudp: true
-- cipher: aes-256-gcm
-  name: 22|🇪SE_10|540KB/s|B007-260618 [8b...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.236
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇪SE_1|518KB/s|C001-260618 [aa6...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.9
-  sub_tag: C001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇪SE_6|529KB/s|F003-260618 [bb7...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.18
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|🇪SE_5|529KB/s|B007-260618 [f84...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.226
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 22|SE_9|535KB/s|K001-260618 [ffa4...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.18
-  sub_tag: K001-260618
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 22|瑞典(mibei77.com 米贝节点分享) (2)_2
-  port: 443
+  port: 2053
   reality-opts:
-    public-key: Ah92GPz7DePQhzVy1wMpB2i7I-ONOHmFI8tmgs9Bvzw
-    short-id: 4ed692757445e6ab
-  server: 187.54.13.77
-  servername: se02.static-s3.org
-  skip-cert-verify: false
-  sni: se02.static-s3.org
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649
+  server: 144.31.179.135
+  servername: www.samsung.com
   tls: true
   type: vless
   udp: true
-  uuid: 8045f409-8bee-4719-9ca0-724d851628a3
+  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 35|🇪SE_2|2.1MB/s
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: sub.veylr.org
+  servername: sub.veylr.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: veylr.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    max-early-data: 2560
+    path: /api/v2/live
+  xudp: true
