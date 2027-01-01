@@ -1,6 +1,39 @@
 proxies:
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 22|🇺RU丨yoyapai.com
+  network: xhttp
+  port: 443
+  server: 196.240.4.36
+  servername: 267ace9f.ferrin.uk
+  skip-cert-verify: false
+  sni: 267ace9f.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
+  xhttp-opts:
+    mode: auto
+    path: /
+- client-fingerprint: chrome
+  name: 22|🇺俄斯丨yoyapai.com
+  network: ws
+  port: 443
+  server: 109.120.176.37
+  servername: sertraline.adaspoloandco.com
+  skip-cert-verify: false
+  sni: sertraline.adaspoloandco.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 10a6b923-e349-4594-92bb-d81a6245aaec
+  ws-opts:
+    headers:
+      Host: sertraline.adaspoloandco.com
+    path: /download.php
 - cipher: aes-256-gcm
-  name: 22|🇺_RU俄斯丨yoyapai.com_2
+  name: 22|🇺_RU俄斯丨yoyapai.com
   password: 895b4b796a357570
   port: 10910
   server: 176.32.35.51
@@ -9,7 +42,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇷🇺_RU俄羅斯丨yoyapai.com (2)_2
+  name: 22|🇷🇺_RU俄羅斯丨yoyapai.com (2)
   password: 895b4b796a357570
   port: 10916
   server: 176.32.35.51
@@ -18,7 +51,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 22|🇷🇺_RU俄羅斯丨yoyapai.com (3)_2
+  name: 22|🇷🇺_RU俄羅斯丨yoyapai.com (3)
   password: bdb313adf74c2ede
   port: 20188
   server: 195.133.5.207
@@ -28,7 +61,7 @@ proxies:
   udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 22|🇷🇺 RU俄斯丨yoyapai.com_2
+  name: 22|🇷🇺 RU俄斯丨yoyapai.com
   port: 443
   reality-opts:
     public-key: y9hgkaFKFTgKL5PHsksGNKuSrd7jBysJ6rBHktu2k1o
@@ -41,7 +74,7 @@ proxies:
   type: vless
   udp: true
   uuid: de34642f-21d7-49d2-a8ff-aad30750a929
-- name: 22|🇷🇺俄斯丨yoyapai.com_2
+- name: 22|🇷🇺俄斯丨yoyapai.com
   network: ws
   port: 2200
   server: 104.171.137.176
@@ -54,7 +87,7 @@ proxies:
     path: /v1
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 22|🇺俄罗斯丨yoyapai.com (2)_2
+  name: 22|🇺俄罗斯丨yoyapai.com (2)
   port: 443
   reality-opts:
     public-key: xSvlclDt9Oz7WKqoCCyuT3mEGnLwyp5ciOUClsZADH8
@@ -69,7 +102,7 @@ proxies:
   uuid: 23e18cb4-9db3-4eb1-93d3-26c62095159d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 22|🇷🇺RU俄罗斯丨yoyapai.com (2)_2
+  name: 22|🇷🇺RU俄罗斯丨yoyapai.com (2)
   port: 2027
   reality-opts:
     public-key: ISa-DZOI4LRRb9DHMFYm5oFqBXDjYzz0hVWUfWvzLmo
@@ -99,7 +132,7 @@ proxies:
   udp: true
   uuid: c6e3c24c-ce20-4ad5-8c8c-68cb05890ea8
 - cipher: aes-256-gcm
-  name: 22|🇺 RU俄斯丨yoyapai.com_2
+  name: 22|🇺 RU俄斯丨yoyapai.com
   password: 7e1dd4c55bf85da5
   port: 30129
   server: 212.192.13.91
@@ -107,25 +140,8 @@ proxies:
   tls: false
   type: ss
   udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 22|🇺RU丨yoyapai.com_2
-  network: xhttp
-  port: 443
-  server: 196.240.4.36
-  servername: 267ace9f.ferrin.uk
-  skip-cert-verify: false
-  sni: 267ace9f.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
-  xhttp-opts:
-    mode: auto
-    path: /
 - client-fingerprint: chrome
-  name: 22|RU(mibei77.com 米贝节点分享)_3
+  name: 22|RU(mibei77.com 米贝节点分享)_2
   network: ws
   port: 443
   server: 188.114.97.6
@@ -138,50 +154,9 @@ proxies:
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   ws-opts:
     path: /tyxyws
-- name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (2)
-  network: ws
-  port: 8443
-  server: 188.114.99.137
-  servername: vp17.1145678.xyz
-  skip-cert-verify: false
-  sni: vp17.1145678.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (3)
-  port: 443
-  reality-opts:
-    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-  server: 138.16.185.27
-  servername: ya.ru
-  skip-cert-verify: false
-  sni: ya.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 88888888-8888-8888-8888-888888888888
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (4)
-  port: 443
-  reality-opts:
-    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-  server: 138.16.160.132
-  servername: ya.ru
-  skip-cert-verify: false
-  sni: ya.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 88888888-8888-8888-8888-888888888888
 - client-fingerprint: qq
   flow: xtls-rprx-vision
-  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (2)_...
+  name: 22|RU(mibei77.com 米贝节点分享)_3
   port: 2053
   reality-opts:
     public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
@@ -194,3 +169,35 @@ proxies:
   type: vless
   udp: true
   uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (2)_...
+  port: 443
+  reality-opts:
+    public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
+    short-id: 5483a67ef2a63f1a
+  server: starling.antiviruses.cc
+  servername: starling.antiviruses.cc
+  skip-cert-verify: false
+  sni: starling.antiviruses.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
+- alterId: 0
+  cipher: auto
+  name: 22|RU俄罗斯(mibei77.com 米贝节点分享) (4)
+  network: ws
+  port: 443
+  server: 89.44.193.52
+  servername: zhongya.glnyhlgc.com
+  skip-cert-verify: false
+  sni: zhongya.glnyhlgc.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  ws-opts:
+    headers:
+      Host: zhongya.glnyhlgc.com
+    path: /7788/secret

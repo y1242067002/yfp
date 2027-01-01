@@ -1,16 +1,4 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 22|🇪DE德国 (4)_2
-  port: 1270
-  server: 151.242.31.125
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
   name: 22|🇹IT_35|520KB/s|A001-260618 [fb...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -23,7 +11,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 22|🇩🇪DE德国 (2)_2
+  name: 22|🇩🇪DE德国 (2)
   port: 52080
   server: 23.165.200.150
   skip-cert-verify: false
@@ -33,7 +21,7 @@ proxies:
   uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
 - alterId: 0
   cipher: auto
-  name: 22|🇩🇪DE德国 (3)_2
+  name: 22|🇩🇪DE德国 (3)
   port: 4443
   server: 57.131.151.126
   skip-cert-verify: false
@@ -41,6 +29,26 @@ proxies:
   type: vmess
   udp: true
   uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+- alterId: 0
+  cipher: auto
+  name: 22|🇪DE德国 (4)
+  port: 1270
+  server: 151.242.31.125
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 22|DE_112|552KB/s|M003-260806 [02...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.90
+  sub_tag: M003-260806
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: 22|🇪DE_46|571KB/s|M003-260806 [05...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -63,6 +71,14 @@ proxies:
   port: 19999
   server: 64.204.147.225
   sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇩🇪DE_130|566KB/s|A001-260618 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.181
+  sub_tag: A001-260618
   type: ss
   udp: true
 - alterId: '0'
@@ -620,6 +636,14 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 22|🇩🇪DE_100|567KB/s|K001-260618 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.145
+  sub_tag: K001-260618
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 22|🇪DE_172|514KB/s|R002-260618 [a...
@@ -677,6 +701,14 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.18
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇪DE_111|560KB/s|M003-260806 [b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.216
   sub_tag: M003-260806
   type: ss
   udp: true
@@ -1039,9 +1071,11 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 33|🇩🇪 德国|@ripaojiedian
+  name: 22,33|🇩🇪 德国|@ripaojiedian
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
+  skip-cert-verify: false
+  tls: false
   type: ss
   udp: true
