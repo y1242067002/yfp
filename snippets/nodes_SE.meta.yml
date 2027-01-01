@@ -1,8 +1,158 @@
 proxies:
-- name: 37|SE_speednode_0124
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 22|瑞典(mibei77.com 米贝节点分享) (2)_2
+  network: ws
+  port: 443
+  server: anecdotal-part.video-streams.org
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: false
+  sni: anecdotal-part.video-streams.org
   tls: true
-  type: http
+  type: vless
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+    path: /ws
+- client-fingerprint: chrome
+  name: 22|瑞典(mibei77.com 米贝节点分享) (3)_2
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
+  skip-cert-verify: false
+  sni: guessable-turnpikes.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 22|瑞典(mibei77.com 米贝节点分享) (5)_2
+  network: ws
+  port: 443
+  server: barbered-mattocks.video-streams.org
+  servername: barbered-mattocks.video-streams.org
+  skip-cert-verify: false
+  sni: barbered-mattocks.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: barbered-mattocks.video-streams.org
+    path: /ws
+- client-fingerprint: chrome
+  name: 22|瑞典(mibei77.com 米贝节点分享) (4)_2
+  network: ws
+  port: 443
+  server: sparkling-gadabout.quick-cdn.net
+  servername: sparkling-gadabout.quick-cdn.net
+  skip-cert-verify: false
+  sni: sparkling-gadabout.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: sparkling-gadabout.quick-cdn.net
+    path: /ws
+- flow: xtls-rprx-vision
+  name: 22|SE瑞典(mibei77.com 米贝节点分享)
+  port: 8448
+  reality-opts:
+    public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI
+    short-id: 497b9fa9b6050f45
+  server: 143.246.195.157
+  servername: www.loopia.se
+  skip-cert-verify: false
+  sni: www.loopia.se
+  tls: true
+  type: vless
+  udp: true
+  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
+- cipher: aes-256-gcm
+  name: 22|SE_8|524KB/s|F003-260618 [2a34...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.45
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇪SE_2|535KB/s|M003-260806 [39b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 62.93.166.143
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|SE_7|531KB/s|M003-260806 [4c3e...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.72
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: 22|🇪SE_11|525KB/s|A001-260618 [76...
+  network: grpc
+  packet-encoding: xudp
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  sub_tag: A001-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  xudp: true
+- cipher: aes-256-gcm
+  name: 22|🇪SE_10|540KB/s|B007-260618 [8b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.236
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇪SE_1|518KB/s|C001-260618 [aa6...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.9
+  sub_tag: C001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇪SE_6|529KB/s|F003-260618 [bb7...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.18
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|🇪SE_5|529KB/s|B007-260618 [f84...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.226
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 22|SE_9|535KB/s|K001-260618 [ffa4...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.18
+  sub_tag: K001-260618
+  type: ss
   udp: true
