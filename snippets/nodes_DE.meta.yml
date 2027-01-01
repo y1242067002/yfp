@@ -1672,200 +1672,37 @@ proxies:
   udp: true
   uuid: c5694dc5-39fd-4a92-8430-3837baa522a3
 - cipher: chacha20-ietf-poly1305
-  name: 33,35|🇱NL_1|3.3MB/s
+  name: 33|🇩🇪 德国|@ripaojiedian
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 35|🇪DE_1|4.1MB/s
-  network: ws
-  password: 0c075281-23c1-4e73-b52f-86e6991a537c
-  port: 8443
-  server: 171.22.114.64
-  skip-cert-verify: false
-  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /pg/li8571-f86256e9bb5299f2
-- client-fingerprint: chrome
-  name: 35|🇩🇪DE_2|3.8MB/s
-  network: ws
-  password: 0c075281-23c1-4e73-b52f-86e6991a537c
-  port: 8443
-  server: 178.105.105.182
-  skip-cert-verify: false
-  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /pg/li8571-f86256e9bb5299f2
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 35|🇪DE_3|2.0MB/s
-  network: ws
-  packet-encoding: xudp
+- name: 37|DE_speednode_0003
   port: 443
-  server: 188.114.96.1
-  servername: cdn-waw.edgeptr.org
+  server: 159.69.94.125
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 55240d8d-5891-4d84-882d-394e14b51b85
-  ws-opts:
-    headers:
-      Host: cdn-waw.edgeptr.org
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/50.0.2661.102 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 35|🇩🇪DE_4|3.0MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 5.45.103.67
-  servername: 80wpx.8who.e02.0l.edui.bbroot.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
-  ws-opts:
-    headers:
-      Host: 80wpx.8who.e02.0l.edui.bbroot.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /pg/li8571-f86256e9bb5299f2
-  xudp: true
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: 35|🇩🇪DE_5|1.6MB/s
-  network: http
-  packet-encoding: none
-  port: 80
-  server: grs3.camellora1.ir
-  servername: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: 35,37|DE_speednode_0004
+- name: 37|DE_speednode_0004
   port: 443
   server: 193.233.75.115
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 35,37|DE_speednode_0005
+- name: 37|DE_speednode_0005
   port: 443
   server: 213.109.163.119
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 35,37|DE_speednode_0006
+- name: 37|DE_speednode_0006
   password: None
   port: 443
   server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 35,37|DK_speednode_0009
-  port: 9002
-  server: 158.173.154.2
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 35,37|DK_speednode_0012
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 35|🇩🇪DE_11|2.6MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 66.151.43.131
-  servername: xinlove.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 62b94836-6a13-433f-958c-f40362e9c272
-  ws-opts:
-    headers:
-      Host: xinlove.pages.dev
-      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; de-DE) AppleWebKit/534.17
-        (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.1KTAqnw9ZTyBZ5jwuy7vl-ua-xfZZRyBaVm5OROaK3A
-  name: 35|🇩🇪DE_15|3.1MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 2053
-  reality-opts:
-    public-key: he1UeXaphhTG2POp1Enl1nrtpqmKVB4eNJHTeBIQXTE
-    short-id: d25d7a81f4b68b72
-    support-x25519mlkem768: true
-  server: 178.20.209.45
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 781d4ed2-43fa-4d15-8215-97a92b25e7c2
-  xudp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 35|🇪DE_16|3.0MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
-    short-id: 843f1527bf032568
-  server: 157.22.192.233
-  servername: www.wildberries.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
-  xudp: true
-- name: 35|🇪DE_17|2.5MB/s
-  password: 'null'
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 37|DE_speednode_0003
-  port: 443
-  server: 159.69.94.125
   skip-cert-verify: true
   tls: true
   type: http
