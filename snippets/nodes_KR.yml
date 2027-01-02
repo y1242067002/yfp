@@ -1,1 +1,45 @@
-proxies: []
+proxies:
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR韩国
+  network: ws
+  port: 16616
+  server: dp8yk.xiaoyan.io
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR_13|627KB/s|A004-260618 [b1...
+  network: raw
+  packet-encoding: xudp
+  port: 800
+  server: 129.154.61.196
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 22|🇷KR_16|598KB/s|M003-260806 [cc...
+  network: tcp
+  packet-encoding: xudp
+  port: 800
+  server: 129.154.61.196
+  servername: 129.154.61.196
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  xudp: true
